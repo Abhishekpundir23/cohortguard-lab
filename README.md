@@ -4,7 +4,7 @@ A running prototype for one server workload: exporting synthetic customer report
 
 **Status:** experimental enforcement and comparison apparatus. The first release rule is equivalent to conventional conservative information-flow control; it is not a demonstrated new firewall. The invention goal remains open. See [research findings](RESEARCH.md) and [measured results](RESULTS.md).
 
-The next experiment is implemented: **preserve immutable authorized outputs and place clean resets to limit collateral recomputation after a permission change**. See [the exact mechanism and reproduction guide](PRESERVATION.md), [prior-art research](research/permission-preservation.md), and the manual [native Groundhog workflow](.github/workflows/groundhog.yml). Research novelty and an availability advantage remain hypotheses.
+The next experiment is implemented: **preserve immutable authorized outputs and place clean resets to limit collateral recomputation after a permission change**. See [the exact mechanism](PRESERVATION.md), [measured preservation results](PRESERVATION_RESULTS.md), and [prior-art research](research/permission-preservation.md). All 88 prototype tests pass on native Linux. Real Groundhog integration was attempted and remains unstable in the tested environments; no speedup over it is claimed. Research novelty and an availability advantage remain hypotheses.
 
 ## What runs
 

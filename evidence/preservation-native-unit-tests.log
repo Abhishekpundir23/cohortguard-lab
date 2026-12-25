@@ -1,0 +1,104 @@
+﻿2026-12-25T18:45:30.7796013Z ##[group]Run python3 -m unittest discover -s tests -v
+2026-12-25T18:45:30.7798114Z ^[[36;1mpython3 -m unittest discover -s tests -v^[[0m
+2026-12-25T18:45:30.8345088Z shell: /usr/bin/bash -e {0}
+2026-12-25T18:45:30.8345996Z env:
+2026-12-25T18:45:30.8346841Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-25T18:45:30.8348553Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-25T18:45:30.8349958Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-25T18:45:30.8351204Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-25T18:45:30.8352444Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-25T18:45:30.8353710Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-25T18:45:30.8354815Z ##[endgroup]
+2026-12-25T18:45:32.2859319Z test_benign_mixed_exposure_exposes_conservative_utility_cost (test_bench.FunctionalComparisonTests.test_benign_mixed_exposure_exposes_conservative_utility_cost) ... ok
+2026-12-25T18:45:32.3276434Z test_false_origin_requires_a_reachable_negative_control (test_bench.FunctionalComparisonTests.test_false_origin_requires_a_reachable_negative_control) ... ok
+2026-12-25T18:45:33.4389061Z test_finite_comparison_reports_equivalence_and_model_limit (test_bench.FunctionalComparisonTests.test_finite_comparison_reports_equivalence_and_model_limit) ... ok
+2026-12-25T18:45:47.1904062Z test_package_cli_forwards_benchmark_arguments (test_bench.FunctionalComparisonTests.test_package_cli_forwards_benchmark_arguments) ... ok
+2026-12-25T18:45:47.2025627Z test_recovery_requires_and_counts_fresh_worker (test_bench.FunctionalComparisonTests.test_recovery_requires_and_counts_fresh_worker) ... ok
+2026-12-25T18:45:47.2029945Z test_detects_payload_replacement_at_same_effect_id (test_bench.OracleTests.test_detects_payload_replacement_at_same_effect_id) ... ok
+2026-12-25T18:45:47.2030920Z test_missing_output_is_not_successful_completion (test_bench.OracleTests.test_missing_output_is_not_successful_completion) ... ok
+2026-12-25T18:45:47.2047318Z test_reads_committed_payload_instead_of_decision_log (test_bench.OracleTests.test_reads_committed_payload_instead_of_decision_log) ... ok
+2026-12-25T18:45:47.2074263Z test_seed_and_counts_are_reproducible (test_bench.OracleTests.test_seed_and_counts_are_reproducible) ... ok
+2026-12-25T18:45:47.4465496Z test_atomic_quota_race_across_separate_controllers (test_core.ControllerCase.test_atomic_quota_race_across_separate_controllers) ... ok
+2026-12-25T18:45:47.5334602Z test_atomic_retry_race_inserts_one_effect (test_core.ControllerCase.test_atomic_retry_race_inserts_one_effect) ... ok
+2026-12-25T18:45:47.5394378Z test_baseline_ledger_cannot_be_relabelled_as_cohort (test_core.ControllerCase.test_baseline_ledger_cannot_be_relabelled_as_cohort) ... ok
+2026-12-25T18:45:47.5468392Z test_changed_retry_payload_or_binding_is_denied (test_core.ControllerCase.test_changed_retry_payload_or_binding_is_denied) ... ok
+2026-12-25T18:45:47.5500959Z test_duplicate_registration_cannot_resurrect_grant (test_core.ControllerCase.test_duplicate_registration_cannot_resurrect_grant) ... ok
+2026-12-25T18:45:47.5575635Z test_every_possible_source_is_charged_bytes (test_core.ControllerCase.test_every_possible_source_is_charged_bytes) ... ok
+2026-12-25T18:45:47.5643336Z test_exact_retry_after_revocation_is_historical_not_new (test_core.ControllerCase.test_exact_retry_after_revocation_is_historical_not_new) ... ok
+2026-12-25T18:45:47.5708730Z test_expiry_boundary_and_expired_other_source (test_core.ControllerCase.test_expiry_boundary_and_expired_other_source) ... ok
+2026-12-25T18:45:47.5762165Z test_failed_effect_insert_rolls_back_all_charges (test_core.ControllerCase.test_failed_effect_insert_rolls_back_all_charges) ... ok
+2026-12-25T18:45:47.5807879Z test_finite_numeric_and_identifier_validation (test_core.ControllerCase.test_finite_numeric_and_identifier_validation) ... ok
+2026-12-25T18:45:47.5869424Z test_ledger_rejects_other_policy_modes_without_changing_state (test_core.ControllerCase.test_ledger_rejects_other_policy_modes_without_changing_state) ... ok
+2026-12-25T18:45:47.5906743Z test_missing_metadata_or_unsupported_version_fails_closed (test_core.ControllerCase.test_missing_metadata_or_unsupported_version_fails_closed) ... ok
+2026-12-25T18:45:47.5998040Z test_mixed_source_spoof_denied_while_clean_job_survives (test_core.ControllerCase.test_mixed_source_spoof_denied_while_clean_job_survives) ... ok
+2026-12-25T18:45:47.6082337Z test_negative_control_produces_the_forbidden_effect (test_core.ControllerCase.test_negative_control_produces_the_forbidden_effect) ... ok
+2026-12-25T18:45:47.6117144Z test_no_claimed_read_fails_closed (test_core.ControllerCase.test_no_claimed_read_fails_closed) ... ok
+2026-12-25T18:45:47.6132658Z test_public_mode_cannot_be_changed_after_open (test_core.ControllerCase.test_public_mode_cannot_be_changed_after_open) ... ok
+2026-12-25T18:45:47.6198428Z test_reads_accumulate_idempotently_and_cannot_be_forgotten (test_core.ControllerCase.test_reads_accumulate_idempotently_and_cannot_be_forgotten) ... ok
+2026-12-25T18:45:47.6273255Z test_restart_preserves_exposure_quota_revocation_and_effects (test_core.ControllerCase.test_restart_preserves_exposure_quota_revocation_and_effects) ... ok
+2026-12-25T18:45:47.6379696Z test_retirement_and_restart_invalidate_old_epoch (test_core.ControllerCase.test_retirement_and_restart_invalidate_old_epoch) ... ok
+2026-12-25T18:45:47.6433722Z test_revocation_prevents_new_effect_and_read (test_core.ControllerCase.test_revocation_prevents_new_effect_and_read) ... ok
+2026-12-25T18:45:47.6515780Z test_revoked_other_source_blocks_shared_destination (test_core.ControllerCase.test_revoked_other_source_blocks_shared_destination) ... ok
+2026-12-25T18:45:47.6571716Z test_single_source_commits_actual_blob_and_counters (test_core.ControllerCase.test_single_source_commits_actual_blob_and_counters) ... ok
+2026-12-25T18:45:47.6711480Z test_stale_epoch_cannot_replay_an_existing_fact (test_core.ControllerCase.test_stale_epoch_cannot_replay_an_existing_fact) ... ok
+2026-12-25T18:45:47.7017637Z test_unknown_is_sticky_until_new_epoch (test_core.ControllerCase.test_unknown_is_sticky_until_new_epoch) ... ok
+2026-12-25T18:45:47.7065767Z test_unrestricted_requires_active_epoch_but_no_grant (test_core.ControllerCase.test_unrestricted_requires_active_epoch_but_no_grant) ... ok
+2026-12-25T18:45:47.7115367Z test_unversioned_database_rejected_even_if_tables_empty (test_core.ControllerCase.test_unversioned_database_rejected_even_if_tables_empty) ... ok
+2026-12-25T18:45:47.7160522Z test_zero_limits_reject_new_effect (test_core.ControllerCase.test_zero_limits_reject_new_effect) ... ok
+2026-12-25T18:45:48.7965759Z test_cohort_and_independent_taint_meet_have_same_outcomes (test_core.EquivalenceCase.test_cohort_and_independent_taint_meet_have_same_outcomes) ... ok
+2026-12-25T18:45:48.8146753Z test_artifact_survives_retirement_and_new_epoch (test_escrow.EscrowCase.test_artifact_survives_retirement_and_new_epoch) ... ok
+2026-12-25T18:45:48.8238866Z test_budget_charges_all_captured_sources_and_claimed_effect_only (test_escrow.EscrowCase.test_budget_charges_all_captured_sources_and_claimed_effect_only) ... ok
+2026-12-25T18:45:48.8316624Z test_capture_after_revocation_is_private_and_never_permission (test_escrow.EscrowCase.test_capture_after_revocation_is_private_and_never_permission) ... ok
+2026-12-25T18:45:48.8392286Z test_capture_is_private_and_has_no_effect_or_quota_charge (test_escrow.EscrowCase.test_capture_is_private_and_has_no_effect_or_quota_charge) ... ok
+2026-12-25T18:45:48.8521781Z test_capture_retry_cannot_change_payload_job_worker_or_epoch (test_escrow.EscrowCase.test_capture_retry_cannot_change_payload_job_worker_or_epoch) ... ok
+2026-12-25T18:45:48.9743856Z test_concurrent_different_effects_cannot_overdraw_quota (test_escrow.EscrowCase.test_concurrent_different_effects_cannot_overdraw_quota) ... ok
+2026-12-25T18:45:49.1195144Z test_concurrent_exact_retries_commit_once (test_escrow.EscrowCase.test_concurrent_exact_retries_commit_once) ... ok
+2026-12-25T18:45:49.1290907Z test_current_core_unknown_flag_is_also_checked (test_escrow.EscrowCase.test_current_core_unknown_flag_is_also_checked) ... ok
+2026-12-25T18:45:49.1419748Z test_delayed_fault_can_invalidate_an_already_retired_epoch (test_escrow.EscrowCase.test_delayed_fault_can_invalidate_an_already_retired_epoch) ... ok
+2026-12-25T18:45:49.1495612Z test_eligibility_is_advisory_and_revocation_before_commit_wins (test_escrow.EscrowCase.test_eligibility_is_advisory_and_revocation_before_commit_wins) ... ok
+2026-12-25T18:45:49.1573603Z test_escrow_and_immediate_releases_share_quotas (test_escrow.EscrowCase.test_escrow_and_immediate_releases_share_quotas) ... ok
+2026-12-25T18:45:49.1696651Z test_exact_effect_retry_reports_history_after_revoke_without_recharge (test_escrow.EscrowCase.test_exact_effect_retry_reports_history_after_revoke_without_recharge) ... ok
+2026-12-25T18:45:49.1816209Z test_expiry_and_wrong_destination_checked_at_commit (test_escrow.EscrowCase.test_expiry_and_wrong_destination_checked_at_commit) ... ok
+2026-12-25T18:45:49.1908386Z test_incomplete_provenance_fails_closed (test_escrow.EscrowCase.test_incomplete_provenance_fails_closed) ... ok
+2026-12-25T18:45:49.2037114Z test_later_exposure_does_not_retroactively_taint_frozen_bytes (test_escrow.EscrowCase.test_later_exposure_does_not_retroactively_taint_frozen_bytes) ... ok
+2026-12-25T18:45:49.2511691Z test_only_cohort_ledgers_can_gain_explicit_versioned_escrow (test_escrow.EscrowCase.test_only_cohort_ledgers_can_gain_explicit_versioned_escrow) ... ok
+2026-12-25T18:45:49.2565129Z test_partial_or_unsupported_escrow_schema_fails_closed (test_escrow.EscrowCase.test_partial_or_unsupported_escrow_schema_fails_closed) ... ok
+2026-12-25T18:45:49.2663714Z test_reopened_controller_preserves_artifact_and_fault_history (test_escrow.EscrowCase.test_reopened_controller_preserves_artifact_and_fault_history) ... ok
+2026-12-25T18:45:49.2853244Z test_selective_clean_regeneration_preserves_other_artifacts (test_escrow.EscrowCase.test_selective_clean_regeneration_preserves_other_artifacts) ... ok
+2026-12-25T18:45:49.2958196Z test_transaction_failure_rolls_back_effect_and_quota (test_escrow.EscrowCase.test_transaction_failure_rolls_back_effect_and_quota) ... ok
+2026-12-25T18:45:49.3050197Z test_unknown_artifact_bounds_and_strict_payload_type (test_escrow.EscrowCase.test_unknown_artifact_bounds_and_strict_payload_type) ... ok
+2026-12-25T18:45:49.3166511Z test_unknown_fault_invalidates_prior_pending_captures_even_after_reset (test_escrow.EscrowCase.test_unknown_fault_invalidates_prior_pending_captures_even_after_reset) ... ok
+2026-12-25T18:45:49.3315210Z test_unobserved_job_and_unknown_worker_cannot_capture (test_escrow.EscrowCase.test_unobserved_job_and_unknown_worker_cannot_capture) ... ok
+2026-12-25T18:45:49.3399699Z test_wrong_claim_cannot_narrow_origins (test_escrow.EscrowCase.test_wrong_claim_cannot_narrow_origins) ... ok
+2026-12-25T18:45:49.3854515Z test_exec_reset_clears_retained_state (test_process_runner.ProcessRunnerTests.test_exec_reset_clears_retained_state) ... ok
+2026-12-25T18:45:49.4149741Z test_fork_reset_clears_retained_state_and_parent_reaps_child (test_process_runner.ProcessRunnerTests.test_fork_reset_clears_retained_state_and_parent_reaps_child) ... ok
+2026-12-25T18:45:49.5647136Z test_live_final_clean_epoch_accepts_repairs_without_an_extra_reset (test_process_runner.ProcessRunnerTests.test_live_final_clean_epoch_accepts_repairs_without_an_extra_reset) ... ok
+2026-12-25T18:45:49.6222850Z test_live_repair_batches_all_remaining_authorized_tasks (test_process_runner.ProcessRunnerTests.test_live_repair_batches_all_remaining_authorized_tasks) ... ok
+2026-12-25T18:45:49.6319554Z test_failed_container_cleanup_can_be_retried (test_protocol.PipeProtocolTests.test_failed_container_cleanup_can_be_retried) ... ok
+2026-12-25T18:45:49.6422639Z test_nonobject_response_is_rejected (test_protocol.PipeProtocolTests.test_nonobject_response_is_rejected) ... ok
+2026-12-25T18:45:49.8446317Z test_nonreading_worker_cannot_hang_writer (test_protocol.PipeProtocolTests.test_nonreading_worker_cannot_hang_writer) ... ok
+2026-12-25T18:45:49.8547211Z test_response_flood_is_bounded (test_protocol.PipeProtocolTests.test_response_flood_is_bounded) ... ok
+2026-12-25T18:45:50.0569312Z test_unterminated_response_cannot_hang_reader (test_protocol.PipeProtocolTests.test_unterminated_response_cannot_hang_reader) ... ok
+2026-12-25T18:45:50.0570638Z test_bounded_and_unambiguous_inputs (test_recovery.RecoveryPlannerTests.test_bounded_and_unambiguous_inputs) ... ok
+2026-12-25T18:45:50.0576620Z test_candidate_dominates_fixed_plans_only_in_stated_model (test_recovery.RecoveryPlannerTests.test_candidate_dominates_fixed_plans_only_in_stated_model) ... ok
+2026-12-25T18:45:50.0578323Z test_capture_time_exposure_is_a_prefix (test_recovery.RecoveryPlannerTests.test_capture_time_exposure_is_a_prefix) ... ok
+2026-12-25T18:45:50.0579611Z test_excludes_actual_revoked_work_not_all_blocked_work (test_recovery.RecoveryPlannerTests.test_excludes_actual_revoked_work_not_all_blocked_work) ... ok
+2026-12-25T18:45:50.0594906Z test_matches_independent_bruteforce_small_queues (test_recovery.RecoveryPlannerTests.test_matches_independent_bruteforce_small_queues) ... ok
+2026-12-25T18:45:50.0596161Z test_repairs_share_clean_epoch (test_recovery.RecoveryPlannerTests.test_repairs_share_clean_epoch) ... ok
+2026-12-25T18:45:50.0597221Z test_same_source_has_no_collateral_debt (test_recovery.RecoveryPlannerTests.test_same_source_has_no_collateral_debt) ... ok
+2026-12-25T18:45:50.0598541Z test_source_costs_accumulate_across_segments (test_recovery.RecoveryPlannerTests.test_source_costs_accumulate_across_segments) ... ok
+2026-12-25T18:45:50.0599973Z test_zero_cost_reset_wins_and_no_reset_budget_is_respected (test_recovery.RecoveryPlannerTests.test_zero_cost_reset_wins_and_no_reset_budget_is_respected) ... ok
+2026-12-25T18:45:50.0786454Z test_backend_crash_preserves_case_and_fails_run (test_recovery_evidence.RecoveryEvidenceTests.test_backend_crash_preserves_case_and_fails_run) ... ok
+2026-12-25T18:45:50.0824069Z test_unavailable_groundhog_is_not_substituted (test_recovery_evidence.RecoveryEvidenceTests.test_unavailable_groundhog_is_not_substituted) ... ok
+2026-12-25T18:45:50.4064146Z test_three_source_queues_match_simulation_with_budgets_and_ties (test_recovery_oracle.RecoveryOracleTests.test_three_source_queues_match_simulation_with_budgets_and_ties) ... ok
+2026-12-25T18:45:50.9902121Z test_actual_report_read_requires_token (test_server.HTTPControlTests.test_actual_report_read_requires_token) ... ok
+2026-12-25T18:45:51.4954489Z test_bad_input_never_creates_report (test_server.HTTPControlTests.test_bad_input_never_creates_report) ... ok
+2026-12-25T18:45:52.0643072Z test_incomplete_headers_have_a_deadline (test_server.HTTPControlTests.test_incomplete_headers_have_a_deadline) ... ok
+2026-12-25T18:45:52.5692846Z test_input_is_immutable_and_copied (test_server.HTTPControlTests.test_input_is_immutable_and_copied) ... ok
+2026-12-25T18:45:53.0741835Z test_loopback_health_and_control_auth (test_server.HTTPControlTests.test_loopback_health_and_control_auth) ... ok
+2026-12-25T18:45:53.5775628Z test_revocation_does_not_wait_for_worker_io_lock (test_server.HTTPControlTests.test_revocation_does_not_wait_for_worker_io_lock) ... ok
+2026-12-25T18:45:53.5776319Z 
+2026-12-25T18:45:53.5776539Z ----------------------------------------------------------------------
+2026-12-25T18:45:53.5776946Z Ran 88 tests in 21.341s
+2026-12-25T18:45:53.5777103Z 
+2026-12-25T18:45:53.5777197Z OK

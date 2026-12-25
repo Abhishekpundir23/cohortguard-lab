@@ -4,7 +4,7 @@
 
 ## Local functional evidence
 
-- 88 discovered tests on macOS: 84 passed and four Linux-only process tests skipped. The local Linux run passed all 85 tests present at that moment; the subsequently added independent oracle covers another 2,916 queue/cost/budget combinations. The four Linux process tests also passed under Python optimization after removing mutation from assertion expressions. Current native unit CI is tracked separately from experimental Groundhog compatibility.
+- **All 88 tests passed on native Linux** in [prototype CI](https://github.com/Abhishekpundir23/cohortguard-lab/actions/runs/51831343405). The independent planner oracle covers 2,916 queue/cost/budget combinations within that suite. On macOS, 84 tests passed and four Linux-only process tests were skipped. Those four also passed locally in Docker under Python optimization. Prototype CI is separate from experimental Groundhog compatibility.
 - [18 Docker preservation checks passed](evidence/preservation-linux/preservation-smoke.json). An A report captured before B was delivered survived B's revocation and worker destruction. A later honest A report and a deliberately wrong-source proposal were held. A distinct clean container regenerated authorized A work. Unknown provenance and stale epochs were rejected.
 - [200 local Linux process scenarios completed](evidence/recovery-local/results.json): four queues, five event profiles, five policies, two reset implementations, one repeat. All 560 still-authorized reports committed; no forbidden report-store effects were observed. These are repeated synthetic fixtures, not 200 independent cyberattacks.
 
@@ -41,7 +41,11 @@ The [interpreter diagnostic](https://github.com/Abhishekpundir23/cohortguard-lab
 
 The paper and artifact used older environments, including Linux 5.4 and a Python 3.8.2 runtime. No matching public compatibility patch was found in the targeted search. These failures establish an unsupported integration on the tested configurations, not a demonstrated security defect in Groundhog or an advantage for this candidate. [Compatibility research](research/groundhog-compatibility.md)
 
-A final same-machine CDLL/PyDLL diagnostic tests the checkpoint-call boundary while keeping the interpreter and upstream build fixed. Its outcome is recorded separately; no unavailable, emulated or modeled reset is counted as a successful Groundhog measurement.
+The [final same-machine FFI diagnostic](https://github.com/Abhishekpundir23/cohortguard-lab/actions/runs/51831224471) kept Python 3.12, the upstream build and the AMD EPYC 7763 runner fixed. **CDLL completed 47/50 traces, with three first-reset SIGSEGVs. PyDLL failed during calibration because restoration returned to the current call rather than the checkpoint; no PyDLL workload traces ran.** Keeping the GIL across the native call did not fix this integration. The bounded diagnostic sequence stopped. [Final records and raw evidence](evidence/groundhog-ffi-diagnostic/)
+
+Actual upstream Groundhog was exercised; it was not replaced by a model. The incomplete/unstable runs do not support a comparative performance claim, and successful-case timings are not an unconditional baseline. The independent multithreaded upstream timeout also remains unresolved. No unavailable, emulated or modeled reset is counted as a successful Groundhog measurement.
+
+Source provenance: all Python-module hashes in the completed local 200-case run match commit `6209f20359e08ecbf2a5b99d5bd44bcda5608b82`. The native attempts record their own commit/environment/source hashes. Later changes preserve per-case failures, add crash diagnostics and expose the FFI test option; earlier failures remain published.
 
 ## What this establishes
 

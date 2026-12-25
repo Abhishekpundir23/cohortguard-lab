@@ -1,0 +1,4882 @@
+{
+  "platform": "Linux-6.8.0-1077-azure-x86_64-with-glibc2.35",
+  "python": "3.12.16 (main, Oct 26 2026, 02:48:01) [GCC 11.4.0]",
+  "groundhog_shim_loader": "CDLL",
+  "evidence_type": "honest Linux process measurements and real SQLite sink effects",
+  "arbitrary_compromise_evaluation": false,
+  "workload": "independent reports; all grants initially permit one recipient; batch commit barrier",
+  "memory_limit": "not imposed; worker RSS excludes reset manager and controller",
+  "cpu_affinity": [
+    0
+  ],
+  "source_hashes": {
+    "cohortguard/__init__.py": "94e548b85723914dd5e667bd6ae92e26c1c68e107443957d5ec3399b26653b60",
+    "cohortguard/__main__.py": "842452e3ccc6cabf4ab07c4efb240e90527af7c7bc194cc0c85e8c1e930923a9",
+    "cohortguard/bench.py": "9b43401f7e2b84668328b5565d0fa4c6c63fa2be093f60ec9377e8c2516095bb",
+    "cohortguard/core.py": "12cc9331bc15bce175dfce1b00cc6091116325a918fc2d02a9e9bd64a788ece9",
+    "cohortguard/escrow.py": "63ffafa11bc201d8acbdb48e55eb9fe95e72aa9c7997f0d66e060fe23cd09128",
+    "cohortguard/preservation_smoke.py": "eb980a4f09bdee0535edb40bce980a8f24a0ec062f4e1c31a75b39badd44d9f4",
+    "cohortguard/process_runner.py": "0e3869fd948274f9e4b2a6888f9ffcc6a1c634e40b2b64999f3abdbfe3d5abb2",
+    "cohortguard/recovery.py": "5d78c5fd5bc88c227435987e733faacfb1d14ea594987055c82dbd909af598c7",
+    "cohortguard/recovery_bench.py": "e9a4e94397d204264e1a48065fcb39999d65317e418f748ed8f9f6c69941c317",
+    "cohortguard/replay_worker.py": "93da7aa5a0a555c185ffc0ebcd082fd82b76eb1c0ffd30ba83921818a947105c",
+    "cohortguard/sandbox.py": "25a0c315ca3294732d4a2199474bc536134f64b5af487bd00e1ba0454b44c91b",
+    "cohortguard/server.py": "20b52b701473327e12f6f09241e02c481af50c2750c76b2ee7e16cc5e97bafee",
+    "cohortguard/smoke.py": "91c4266bf71615ffddeef42a85933caa9e6f1a9d1cab5194364e6b381f55d643",
+    "cohortguard/worker.py": "c52d7bedd4fcd9c6c07d06949557d6b50084bc1cc3c1b6b3f8526b986fca1ec7"
+  },
+  "trials": 50,
+  "case_filter": "skewed-mid_before_capture-reset_each",
+  "timing_population": "completed cases only; failures are retained separately and fail the run",
+  "calibrations": {
+    "groundhog": {
+      "startup_ms": 39.00233699999944,
+      "reset_ms_samples": [
+        1.6720300000017119,
+        1.5881019999994805,
+        1.4532580000050643,
+        1.425916999998833,
+        1.437067000004788,
+        1.4434190000045533,
+        1.438100000001441,
+        1.4838160000039124,
+        1.4632970000008072,
+        1.4541890000003832,
+        1.446706000002962,
+        1.455122000002973,
+        1.4481980000056183,
+        1.4615229999961343,
+        1.443559999998456
+      ],
+      "reset_median_ms": 1.4532580000050643,
+      "task_ms_samples": {
+        "1": [
+          0.862734999998338,
+          0.7939759999970875,
+          0.7846880000030865,
+          0.7945569999989743,
+          0.7914310000032287
+        ],
+        "2": [
+          1.3790380000031632,
+          1.4002380000022185,
+          1.3543810000058443,
+          1.348790999998073,
+          1.3682279999969182
+        ],
+        "8": [
+          4.821803999995211,
+          4.802607999998543,
+          4.827976000001399,
+          4.894069999998862,
+          4.842472999996517
+        ]
+      },
+      "task_median_ms": {
+        "1": 0.7939759999970875,
+        "2": 1.3682279999969182,
+        "8": 4.827976000001399
+      },
+      "note": "Calibration is shared setup, reported separately; five samples per task size."
+    }
+  },
+  "unavailable": {},
+  "cases": [
+    {
+      "case_id": "groundhog-0-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 0,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 97.63540600000198,
+      "post_start_ms_including_planning": 48.23190499999441,
+      "planning_ms": 0.027391999999792915,
+      "startup_ms": 38.91788800000029,
+      "resets": 4,
+      "reset_ms": 6.403494999986492,
+      "reported_compute_cpu_ms": 10.61617,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        92.1147359999992,
+        93.8972739999997,
+        95.97520900000234,
+        97.63327200000305
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.027391999999792915
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-1-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 1,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 94.64993300000657,
+      "post_start_ms_including_planning": 46.9962069999994,
+      "planning_ms": 0.014317000001540237,
+      "startup_ms": 38.65587399999981,
+      "resets": 4,
+      "reset_ms": 6.327719000012166,
+      "reported_compute_cpu_ms": 10.527384,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        90.511326000005,
+        91.82773600000615,
+        93.27236700000441,
+        94.64770800000366
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.014317000001540237
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-2-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 2,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 92.15217700000267,
+      "post_start_ms_including_planning": 45.48665400000118,
+      "planning_ms": 0.012834999999711272,
+      "startup_ms": 38.721537999997224,
+      "resets": 4,
+      "reset_ms": 6.531986999995354,
+      "reported_compute_cpu_ms": 10.507799,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        88.24605900000648,
+        89.52878500000594,
+        90.88538100000676,
+        92.15051400000362
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012834999999711272
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-3-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 3,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 93.52317900000173,
+      "post_start_ms_including_planning": 46.36978600000674,
+      "planning_ms": 0.012734000002012635,
+      "startup_ms": 39.39928400000525,
+      "resets": 4,
+      "reset_ms": 6.577331000002573,
+      "reported_compute_cpu_ms": 10.547362,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        88.79650400000116,
+        90.69549200000182,
+        92.18106000000148,
+        93.52146500000202
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012734000002012635
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-4-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 4,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 92.60139900000297,
+      "post_start_ms_including_planning": 45.652221000004545,
+      "planning_ms": 0.013395000003413315,
+      "startup_ms": 38.862745000002974,
+      "resets": 4,
+      "reset_ms": 6.671920000002274,
+      "reported_compute_cpu_ms": 10.596782999999999,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        88.6428260000045,
+        90.01085400000619,
+        91.29332500000942,
+        92.5997260000031
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013395000003413315
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-5-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 5,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 99.66142199999695,
+      "post_start_ms_including_planning": 52.03823599999424,
+      "planning_ms": 0.013402999996969811,
+      "startup_ms": 39.4752620000034,
+      "resets": 4,
+      "reset_ms": 6.598783999997693,
+      "reported_compute_cpu_ms": 10.95265,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        95.14743199999742,
+        96.74587699999648,
+        98.16464199999331,
+        99.65988899999445
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013402999996969811
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-6-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 6,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 91.43447199999599,
+      "post_start_ms_including_planning": 44.538449999997454,
+      "planning_ms": 0.013623999997491865,
+      "startup_ms": 38.566115000001844,
+      "resets": 4,
+      "reset_ms": 6.284131000001025,
+      "reported_compute_cpu_ms": 10.499461,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        87.64271599999773,
+        88.89135899999445,
+        90.15796199999926,
+        91.43277899999447
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013623999997491865
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-7-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 7,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 91.18829799999872,
+      "post_start_ms_including_planning": 45.04017399999327,
+      "planning_ms": 0.012921999996251543,
+      "startup_ms": 38.46856700000245,
+      "resets": 4,
+      "reset_ms": 6.397675999991748,
+      "reported_compute_cpu_ms": 10.519630000000001,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        87.04497600000138,
+        88.4191039999962,
+        89.67798399999793,
+        91.18666499999506
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012921999996251543
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-8-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 8,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 96.62624099999562,
+      "post_start_ms_including_planning": 49.942252999990444,
+      "planning_ms": 0.012821999995082933,
+      "startup_ms": 38.68751400000292,
+      "resets": 4,
+      "reset_ms": 6.406903000012676,
+      "reported_compute_cpu_ms": 10.569192000000001,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        92.64700199999254,
+        93.94262499999684,
+        95.23234799999614,
+        96.62465799999609
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012821999995082933
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-9-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 9,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 93.63611700000263,
+      "post_start_ms_including_planning": 47.469491000001085,
+      "planning_ms": 0.01355300000227544,
+      "startup_ms": 38.34867999999858,
+      "resets": 4,
+      "reset_ms": 6.351627000007909,
+      "reported_compute_cpu_ms": 10.530088999999998,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        89.84310900000025,
+        91.14994099999763,
+        92.36337299999775,
+        93.63445399999648
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.01355300000227544
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-10-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 10,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 92.43746099999584,
+      "post_start_ms_including_planning": 45.718583999999396,
+      "planning_ms": 0.012441999999168729,
+      "startup_ms": 38.99434300000593,
+      "resets": 4,
+      "reset_ms": 6.292506000001197,
+      "reported_compute_cpu_ms": 10.531402,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        88.28211899999872,
+        89.65562699999907,
+        91.14298999999448,
+        92.43589899999449
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012441999999168729
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-11-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 11,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 120.98855199999292,
+      "post_start_ms_including_planning": 74.47041100000007,
+      "planning_ms": 0.013762999998334635,
+      "startup_ms": 38.86586200000153,
+      "resets": 4,
+      "reset_ms": 7.182571999997833,
+      "reported_compute_cpu_ms": 10.774125999999999,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        117.0283859999941,
+        118.42451199999715,
+        119.68747899999244,
+        120.98687899999305
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013762999998334635
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-12-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 12,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 92.3033479999944,
+      "post_start_ms_including_planning": 45.64484099999788,
+      "planning_ms": 0.013513999995495851,
+      "startup_ms": 38.64796999999953,
+      "resets": 4,
+      "reset_ms": 6.385186000002818,
+      "reported_compute_cpu_ms": 10.484725,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        88.42650599999757,
+        89.67738199999786,
+        90.97134299999254,
+        92.3015149999955
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013513999995495851
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-14-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 14,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 92.23379899999173,
+      "post_start_ms_including_planning": 44.829457999988165,
+      "planning_ms": 0.013745999993375335,
+      "startup_ms": 39.498828999995794,
+      "resets": 4,
+      "reset_ms": 6.407596999999043,
+      "reported_compute_cpu_ms": 10.523414,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        88.43568099999288,
+        89.70420799999346,
+        91.04236599998927,
+        92.23209599998938
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013745999993375335
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-15-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 15,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 92.14406200000269,
+      "post_start_ms_including_planning": 45.26350700000137,
+      "planning_ms": 0.014376999999399231,
+      "startup_ms": 39.145148999999435,
+      "resets": 4,
+      "reset_ms": 6.380437000004235,
+      "reported_compute_cpu_ms": 10.681241,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        88.32781000000267,
+        89.5881220000021,
+        90.94361100000015,
+        92.14262900000136
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.014376999999399231
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-16-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 16,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 93.49218599999887,
+      "post_start_ms_including_planning": 46.511425999995026,
+      "planning_ms": 0.012933999997244428,
+      "startup_ms": 38.869675000000825,
+      "resets": 4,
+      "reset_ms": 6.33340899999979,
+      "reported_compute_cpu_ms": 10.589860000000002,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        89.53380999999894,
+        90.81778600000234,
+        92.16070200000104,
+        93.49062399999752
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012933999997244428
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-17-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 17,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 94.04143200000448,
+      "post_start_ms_including_planning": 47.255784999997275,
+      "planning_ms": 0.01269399999870302,
+      "startup_ms": 38.678638000000376,
+      "resets": 4,
+      "reset_ms": 6.584528000011858,
+      "reported_compute_cpu_ms": 10.744049,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        90.013165000002,
+        91.41006200000135,
+        92.71635900000064,
+        94.03983900000412
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.01269399999870302
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-18-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 18,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 93.09352400000392,
+      "post_start_ms_including_planning": 45.92773700000663,
+      "planning_ms": 0.012965000003362093,
+      "startup_ms": 39.26677599999806,
+      "resets": 4,
+      "reset_ms": 6.824585000011041,
+      "reported_compute_cpu_ms": 10.509419,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        88.78954200000067,
+        90.13870000000423,
+        91.77955199999843,
+        93.09200100000226
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012965000003362093
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-19-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 19,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 92.90923900000081,
+      "post_start_ms_including_planning": 45.61914100000308,
+      "planning_ms": 0.012634000000844026,
+      "startup_ms": 39.23290399999502,
+      "resets": 4,
+      "reset_ms": 6.482456999997055,
+      "reported_compute_cpu_ms": 10.554755,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        88.91518600000126,
+        90.1720310000016,
+        91.45107799999863,
+        92.90768599999666
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012634000000844026
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-20-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 20,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 91.80603099999729,
+      "post_start_ms_including_planning": 45.131210000000976,
+      "planning_ms": 0.012873999999385433,
+      "startup_ms": 38.732859999996094,
+      "resets": 4,
+      "reset_ms": 6.388661000009677,
+      "reported_compute_cpu_ms": 10.555114999999999,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        87.78037799999794,
+        89.2609209999975,
+        90.53829500000177,
+        91.80447800000024
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012873999999385433
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-21-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 21,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 93.03990400000117,
+      "post_start_ms_including_planning": 46.78038799999484,
+      "planning_ms": 0.01300499999956628,
+      "startup_ms": 38.593950000006316,
+      "resets": 4,
+      "reset_ms": 6.307018999997638,
+      "reported_compute_cpu_ms": 10.52481,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        89.23161700000293,
+        90.52200500000396,
+        91.7837100000014,
+        93.03842100000281
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.01300499999956628
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-22-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 22,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 94.27414499999998,
+      "post_start_ms_including_planning": 47.36951600000339,
+      "planning_ms": 0.013393999999777861,
+      "startup_ms": 38.77100100000064,
+      "resets": 4,
+      "reset_ms": 6.3350630000016395,
+      "reported_compute_cpu_ms": 10.663508,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        90.45787399999483,
+        91.73399499999846,
+        93.01610800000049,
+        94.27271199999865
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013393999999777861
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-23-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 23,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 94.51360099999562,
+      "post_start_ms_including_planning": 47.654667999999845,
+      "planning_ms": 0.013433999995982049,
+      "startup_ms": 38.63448599999941,
+      "resets": 4,
+      "reset_ms": 6.374425999993605,
+      "reported_compute_cpu_ms": 10.558394,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        90.56688599999774,
+        91.92377799999463,
+        93.16404299999448,
+        94.51198799999361
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013433999995982049
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-24-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 24,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 93.21219499999955,
+      "post_start_ms_including_planning": 46.84622999999988,
+      "planning_ms": 0.01233300000080817,
+      "startup_ms": 38.779736999998704,
+      "resets": 4,
+      "reset_ms": 6.747450000005983,
+      "reported_compute_cpu_ms": 10.552750000000001,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        89.514654999995,
+        90.79157800000104,
+        92.04559799999856,
+        93.21051199999886
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.01233300000080817
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-25-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 25,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 91.56894600000243,
+      "post_start_ms_including_planning": 45.734144000000754,
+      "planning_ms": 0.012543000003972793,
+      "startup_ms": 38.72783999999996,
+      "resets": 4,
+      "reset_ms": 6.3450809999991975,
+      "reported_compute_cpu_ms": 10.658249,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        87.79384200000351,
+        89.06044500000121,
+        90.22186300000357,
+        91.5672130000047
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012543000003972793
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-26-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 26,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 92.26699399999916,
+      "post_start_ms_including_planning": 46.33268799999257,
+      "planning_ms": 0.012923999996417024,
+      "startup_ms": 38.6217090000045,
+      "resets": 4,
+      "reset_ms": 6.3172360000081085,
+      "reported_compute_cpu_ms": 10.534426,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        88.5811559999965,
+        89.75679899999989,
+        90.97577400000034,
+        92.26543100000129
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012923999996417024
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-27-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 27,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 95.63870499999894,
+      "post_start_ms_including_planning": 48.93584599999201,
+      "planning_ms": 0.013394999996307888,
+      "startup_ms": 39.25158499999526,
+      "resets": 4,
+      "reset_ms": 6.818724000005716,
+      "reported_compute_cpu_ms": 10.678596,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        91.64042399999772,
+        92.97400299999481,
+        94.25552399999759,
+        95.63716199999561
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013394999996307888
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-29-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 29,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 95.82030300000355,
+      "post_start_ms_including_planning": 48.67048100000204,
+      "planning_ms": 0.018484000001706136,
+      "startup_ms": 38.907012000002794,
+      "resets": 4,
+      "reset_ms": 6.512031000006857,
+      "reported_compute_cpu_ms": 10.551097,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        92.16258800000787,
+        93.44004200000455,
+        94.6234200000049,
+        95.81888100000668
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.018484000001706136
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-30-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 30,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 92.83105800000158,
+      "post_start_ms_including_planning": 46.135411999998155,
+      "planning_ms": 0.013355999996633727,
+      "startup_ms": 38.59806500000218,
+      "resets": 4,
+      "reset_ms": 6.360708999991971,
+      "reported_compute_cpu_ms": 10.671885,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        89.19479200000069,
+        90.40667400000046,
+        91.58102499999643,
+        92.82952399999544
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013355999996633727
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-31-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 31,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 91.81576200000308,
+      "post_start_ms_including_planning": 45.76727399999925,
+      "planning_ms": 0.013756000001308166,
+      "startup_ms": 38.882845999999915,
+      "resets": 4,
+      "reset_ms": 6.425430000000176,
+      "reported_compute_cpu_ms": 10.562710999999998,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        86.08929600000437,
+        89.27490100000313,
+        90.65016699999973,
+        91.8141990000052
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013756000001308166
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-32-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 32,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 89.04344700000877,
+      "post_start_ms_including_planning": 43.00158200000226,
+      "planning_ms": 0.012803000004169007,
+      "startup_ms": 38.794371000001604,
+      "resets": 4,
+      "reset_ms": 6.31125699999302,
+      "reported_compute_cpu_ms": 10.551174,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        85.31854700000707,
+        86.5737790000054,
+        87.7734880000034,
+        89.04187400000296
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012803000004169007
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-34-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 34,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 91.93610499999494,
+      "post_start_ms_including_planning": 44.068031000001895,
+      "planning_ms": 0.012832999999545791,
+      "startup_ms": 38.98043899999948,
+      "resets": 4,
+      "reset_ms": 6.396948000009672,
+      "reported_compute_cpu_ms": 10.569363000000001,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        88.20996200000053,
+        89.47405099999628,
+        90.69479899999777,
+        91.9343319999939
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012832999999545791
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-35-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 35,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 93.92873499999865,
+      "post_start_ms_including_planning": 44.744514999997875,
+      "planning_ms": 0.012884000000212836,
+      "startup_ms": 38.93487399999884,
+      "resets": 4,
+      "reset_ms": 6.3881799999947475,
+      "reported_compute_cpu_ms": 10.579840999999998,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        90.15644499999809,
+        91.50455099999988,
+        92.75709799999987,
+        93.92711099999929
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012884000000212836
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-36-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 36,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 90.18943599999574,
+      "post_start_ms_including_planning": 43.91215199999721,
+      "planning_ms": 0.012953999998899235,
+      "startup_ms": 38.751591999997004,
+      "resets": 4,
+      "reset_ms": 6.367793000002564,
+      "reported_compute_cpu_ms": 10.49896,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        85.98373799999592,
+        87.67474399999742,
+        88.90750399999803,
+        90.18794400000019
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012953999998899235
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-37-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 37,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 89.10200799999757,
+      "post_start_ms_including_planning": 43.157813999997074,
+      "planning_ms": 0.012943999998071831,
+      "startup_ms": 38.83151200000157,
+      "resets": 4,
+      "reset_ms": 6.359916999997495,
+      "reported_compute_cpu_ms": 10.661423,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        85.55813499999942,
+        86.81290599999869,
+        87.95434599999652,
+        89.10043499999887
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012943999998071831
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-38-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 38,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 89.97777199999746,
+      "post_start_ms_including_planning": 43.7486860000007,
+      "planning_ms": 0.012863999998558029,
+      "startup_ms": 38.84877400000164,
+      "resets": 4,
+      "reset_ms": 6.415561000004288,
+      "reported_compute_cpu_ms": 10.582509,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        86.23093999999298,
+        87.43220199999513,
+        88.68607199999445,
+        89.97581799999921
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012863999998558029
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-39-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 39,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 90.51557599999427,
+      "post_start_ms_including_planning": 44.69821799999352,
+      "planning_ms": 0.012843999996903221,
+      "startup_ms": 38.51329799999803,
+      "resets": 4,
+      "reset_ms": 6.520207999997751,
+      "reported_compute_cpu_ms": 11.054338,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        86.48197899999133,
+        87.67148899999455,
+        89.25772899999629,
+        90.51402299999722
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012843999996903221
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-40-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 40,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 90.2009289999981,
+      "post_start_ms_including_planning": 43.840608000003556,
+      "planning_ms": 0.013676000001794364,
+      "startup_ms": 38.94040400000165,
+      "resets": 4,
+      "reset_ms": 6.443404000002317,
+      "reported_compute_cpu_ms": 10.592095999999998,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        86.51326800000447,
+        87.76335000000302,
+        88.9643010000043,
+        90.19938600000188
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013676000001794364
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-41-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 41,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 91.61775200000477,
+      "post_start_ms_including_planning": 44.84669600000046,
+      "planning_ms": 0.012584000003812434,
+      "startup_ms": 39.104830999995954,
+      "resets": 4,
+      "reset_ms": 6.430188999992481,
+      "reported_compute_cpu_ms": 10.832084,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        87.81160899999918,
+        89.0392710000043,
+        90.45634499999977,
+        91.61603900000159
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012584000003812434
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-42-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 42,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 96.09163100000728,
+      "post_start_ms_including_planning": 49.18534200000835,
+      "planning_ms": 0.012995000005844304,
+      "startup_ms": 38.974757999994836,
+      "resets": 4,
+      "reset_ms": 6.918869999992694,
+      "reported_compute_cpu_ms": 10.582927,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        92.28869500000769,
+        93.56182100000865,
+        94.7854140000075,
+        96.09003800000693
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012995000005844304
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-43-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 43,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 93.78510600000567,
+      "post_start_ms_including_planning": 47.49645100000777,
+      "planning_ms": 0.012824000002353841,
+      "startup_ms": 39.23683699999714,
+      "resets": 4,
+      "reset_ms": 6.533522000012226,
+      "reported_compute_cpu_ms": 10.42382,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        89.3106470000049,
+        90.92248400000358,
+        92.43874400000607,
+        93.78360300000566
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012824000002353841
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-44-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 44,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 91.84696100000167,
+      "post_start_ms_including_planning": 44.112335000001224,
+      "planning_ms": 0.013344999999276297,
+      "startup_ms": 39.289485999994156,
+      "resets": 4,
+      "reset_ms": 6.56663399999502,
+      "reported_compute_cpu_ms": 10.700477,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        87.69861999999762,
+        89.33708699999698,
+        90.61927899999489,
+        91.8453369999952
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013344999999276297
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-45-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 45,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 93.1997749999951,
+      "post_start_ms_including_planning": 45.975152000004016,
+      "planning_ms": 0.01409699999754821,
+      "startup_ms": 39.55383899999987,
+      "resets": 4,
+      "reset_ms": 6.617517999991662,
+      "reported_compute_cpu_ms": 10.678493999999999,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        89.4304309999967,
+        90.6114849999966,
+        91.82220399999608,
+        93.19817199999392
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.01409699999754821
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-46-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 46,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 93.09422599999806,
+      "post_start_ms_including_planning": 46.62694700000003,
+      "planning_ms": 0.012673000000518186,
+      "startup_ms": 39.33717400000347,
+      "resets": 4,
+      "reset_ms": 6.641635000001145,
+      "reported_compute_cpu_ms": 10.545686000000002,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        89.42065099999752,
+        90.66788900000233,
+        91.83599800000053,
+        93.09264299999853
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.012673000000518186
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-47-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 47,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 92.57127300001144,
+      "post_start_ms_including_planning": 45.844278000004124,
+      "planning_ms": 0.0129850000050169,
+      "startup_ms": 39.12351599999653,
+      "resets": 4,
+      "reset_ms": 6.440979000011282,
+      "reported_compute_cpu_ms": 10.607071,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        88.91056200000946,
+        90.11225400001166,
+        91.40068800000734,
+        92.5697200000073
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.0129850000050169
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-48-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 48,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 92.39045300000726,
+      "post_start_ms_including_planning": 46.37889400000006,
+      "planning_ms": 0.013184000003718666,
+      "startup_ms": 38.889389000004826,
+      "resets": 4,
+      "reset_ms": 6.32174700000121,
+      "reported_compute_cpu_ms": 10.732497,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        88.63631800000604,
+        89.83688800000778,
+        91.22079000000838,
+        92.38877000000656
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.013184000003718666
+      },
+      "revoked": [
+        "A"
+      ]
+    },
+    {
+      "case_id": "groundhog-49-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 49,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "completed",
+      "wall_ms_including_planning_startup_and_store": 160.38913199999882,
+      "post_start_ms_including_planning": 113.85216200000059,
+      "planning_ms": 0.0133550000001037,
+      "startup_ms": 38.654761000003646,
+      "resets": 4,
+      "reset_ms": 7.070433999984971,
+      "reported_compute_cpu_ms": 14.271473,
+      "worker_peak_rss_kib": 11392,
+      "commit_times_ms": [
+        156.27980299999678,
+        157.64742599999693,
+        158.93807399999815,
+        160.38738799999663
+      ],
+      "allowed_tasks": 4,
+      "committed": 4,
+      "canceled": 2,
+      "preserved": 4,
+      "repaired": 0,
+      "replay_work_units": 0,
+      "executed_work_units": 19,
+      "escrow_bytes": 382,
+      "forbidden_effects": 0,
+      "trace": [
+        {
+          "event": "capture",
+          "task": "0",
+          "sources": [
+            "A"
+          ],
+          "epoch": 1
+        },
+        {
+          "event": "capture",
+          "task": "1",
+          "sources": [
+            "B"
+          ],
+          "epoch": 2
+        },
+        {
+          "event": "revoke",
+          "source": "A",
+          "after_task_position": 3,
+          "stage": "before_capture"
+        },
+        {
+          "event": "capture",
+          "task": "2",
+          "sources": [
+            "C"
+          ],
+          "epoch": 3
+        },
+        {
+          "event": "capture",
+          "task": "4",
+          "sources": [
+            "B"
+          ],
+          "epoch": 4
+        },
+        {
+          "event": "capture",
+          "task": "5",
+          "sources": [
+            "C"
+          ],
+          "epoch": 5
+        }
+      ],
+      "plan": {
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "collateral_repair_by_source": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "worst_collateral_repair": 0.0,
+        "initial_reset_cost": 7266.290000025321,
+        "objective": 7266.290000025321,
+        "planning_ms": 0.0133550000001037
+      },
+      "revoked": [
+        "A"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "case_id": "groundhog-13-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 13,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "failed",
+      "error": "RuntimeError: reset process exited before completing the protocol"
+    },
+    {
+      "case_id": "groundhog-28-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 28,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "failed",
+      "error": "RuntimeError: reset process exited before completing the protocol"
+    },
+    {
+      "case_id": "groundhog-33-skewed-mid_before_capture-reset_each",
+      "engine": "groundhog",
+      "trial": 33,
+      "queue": "skewed",
+      "events": "mid_before_capture",
+      "policy": "reset_each",
+      "status": "failed",
+      "error": "RuntimeError: reset process exited before completing the protocol"
+    }
+  ],
+  "source_unchanged": true,
+  "summary": [
+    {
+      "engine": "groundhog",
+      "policy": "reset_each",
+      "cases": 47,
+      "committed": 188,
+      "allowed_tasks": 188,
+      "preserved": 188,
+      "repaired": 0,
+      "forbidden_effects": 0,
+      "mean_wall_ms": 94.96638740425551,
+      "mean_post_start_ms": 48.16710610638247,
+      "total_resets": 188,
+      "total_replay_work": 0
+    }
+  ]
+}

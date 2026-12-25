@@ -34,7 +34,7 @@ The upstream `make all` sets `cap_sys_ptrace,cap_sys_admin+ep` on the manager. T
 
 The original `test.sh` always exits zero, including when its text report says FAILED. Our harness checks process exit, error output, and exactly four restore samples for five invocations. For hello-world it also checks that the sequence resets to zero five times. Logs are drained completely and retained with bounded head/tail, total byte count, and digest. A failed prerequisite must stay visible; it must not be renamed a simulated success.
 
-Native CI results are recorded separately after dispatch and evidence inspection. Local build/emulation failures above are retained regardless of the native result.
+Native CI and two bounded diagnostics were subsequently executed. The first native run passed 12/13 upstream checks and then encountered a worker crash during the application benchmark. Repeated Python 3.12 traces and a same-host FFI diagnostic reproduced first-reset failures; Python 3.10 and PyDLL variants failed during calibration. See [the complete measured outcome](../PRESERVATION_RESULTS.md) and its linked raw artifacts. The integration remains unstable on the tested configurations; neither original-environment compatibility nor a comparative speedup has been established. All local and native failures are retained.
 
 ## Fair comparison requirements
 

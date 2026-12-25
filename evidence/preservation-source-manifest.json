@@ -1,0 +1,41 @@
+{
+  "verified_source_commit": "1d361553f11d5811c02aca0bbd678f42d9ba68b7",
+  "source_sha256": {
+    "cohortguard/__init__.py": "94e548b85723914dd5e667bd6ae92e26c1c68e107443957d5ec3399b26653b60",
+    "cohortguard/__main__.py": "842452e3ccc6cabf4ab07c4efb240e90527af7c7bc194cc0c85e8c1e930923a9",
+    "cohortguard/bench.py": "9b43401f7e2b84668328b5565d0fa4c6c63fa2be093f60ec9377e8c2516095bb",
+    "cohortguard/core.py": "12cc9331bc15bce175dfce1b00cc6091116325a918fc2d02a9e9bd64a788ece9",
+    "cohortguard/escrow.py": "63ffafa11bc201d8acbdb48e55eb9fe95e72aa9c7997f0d66e060fe23cd09128",
+    "cohortguard/preservation_smoke.py": "eb980a4f09bdee0535edb40bce980a8f24a0ec062f4e1c31a75b39badd44d9f4",
+    "cohortguard/process_runner.py": "0e3869fd948274f9e4b2a6888f9ffcc6a1c634e40b2b64999f3abdbfe3d5abb2",
+    "cohortguard/recovery.py": "5d78c5fd5bc88c227435987e733faacfb1d14ea594987055c82dbd909af598c7",
+    "cohortguard/recovery_bench.py": "e9a4e94397d204264e1a48065fcb39999d65317e418f748ed8f9f6c69941c317",
+    "cohortguard/replay_worker.py": "93da7aa5a0a555c185ffc0ebcd082fd82b76eb1c0ffd30ba83921818a947105c",
+    "cohortguard/sandbox.py": "25a0c315ca3294732d4a2199474bc536134f64b5af487bd00e1ba0454b44c91b",
+    "cohortguard/server.py": "20b52b701473327e12f6f09241e02c481af50c2750c76b2ee7e16cc5e97bafee",
+    "cohortguard/smoke.py": "91c4266bf71615ffddeef42a85933caa9e6f1a9d1cab5194364e6b381f55d643",
+    "cohortguard/worker.py": "c52d7bedd4fcd9c6c07d06949557d6b50084bc1cc3c1b6b3f8526b986fca1ec7",
+    "pyproject.toml": "e9074c447b8fbfe123594241d36d9f8a3d2542fc08f73b6c7aa225cd9204da25",
+    "scripts/groundhog_ci.sh": "d2a569b9f754b5efc40460fecc6e168303bff17a54c5d4afb65bf61905118f74",
+    "scripts/groundhog_official_tests.py": "65c945f2a0551e845283bea675feb90d3e308ec19fb2fcfbb3c6bf0e92cc37d7",
+    "tests/test_bench.py": "64908db055acc5a4c4b1185fe6ea0a8ea9777ddcef44147d1ecf7ab92a9c8806",
+    "tests/test_core.py": "e0264dcfb2679449a8266e6099f7b53d41ef508bc4e72edc499ae4dee5780144",
+    "tests/test_escrow.py": "f45761be3ec1b22d9e54c1d839faf21ab9b9c711275c197c5577cd276d7b01e2",
+    "tests/test_process_runner.py": "c420a2cef295e82e4c56e10420d15f847a58131471522b23065647f2a0ba1b4b",
+    "tests/test_protocol.py": "8f3dc201f569748880d29c360505b038962f98e4385da1720be4f4bfa7023586",
+    "tests/test_recovery.py": "72c5eb5e65fddd11e8e09e36952bd7646501ca97d35f29f317a457f0c9e00edc",
+    "tests/test_recovery_evidence.py": "b33fa6149da27dec7f59a3a55cc27e7ab4e8add328b3e51d7b9754b2f32d9996",
+    "tests/test_recovery_oracle.py": "6f44b4201551bd72b4c25aec149a9dda2fda4d7f04ce54ee32fd08fe423e804f",
+    "tests/test_server.py": "a3a08c754a14f3a6c757b48b52a8bebcc792f7eabb5ca8f43341ecadaaf56d45"
+  },
+  "native_unit_ci": {
+    "run_id": 51831343405,
+    "tests_passed": 88,
+    "url": "https://github.com/Abhishekpundir23/cohortguard-lab/actions/runs/51831343405"
+  },
+  "local_completed_performance_run_source_commit": "6209f20359e08ecbf2a5b99d5bd44bcda5608b82",
+  "local_performance_cases": 200,
+  "docker_preservation_checks_passed": 18,
+  "groundhog_comparison_status": "Real upstream exercised; tested integration unstable; no performance advantage established",
+  "novelty_status": "Unproven experimental objective; generic taint, escrow, replay and minimax enumeration are not claimed as new"
+}
