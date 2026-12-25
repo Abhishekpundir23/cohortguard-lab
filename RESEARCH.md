@@ -1,5 +1,7 @@
 # Research decision: first mechanism rejected as an invention
 
+The follow-up [preservation mechanism](PRESERVATION.md) and [measured comparisons](PRESERVATION_RESULTS.md) are now implemented. The original rejection and prior-art record below remain valid.
+
 Checked 25 December 2026. Target: one report-export server workload. The research question is protection against harmful effects after a worker is compromised, irrespective of whether its attacker used AI.
 
 The first proposed rule was to authorize output against every source the worker could have retained, recheck current authority, and regenerate legitimate jobs in clean workers after a conflict. We implemented and tested this rule. It is conventional conservative information-flow control with transactional release and isolation; a new implementation or name does not make it a new invention.

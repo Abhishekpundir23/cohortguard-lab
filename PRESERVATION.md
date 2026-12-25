@@ -8,6 +8,15 @@ One sequential report server processes a known queue of independent reports. Eac
 
 The trusted broker records input exposure before delivery. The escrow copies complete bytes and the full accumulated exposure at that instant. It accepts no worker-provided origin claims. If output A was captured before source B was delivered, later exposure to B cannot change those stored bytes. An A output captured after reading B must retain B in its source set, even if the worker says it used only A.
 
+```mermaid
+flowchart LR
+    Earlier["A report captured with sources {A}"] -->|B revoked| Preserve[Keep immutable authorized bytes]
+    Later["A report captured with sources {A, B}"] -->|B revoked| Hold[Hold contaminated bytes]
+    Hold --> Replay[Recompute from A in a clean worker]
+    Preserve --> Gate[Recheck authority at atomic commit]
+    Replay --> Gate
+```
+
 `EscrowController.commit_artifact` rechecks every captured source's current revocation, expiry, destination and budgets in the same SQLite transaction as the actual report insertion. Worker retirement prevents new captures but does not destroy earlier escrow. Unknown provenance invalidates all pending artifacts from that epoch, including late-discovered faults. Immutable grants cannot be resurrected with the same ID. The SQLite store is the protected effect; no remote-delivery guarantee is implied.
 
 All ledger mutations after enabling escrow must use `EscrowController`. The broker, store, host, reset implementation and operator remain trusted. The API is for the coordinator, not a worker-accessible control plane. There is no classifier, permission prediction, or newly designed cryptography.
@@ -78,6 +87,8 @@ python3 -m cohortguard.recovery_bench --output work/recovery-gh \
 ```
 
 Alternatively dispatch **Groundhog native baseline** in GitHub Actions. Its artifact contains environment details, pinned upstream commit/license, build logs, official test observations, every synthetic ledger and the shared-workload results. Output directories must be new. A missing or failed Groundhog backend is recorded as unavailable and the command fails; it never silently substitutes another engine.
+
+The harness journals each started/completed/failed case and saves incremental results. A reset failure remains a failed case and makes the run fail. Timings in an incomplete run describe completed cases only and cannot establish an unconditional performance advantage. The separate interpreter and FFI diagnostic workflows narrow compatibility failures; they explicitly do not run or pass the full upstream suite. FFI diagnostics can select `COHORTGUARD_SHIM_LOADER=CDLL` or `PyDLL`, recorded in evidence, without changing upstream source.
 
 ## Reading the results
 

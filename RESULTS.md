@@ -1,5 +1,7 @@
 # First server-workload prototype: measured results
 
+This file preserves the first experiment. See [permission-change preservation results](PRESERVATION_RESULTS.md) for the newer prototype and reset comparisons.
+
 25 December 2026. **The prototype is implemented and locally tested. A genuinely new defensive mechanism has not been established.** The first release rule was rejected as an invention because it matched the conventional information-flow baseline.
 
 ## What was built
