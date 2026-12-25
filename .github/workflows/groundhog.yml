@@ -14,8 +14,6 @@ jobs:
   native-baseline:
     runs-on: ubuntu-22.04
     timeout-minutes: 20
-    env:
-      COHORTGUARD_HOSTED_RUNNER: ${{ runner.environment }}
     steps:
       - name: Check out the research prototype
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
@@ -32,6 +30,8 @@ jobs:
       - name: Verify local policy and recovery tests
         run: python3 -m unittest discover -s tests -v
       - name: Build and measure pinned upstream Groundhog
+        env:
+          COHORTGUARD_HOSTED_RUNNER: ${{ runner.environment }}
         run: bash scripts/groundhog_ci.sh "$RUNNER_TEMP/groundhog-evidence"
       - name: Preserve evidence even on failure
         if: always()
