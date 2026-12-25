@@ -244,6 +244,7 @@ def main(argv=None):
     output.mkdir(parents=True)
     manifest = source_hashes()
     report = {"platform": platform.platform(), "python": sys.version,
+              "groundhog_shim_loader": os.environ.get("COHORTGUARD_SHIM_LOADER", "CDLL"),
               "evidence_type": "honest Linux process measurements and real SQLite sink effects",
               "arbitrary_compromise_evaluation": False,
               "workload": "independent reports; all grants initially permit one recipient; batch commit barrier",

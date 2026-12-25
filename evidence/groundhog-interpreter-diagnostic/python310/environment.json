@@ -1,0 +1,19 @@
+{
+  "platform": "Linux-6.8.0-1077-azure-x86_64-with-glibc2.35",
+  "machine": "x86_64",
+  "python": "3.10.22 (main, Oct  1 2026, 14:31:30) [GCC 11.4.0]",
+  "python_executable": "/opt/hostedtoolcache/Python/3.10.22/x64/bin/python3",
+  "cpu_count": 4,
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "kernel": "6.8.0-1077-azure",
+  "gcc": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.4) 11.4.0",
+  "prototype_commit": "e4ecf27f3c82e46376a68b27db3a5800b3f0d4a8",
+  "github_run_id": "51830680064",
+  "github_run_attempt": "1",
+  "scope": "Synthetic local workload on native hosted Linux; not a production containment evaluation"
+}

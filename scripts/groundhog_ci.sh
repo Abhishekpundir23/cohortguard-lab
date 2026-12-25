@@ -52,6 +52,8 @@ metadata = {
 }
 pathlib.Path(sys.argv[1]).write_text(json.dumps(metadata, indent=2) + "\n")
 PY
+lscpu --json > "$evidence_dir/lscpu.json"
+capsh --print > "$evidence_dir/runner-capabilities.txt"
 
 (
   cd "$upstream_dir"
@@ -64,6 +66,31 @@ PY
 # No sysctl, kernel, host firewall, or global privilege policy is changed.
 sudo setcap cap_sys_ptrace,cap_sys_admin+ep "$upstream_dir/build/groundhog-launcher"
 getcap "$upstream_dir/build/groundhog-launcher" | tee "$evidence_dir/manager-capabilities.txt"
+
+if [[ "${COHORTGUARD_FFI_DIAGNOSTIC:-false}" == true ]]; then
+  printf '%s\n' 'FFI DIAGNOSTIC ONLY: one runner/build; full official suite not run; CDLL and PyDLL attempts both retained.'
+  cd "$project_root"
+  benchmark_cpu="$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')"
+  overall_status=0
+  for loader in CDLL PyDLL; do
+    set +e
+    COHORTGUARD_SHIM_LOADER="$loader" taskset --cpu-list "$benchmark_cpu" \
+      python3 -m cohortguard.recovery_bench \
+      --output "$evidence_dir/workload-$loader" \
+      --groundhog-launcher "$upstream_dir/build/groundhog-launcher" \
+      --groundhog-library "$upstream_dir/build/groundhog-tracee-lib.so" \
+      --engines groundhog --trials 50 \
+      --case-filter skewed-mid_before_capture-reset_each
+    workload_status=$?
+    set -e
+    printf '{"diagnostic_only":true,"loader":"%s","official_exit_code":null,"official_suite":"not_run","workload_exit_code":%s}\n' \
+      "$loader" "$workload_status" > "$evidence_dir/stages-$loader.json"
+    if [[ "$workload_status" -ne 0 ]]; then
+      overall_status=1
+    fi
+  done
+  exit "$overall_status"
+fi
 
 if [[ "${COHORTGUARD_DIAGNOSTIC:-false}" == true ]]; then
   printf '%s\n' 'DIAGNOSTIC ONLY: the full official suite is not run and no suite pass is claimed.'

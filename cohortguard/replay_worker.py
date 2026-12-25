@@ -65,7 +65,12 @@ def main():
     json.dumps({"public": True})
     calculate(1)
     if mode == "groundhog":
-        library = ctypes.CDLL(sys.argv[2])
+        loader = os.environ.get("COHORTGUARD_SHIM_LOADER", "CDLL")
+        if loader not in {"CDLL", "PyDLL"}:
+            raise ValueError("unsupported Groundhog shim loader")
+        # Diagnostic only: compare a released-GIL FFI boundary with one that
+        # retains the GIL across checkpoint/restore. Upstream stays unchanged.
+        library = getattr(ctypes, loader)(sys.argv[2])
         loop(library)
     elif mode == "fork":
         while True:
