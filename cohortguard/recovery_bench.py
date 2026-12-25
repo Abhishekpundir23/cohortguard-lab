@@ -187,9 +187,11 @@ def run_case(tasks, events, selected_plan, engine, path, launcher=None, library=
             payload = compute(task, "repair-" + task.task_id)
             replay_work += task.work
             artifact = "repair-" + task.task_id
-            assert controller.capture_artifact("report-worker", epoch, task.source,
-                                               payload, artifact)["allowed"]
-            assert controller.commit_artifact(artifact, sink, task.task_id)["allowed"]
+            if not controller.capture_artifact("report-worker", epoch, task.source,
+                                                payload, artifact)["allowed"]:
+                raise AssertionError("clean repair capture failed")
+            if not controller.commit_artifact(artifact, sink, task.task_id)["allowed"]:
+                raise AssertionError("clean repair commit failed")
             repaired += 1
             commit_times.append((time.perf_counter()-started)*1000 + selected_plan["planning_ms"])
         elapsed = (time.perf_counter()-started)*1000 + selected_plan["planning_ms"]
@@ -232,12 +234,13 @@ def main(argv=None):
     parser.add_argument("--groundhog-library")
     parser.add_argument("--trials", type=int, default=2)
     parser.add_argument("--engines", default="exec,fork,groundhog")
+    parser.add_argument("--case-filter", default="", help="substring queue-event-policy filter for explicit diagnostics")
     args = parser.parse_args(argv)
     output = Path(args.output)
     if output.exists():
         raise ValueError("benchmark evidence directory must be fresh")
-    if not 1 <= args.trials <= 10:
-        raise ValueError("trials must be 1..10")
+    if not 1 <= args.trials <= 50:
+        raise ValueError("trials must be 1..50")
     output.mkdir(parents=True)
     manifest = source_hashes()
     report = {"platform": platform.platform(), "python": sys.version,
@@ -245,20 +248,37 @@ def main(argv=None):
               "arbitrary_compromise_evaluation": False,
               "workload": "independent reports; all grants initially permit one recipient; batch commit barrier",
               "memory_limit": "not imposed; worker RSS excludes reset manager and controller",
-              "cpu_affinity": sorted(os.sched_getaffinity(0)),
+              "cpu_affinity": sorted(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else None,
               "source_hashes": manifest, "trials": args.trials,
-              "calibrations": {}, "unavailable": {}, "cases": []}
+              "case_filter": args.case_filter,
+              "timing_population": "completed cases only; failures are retained separately and fail the run",
+              "calibrations": {}, "unavailable": {}, "cases": [], "failures": []}
+    def checkpoint():
+        temporary = output / "results.partial.tmp"
+        temporary.write_text(json.dumps(report, indent=2) + "\n")
+        temporary.replace(output / "results.partial.json")
+
+    def journal(value):
+        with (output / "cases.jsonl").open("a") as stream:
+            stream.write(json.dumps(value) + "\n")
+            stream.flush()
+            os.fsync(stream.fileno())
+
+    checkpoint()
     for engine in args.engines.split(","):
         if engine == "groundhog" and not (args.groundhog_launcher and args.groundhog_library):
             report["unavailable"][engine] = "real upstream binary/library not supplied; no substitution"
+            checkpoint()
             continue
         try:
             calibration = calibrate(engine, output / (engine + "-calibration"),
                                     args.groundhog_launcher, args.groundhog_library)
         except Exception as error:
             report["unavailable"][engine] = f"{type(error).__name__}: {error}"
+            checkpoint()
             continue
         report["calibrations"][engine] = calibration
+        checkpoint()
         for trial in range(args.trials):
             cases = []
             for queue_name, tasks in queues().items():
@@ -266,19 +286,36 @@ def main(argv=None):
                 plans = make_plans(tasks, calibration)
                 for event_name, events in event_sets(tasks).items():
                     for policy, selected in plans.items():
-                        cases.append((queue_name, tasks, event_name, events, policy, selected))
+                        if args.case_filter in f"{queue_name}-{event_name}-{policy}":
+                            cases.append((queue_name, tasks, event_name, events, policy, selected))
+            if not cases:
+                raise ValueError("case filter matched no fixture")
             random.Random(20261225 + trial).shuffle(cases)
             for index, (name, tasks, event_name, events, policy, selected) in enumerate(cases):
                 case_id = f"{engine}-{trial}-{name}-{event_name}-{policy}"
-                result = run_case(tasks, events, selected, engine, output / "cases" / case_id,
-                                  args.groundhog_launcher, args.groundhog_library)
-                report["cases"].append({"case_id": case_id, "engine": engine,
+                identity = {"case_id": case_id, "engine": engine,
                     "trial": trial, "queue": name, "events": event_name,
-                    "policy": policy, **result})
+                    "policy": policy}
+                journal({**identity, "status": "started"})
+                try:
+                    result = run_case(tasks, events, selected, engine, output / "cases" / case_id,
+                                      args.groundhog_launcher, args.groundhog_library)
+                except Exception as error:
+                    failure = {**identity, "status": "failed",
+                               "error": f"{type(error).__name__}: {error}"}
+                    report["failures"].append(failure)
+                    journal(failure)
+                    print(f"FAILED {case_id}: {failure['error']}", flush=True)
+                else:
+                    observation = {**identity, "status": "completed", **result}
+                    report["cases"].append(observation)
+                    journal(observation)
+                checkpoint()
                 if index % 25 == 0:
                     print(f"{engine} trial {trial+1}: {index+1}/{len(cases)}", flush=True)
     report["source_unchanged"] = manifest == source_hashes()
     if not report["source_unchanged"]:
+        checkpoint()
         raise RuntimeError("source changed during experiment")
     grouped = defaultdict(list)
     for row in report["cases"]:
@@ -297,8 +334,11 @@ def main(argv=None):
             "total_replay_work": sum(r["replay_work_units"] for r in rows)})
     report["summary"] = summary
     (output / "results.json").write_text(json.dumps(report, indent=2) + "\n")
-    print(json.dumps({"cases": len(report["cases"]), "unavailable": report["unavailable"],
+    print(json.dumps({"cases": len(report["cases"]), "failures": len(report["failures"]),
+                      "unavailable": report["unavailable"],
                       "summary": summary}, indent=2))
+    if report["failures"]:
+        return 1
     if report["unavailable"]:
         return 2
     return 0

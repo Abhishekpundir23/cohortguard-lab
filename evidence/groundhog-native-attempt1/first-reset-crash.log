@@ -1,0 +1,2 @@
+groundhog-launcher: src/groundhog-launcher.c:218: controller: Assertion `tracked_proc->revived_count >= keepalive - 1' failed.
+child killed by signal 11

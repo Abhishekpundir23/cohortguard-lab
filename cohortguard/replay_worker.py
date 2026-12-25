@@ -6,6 +6,7 @@ fork children against attacking the template or faking protocol messages.
 Security enforcement demonstrations use the separately isolated Docker worker.
 """
 import ctypes
+import faulthandler
 import json
 import os
 import resource
@@ -58,6 +59,7 @@ def loop(reset):
 
 
 def main():
+    faulthandler.enable()
     mode = sys.argv[1]
     # Initialize imports/formatting using public values before any checkpoint.
     json.dumps({"public": True})

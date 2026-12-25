@@ -1,0 +1,272 @@
+{
+  "tests": [
+    {
+      "command": [
+        "tests/bin/test_sd_stability"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "error_text_detected": false,
+      "duration_seconds": 0.20080245899998772,
+      "stdout_bytes": 8,
+      "stdout_sha256": "7fc0023a6402c7bd7abd98bb3e580968de4833eed07d88d1cc8d70819d69c7a0",
+      "log_truncated": false,
+      "name": "soft-dirty-stability",
+      "passed": true
+    },
+    {
+      "command": [
+        "build/groundhog-launcher",
+        "5",
+        "/home/runner/work/_temp/groundhog-evidence/official/hello-world/stats",
+        "tests/bin/hello-world"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "error_text_detected": false,
+      "duration_seconds": 0.003638817000023664,
+      "stdout_bytes": 404,
+      "stdout_sha256": "07b3f72729a06000a9eeb8a61ae56c9607a0e92c0892d7feb4484595e0e38a6a",
+      "log_truncated": false,
+      "name": "hello-world",
+      "restore_counts": [
+        4
+      ],
+      "stats_error": null,
+      "passed": true
+    },
+    {
+      "command": [
+        "build/groundhog-launcher",
+        "5",
+        "/home/runner/work/_temp/groundhog-evidence/official/hello-world-multithreaded/stats",
+        "tests/bin/hello-world-multithreaded"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "error_text_detected": false,
+      "duration_seconds": 12.008204482999986,
+      "stdout_bytes": 35280792,
+      "stdout_sha256": "90354291d4e3d815f1672bc4517f6dcb0667f91f17fe46301aa37a5181f48cd9",
+      "log_truncated": true,
+      "name": "hello-world-multithreaded",
+      "restore_counts": [
+        4
+      ],
+      "stats_error": null,
+      "passed": true
+    },
+    {
+      "command": [
+        "build/groundhog-launcher",
+        "5",
+        "/home/runner/work/_temp/groundhog-evidence/official/simple-operations/stats",
+        "tests/bin/simple-operations"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "error_text_detected": false,
+      "duration_seconds": 0.003424865999988924,
+      "stdout_bytes": 224,
+      "stdout_sha256": "63a9b9bba8790f4a8dbe385e18dcf98faf9158ed4a95375dd4dbf75a36e5d6ed",
+      "log_truncated": false,
+      "name": "simple-operations",
+      "restore_counts": [
+        4
+      ],
+      "stats_error": null,
+      "passed": true
+    },
+    {
+      "command": [
+        "build/groundhog-launcher",
+        "5",
+        "/home/runner/work/_temp/groundhog-evidence/official/memtest-stack/stats",
+        "tests/bin/memtest-stack"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "error_text_detected": false,
+      "duration_seconds": 0.003309322000006887,
+      "stdout_bytes": 260,
+      "stdout_sha256": "ca431a5d3dba8d9813ad9a5abc2c1690c6ef76d32e0d80b0d368fdb5a8c30dc7",
+      "log_truncated": false,
+      "name": "memtest-stack",
+      "restore_counts": [
+        4
+      ],
+      "stats_error": null,
+      "passed": true
+    },
+    {
+      "command": [
+        "build/groundhog-launcher",
+        "5",
+        "/home/runner/work/_temp/groundhog-evidence/official/memtest-malloc/stats",
+        "tests/bin/memtest-malloc"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "error_text_detected": false,
+      "duration_seconds": 0.0033434019999845077,
+      "stdout_bytes": 220,
+      "stdout_sha256": "23d46c8e46f5035b17e477d2f50e423dfbd0f6d1cc019612b293add331483d0c",
+      "log_truncated": false,
+      "name": "memtest-malloc",
+      "restore_counts": [
+        4
+      ],
+      "stats_error": null,
+      "passed": true
+    },
+    {
+      "command": [
+        "build/groundhog-launcher",
+        "5",
+        "/home/runner/work/_temp/groundhog-evidence/official/memtest-free/stats",
+        "tests/bin/memtest-free"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "error_text_detected": false,
+      "duration_seconds": 0.0037815320000049724,
+      "stdout_bytes": 214,
+      "stdout_sha256": "8ed7016f7c87b1d2e22738f7fc3eafdeb6990ded77995b63522cd18e89a22cc9",
+      "log_truncated": false,
+      "name": "memtest-free",
+      "restore_counts": [
+        4
+      ],
+      "stats_error": null,
+      "passed": true
+    },
+    {
+      "command": [
+        "build/groundhog-launcher",
+        "5",
+        "/home/runner/work/_temp/groundhog-evidence/official/memtest-mmap-none/stats",
+        "tests/bin/memtest-mmap-none"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "error_text_detected": false,
+      "duration_seconds": 0.0031243990000007216,
+      "stdout_bytes": 222,
+      "stdout_sha256": "384c09f29f7054f332c3bef8ac7464588324f6980d50ed401fc483b131b035ac",
+      "log_truncated": false,
+      "name": "memtest-mmap-none",
+      "restore_counts": [
+        4
+      ],
+      "stats_error": null,
+      "passed": true
+    },
+    {
+      "command": [
+        "build/groundhog-launcher",
+        "5",
+        "/home/runner/work/_temp/groundhog-evidence/official/memtest-removed/stats",
+        "tests/bin/memtest-removed"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "error_text_detected": false,
+      "duration_seconds": 0.004175966999980574,
+      "stdout_bytes": 228,
+      "stdout_sha256": "76a7e36cd14532b48915d395039cef3c40c50036b14eb44678f8c016ad8adc87",
+      "log_truncated": false,
+      "name": "memtest-removed",
+      "restore_counts": [
+        4
+      ],
+      "stats_error": null,
+      "passed": true
+    },
+    {
+      "command": [
+        "build/groundhog-launcher",
+        "5",
+        "/home/runner/work/_temp/groundhog-evidence/official/memtest-madvise/stats",
+        "tests/bin/memtest-madvise"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "error_text_detected": false,
+      "duration_seconds": 10.021701260999976,
+      "stdout_bytes": 53598,
+      "stdout_sha256": "a76c52e9e85549b239b2ea4cb324f7f3d81af45246b6b37521e90fe0d7a5c125",
+      "log_truncated": false,
+      "name": "memtest-madvise",
+      "restore_counts": [
+        4
+      ],
+      "stats_error": null,
+      "passed": true
+    },
+    {
+      "command": [
+        "build/groundhog-launcher",
+        "5",
+        "/home/runner/work/_temp/groundhog-evidence/official/memtest-diff/stats",
+        "tests/bin/memtest-diff"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "error_text_detected": false,
+      "duration_seconds": 0.018706031999954575,
+      "stdout_bytes": 53678,
+      "stdout_sha256": "c39c339c33628947d980f5b2b030ff483556fc63a5e01243d14ce53f53e9dfdf",
+      "log_truncated": false,
+      "name": "memtest-diff",
+      "restore_counts": [
+        4
+      ],
+      "stats_error": null,
+      "passed": true
+    },
+    {
+      "command": [
+        "build/groundhog-launcher",
+        "5",
+        "/home/runner/work/_temp/groundhog-evidence/official/memtest-multithreaded-malloc/stats",
+        "tests/bin/memtest-multithreaded-malloc"
+      ],
+      "exit_code": -9,
+      "timeout": true,
+      "error_text_detected": false,
+      "duration_seconds": 90.10023088199995,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "log_truncated": false,
+      "name": "memtest-multithreaded-malloc",
+      "restore_counts": [],
+      "stats_error": null,
+      "passed": false
+    },
+    {
+      "command": [
+        "build/groundhog-launcher",
+        "5",
+        "/home/runner/work/_temp/groundhog-evidence/official/simple-operations.py/stats",
+        "python3",
+        "tests/simple-operations.py"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "error_text_detected": false,
+      "duration_seconds": 0.015930689000015263,
+      "stdout_bytes": 199,
+      "stdout_sha256": "7a614b8f9994c21b92c10be423e09577ba7c2da4d4bd20ff3a041ebf061cf9c5",
+      "log_truncated": false,
+      "name": "simple-operations.py",
+      "restore_counts": [
+        4
+      ],
+      "stats_error": null,
+      "passed": true
+    }
+  ],
+  "passed": 12,
+  "total": 13,
+  "upstream_unmodified": true
+}
