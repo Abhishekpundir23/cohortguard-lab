@@ -1,0 +1,372 @@
+gcc `pkg-config --cflags glib-2.0` src/c_lib_tracee.c src/communicator.c src/groundhog-launcher.c src/mem_diff.c src/mem_helpers.c src/print_helpers.c src/proc_control.c src/proc_cr.c src/proc_parsers.c src/stat_dump.c src/stat_helper.c src/syscall_injector.c src/libs/constants.c src/libs/jWrite.c src/libs/proc_privileges.c src/libs/thpool.c src/libs/xstats.c -o /build/build/groundhog-launcher -lrt -lm -g -lpthread  `pkg-config --libs glib-2.0`
+In file included from src/libs/xstats.h:16,
+                 from src/communicator.h:5,
+                 from src/communicator.c:7:
+src/libs/xtime.h: In function ‘get_current_time’:
+src/libs/xtime.h:40:15: error: implicit declaration of function ‘rdtscp’ [-Wimplicit-function-declaration]
+   40 |     curr_ts = rdtscp();
+      |               ^~~~~~
+In file included from src/libs/xstats.h:16,
+                 from src/groundhog-launcher.c:19:
+src/libs/xtime.h: In function ‘get_current_time’:
+src/libs/xtime.h:40:15: error: implicit declaration of function ‘rdtscp’ [-Wimplicit-function-declaration]
+   40 |     curr_ts = rdtscp();
+      |               ^~~~~~
+In file included from src/libs/xstats.h:16,
+                 from src/mem_diff.h:4,
+                 from src/mem_diff.c:1:
+src/libs/xtime.h: In function ‘get_current_time’:
+src/libs/xtime.h:40:15: error: implicit declaration of function ‘rdtscp’ [-Wimplicit-function-declaration]
+   40 |     curr_ts = rdtscp();
+      |               ^~~~~~
+In file included from src/libs/xstats.h:16,
+                 from src/mem_helpers.h:4,
+                 from src/mem_helpers.c:1:
+src/libs/xtime.h: In function ‘get_current_time’:
+src/libs/xtime.h:40:15: error: implicit declaration of function ‘rdtscp’ [-Wimplicit-function-declaration]
+   40 |     curr_ts = rdtscp();
+      |               ^~~~~~
+In file included from src/libs/xstats.h:16,
+                 from src/print_helpers.h:4,
+                 from src/print_helpers.c:1:
+src/libs/xtime.h: In function ‘get_current_time’:
+src/libs/xtime.h:40:15: error: implicit declaration of function ‘rdtscp’ [-Wimplicit-function-declaration]
+   40 |     curr_ts = rdtscp();
+      |               ^~~~~~
+In file included from src/libs/../config.h:13,
+                 from src/libs/xtime.h:13:
+src/print_helpers.c: In function ‘print_registers’:
+src/print_helpers.c:35:76: error: ‘struct user_regs_struct’ has no member named ‘rax’
+   35 |   jprint(LVL_EXP, "RAX: 0x%lx RBX: 0x%lx RCX: 0x%lx RDX: 0x%lx", (long)regs.rax,
+      |                                                                            ^
+src/print_helpers.c:35:3: note: in expansion of macro ‘jprint’
+   35 |   jprint(LVL_EXP, "RAX: 0x%lx RBX: 0x%lx RCX: 0x%lx RDX: 0x%lx", (long)regs.rax,
+      |   ^~~~~~
+src/print_helpers.c:36:20: error: ‘struct user_regs_struct’ has no member named ‘rbx’
+   36 |          (long)regs.rbx, (long)regs.rcx, (long)regs.rdx);
+      |                    ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:36:36: error: ‘struct user_regs_struct’ has no member named ‘rcx’
+   36 |          (long)regs.rbx, (long)regs.rcx, (long)regs.rdx);
+      |                                    ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:36:52: error: ‘struct user_regs_struct’ has no member named ‘rdx’
+   36 |          (long)regs.rbx, (long)regs.rcx, (long)regs.rdx);
+      |                                                    ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:37:76: error: ‘struct user_regs_struct’ has no member named ‘r15’
+   37 |   jprint(LVL_EXP, "R15: 0x%lx R14: 0x%lx R13: 0x%lx R12: 0x%lx", (long)regs.r15,
+      |                                                                            ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:38:20: error: ‘struct user_regs_struct’ has no member named ‘r14’
+   38 |          (long)regs.r14, (long)regs.r13, (long)regs.r12);
+      |                    ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:38:36: error: ‘struct user_regs_struct’ has no member named ‘r13’
+   38 |          (long)regs.r14, (long)regs.r13, (long)regs.r12);
+      |                                    ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:38:52: error: ‘struct user_regs_struct’ has no member named ‘r12’
+   38 |          (long)regs.r14, (long)regs.r13, (long)regs.r12);
+      |                                                    ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:39:76: error: ‘struct user_regs_struct’ has no member named ‘r11’
+   39 |   jprint(LVL_EXP, "R11: 0x%lx R10: 0x%lx R9:  0x%lx R8:  0x%lx", (long)regs.r11,
+      |                                                                            ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:40:20: error: ‘struct user_regs_struct’ has no member named ‘r10’
+   40 |          (long)regs.r10, (long)regs.r9, (long)regs.r8);
+      |                    ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:40:36: error: ‘struct user_regs_struct’ has no member named ‘r9’
+   40 |          (long)regs.r10, (long)regs.r9, (long)regs.r8);
+      |                                    ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:40:51: error: ‘struct user_regs_struct’ has no member named ‘r8’
+   40 |          (long)regs.r10, (long)regs.r9, (long)regs.r8);
+      |                                                   ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:41:77: error: ‘struct user_regs_struct’ has no member named ‘rsp’; did you mean ‘sp’?
+   41 |   jprint(LVL_EXP, "RSP: 0x%ld RBP: 0x%lx RSI: 0x%lx RDI: 0x%lx", (long)regs.rsp,
+      |                                                                             ^~~
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:42:20: error: ‘struct user_regs_struct’ has no member named ‘rbp’
+   42 |          (long)regs.rbp, (long)regs.rsi, (long)regs.rdi);
+      |                    ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:42:36: error: ‘struct user_regs_struct’ has no member named ‘rsi’
+   42 |          (long)regs.rbp, (long)regs.rsi, (long)regs.rdi);
+      |                                    ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:42:52: error: ‘struct user_regs_struct’ has no member named ‘rdi’
+   42 |          (long)regs.rbp, (long)regs.rsi, (long)regs.rdi);
+      |                                                    ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:43:67: error: ‘struct user_regs_struct’ has no member named ‘rip’
+   43 |   jprint(LVL_EXP, "RIP: 0x%lx CS: 0x%lx EFLAGS: 0x%lx", (long)regs.rip,
+      |                                                                   ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:44:20: error: ‘struct user_regs_struct’ has no member named ‘cs’
+   44 |          (long)regs.cs, (long)regs.eflags);
+      |                    ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:44:35: error: ‘struct user_regs_struct’ has no member named ‘eflags’
+   44 |          (long)regs.cs, (long)regs.eflags);
+      |                                   ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:46:21: error: ‘struct user_regs_struct’ has no member named ‘ss’; did you mean ‘sp’?
+   46 |          (long)regs.ss, (long)regs.ds, (long)regs.es, (long)regs.fs,
+      |                     ^~
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:46:35: error: ‘struct user_regs_struct’ has no member named ‘ds’
+   46 |          (long)regs.ss, (long)regs.ds, (long)regs.es, (long)regs.fs,
+      |                                   ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:46:51: error: ‘struct user_regs_struct’ has no member named ‘es’; did you mean ‘regs’?
+   46 |          (long)regs.ss, (long)regs.ds, (long)regs.es, (long)regs.fs,
+      |                                                   ^~
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:46:65: error: ‘struct user_regs_struct’ has no member named ‘fs’
+   46 |          (long)regs.ss, (long)regs.ds, (long)regs.es, (long)regs.fs,
+      |                                                                 ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:47:21: error: ‘struct user_regs_struct’ has no member named ‘gs’; did you mean ‘regs’?
+   47 |          (long)regs.gs);
+      |                     ^~
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/print_helpers.c:48:48: error: ‘struct user_regs_struct’ has no member named ‘orig_rax’
+   48 |   jprint(LVL_EXP, "ORIG_RAX: 0x%lx", (long)regs.orig_rax);
+      |                                                ^
+src/libs/../libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+In file included from src/libs/xstats.h:16,
+                 from src/proc_cr.h:20,
+                 from src/proc_control.h:1,
+                 from src/proc_control.c:8:
+src/libs/xtime.h: In function ‘get_current_time’:
+src/libs/xtime.h:40:15: error: implicit declaration of function ‘rdtscp’ [-Wimplicit-function-declaration]
+   40 |     curr_ts = rdtscp();
+      |               ^~~~~~
+In file included from src/libs/xstats.h:16,
+                 from src/proc_cr.h:20,
+                 from src/proc_cr.c:12:
+src/libs/xtime.h: In function ‘get_current_time’:
+src/libs/xtime.h:40:15: error: implicit declaration of function ‘rdtscp’ [-Wimplicit-function-declaration]
+   40 |     curr_ts = rdtscp();
+      |               ^~~~~~
+In file included from src/config.h:1,
+                 from src/structs.h:14,
+                 from src/proc_cr.h:23:
+src/proc_cr.c: In function ‘store_threads_registers’:
+src/proc_cr.c:66:20: error: ‘PTRACE_GETFPREGS’ undeclared (first use in this function); did you mean ‘PTRACE_GETREGSET’?
+   66 |     assert(!ptrace(PTRACE_GETFPREGS, tid, NULL, &tracked_proc->txsave[i]));
+      |                    ^~~~~~~~~~~~~~~~
+src/proc_cr.c:66:20: note: each undeclared identifier is reported only once for each function it appears in
+src/proc_cr.c:72:20: error: ‘PTRACE_GETREGS’ undeclared (first use in this function); did you mean ‘PTRACE_GETREGSET’?
+   72 |     assert(!ptrace(PTRACE_GETREGS, tid, NULL, &tracked_proc->tregs[i]));
+      |                    ^~~~~~~~~~~~~~
+src/proc_cr.c:81:38: error: ‘struct user_regs_struct’ has no member named ‘rip’
+   81 |                tracked_proc->tregs[i].rip - SIZEOF_SYSCALL, NULL);
+      |                                      ^
+In file included from src/proc_cr.h:19:
+src/proc_cr.c:85:39: error: ‘struct user_regs_struct’ has no member named ‘rip’
+   85 |            tid, tracked_proc->tregs[i].rip, SYSCALL_MASK & peekdata);
+      |                                       ^
+src/libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/proc_cr.c:88:59: error: ‘struct user_regs_struct’ has no member named ‘orig_rax’
+   88 |              name_of_syscall_number(tracked_proc->tregs[i].orig_rax));
+      |                                                           ^
+src/libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/proc_cr.c: In function ‘restore_threads_registers’:
+src/proc_cr.c:106:20: error: ‘PTRACE_SETFPREGS’ undeclared (first use in this function); did you mean ‘PTRACE_SETREGSET’?
+  106 |     assert(!ptrace(PTRACE_SETFPREGS, tid, NULL, &tracked_proc->txsave[i]));
+      |                    ^~~~~~~~~~~~~~~~
+src/proc_cr.c:114:20: error: ‘PTRACE_SETREGS’ undeclared (first use in this function); did you mean ‘PTRACE_SETREGSET’?
+  114 |     assert(!ptrace(PTRACE_SETREGS, tid, NULL, (void *)&tracked_proc->tregs[i]));
+      |                    ^~~~~~~~~~~~~~
+src/proc_cr.c:119:38: error: ‘struct user_regs_struct’ has no member named ‘rip’
+  119 |                tracked_proc->tregs[i].rip - SIZEOF_SYSCALL, NULL);
+      |                                      ^
+src/proc_cr.c:122:34: error: ‘struct user_regs_struct’ has no member named ‘rip’
+  122 |            tracked_proc->tregs[i].rip, SYSCALL_MASK & peekdata);
+      |                                  ^
+src/libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/proc_cr.c:124:33: error: ‘struct user_regs_struct’ has no member named ‘rax’
+  124 |       if (tracked_proc->tregs[i].rax == -ENOSYS) {
+      |                                 ^
+src/proc_cr.c:126:61: error: ‘struct user_regs_struct’ has no member named ‘orig_rax’
+  126 |                name_of_syscall_number(tracked_proc->tregs[i].orig_rax));
+      |                                                             ^
+src/libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/proc_cr.c:129:61: error: ‘struct user_regs_struct’ has no member named ‘orig_rax’
+  129 |                name_of_syscall_number(tracked_proc->tregs[i].orig_rax));
+      |                                                             ^
+src/libs/xdebug.h:35:33: note: in definition of macro ‘jprint’
+   35 |       fprintf(stderr, F "\n", ##__VA_ARGS__);                                  \
+      |                                 ^~~~~~~~~~~
+src/proc_cr.c: In function ‘restore_registers’:
+src/proc_cr.c:310:14: error: ‘PTRACE_SETREGS’ undeclared (first use in this function); did you mean ‘PTRACE_SETREGSET’?
+  310 |   if (ptrace(PTRACE_SETREGS, initial_state->pid, NULL,
+      |              ^~~~~~~~~~~~~~
+      |              PTRACE_SETREGSET
+In file included from src/libs/xstats.h:16,
+                 from src/mem_helpers.h:4,
+                 from src/proc_parsers.h:5,
+                 from src/proc_parsers.c:1:
+src/libs/xtime.h: In function ‘get_current_time’:
+src/libs/xtime.h:40:15: error: implicit declaration of function ‘rdtscp’ [-Wimplicit-function-declaration]
+   40 |     curr_ts = rdtscp();
+      |               ^~~~~~
+In file included from src/libs/xstats.h:16,
+                 from src/stat_dump.h:1,
+                 from src/stat_dump.c:1:
+src/libs/xtime.h: In function ‘get_current_time’:
+src/libs/xtime.h:40:15: error: implicit declaration of function ‘rdtscp’ [-Wimplicit-function-declaration]
+   40 |     curr_ts = rdtscp();
+      |               ^~~~~~
+In file included from src/libs/xstats.h:16,
+                 from src/stat_helper.h:2,
+                 from src/stat_helper.c:1:
+src/libs/xtime.h: In function ‘get_current_time’:
+src/libs/xtime.h:40:15: error: implicit declaration of function ‘rdtscp’ [-Wimplicit-function-declaration]
+   40 |     curr_ts = rdtscp();
+      |               ^~~~~~
+In file included from src/libs/xstats.h:16,
+                 from src/proc_cr.h:20,
+                 from src/syscall_injector.h:15,
+                 from src/syscall_injector.c:12:
+src/libs/xtime.h: In function ‘get_current_time’:
+src/libs/xtime.h:40:15: error: implicit declaration of function ‘rdtscp’ [-Wimplicit-function-declaration]
+   40 |     curr_ts = rdtscp();
+      |               ^~~~~~
+src/syscall_injector.c: In function ‘do_clean_syscall’:
+src/syscall_injector.c:44:14: error: ‘PTRACE_GETREGS’ undeclared (first use in this function); did you mean ‘PTRACE_GETREGSET’?
+   44 |   if (ptrace(PTRACE_GETREGS, tracked_proc->pid, NULL, &original_regs) < 0)
+      |              ^~~~~~~~~~~~~~
+      |              PTRACE_GETREGSET
+src/syscall_injector.c:44:14: note: each undeclared identifier is reported only once for each function it appears in
+src/syscall_injector.c:51:63: error: ‘struct user_regs_struct’ has no member named ‘rip’
+   51 |       ptrace(PTRACE_PEEKTEXT, tracked_proc->pid, original_regs.rip, NULL);
+      |                                                               ^
+src/syscall_injector.c:58:34: error: ‘struct user_regs_struct’ has no member named ‘rip’
+   58 |   syscall_address = original_regs.rip;
+      |                                  ^
+src/syscall_injector.c:68:15: error: ‘struct user_regs_struct’ has no member named ‘rax’
+   68 |   syscall_regs.rax = rax;
+      |               ^
+src/syscall_injector.c:69:15: error: ‘struct user_regs_struct’ has no member named ‘orig_rax’
+   69 |   syscall_regs.orig_rax = rax;
+      |               ^
+src/syscall_injector.c:70:15: error: ‘struct user_regs_struct’ has no member named ‘rdi’
+   70 |   syscall_regs.rdi = rdi;
+      |               ^
+src/syscall_injector.c:71:15: error: ‘struct user_regs_struct’ has no member named ‘rsi’
+   71 |   syscall_regs.rsi = rsi;
+      |               ^
+src/syscall_injector.c:72:15: error: ‘struct user_regs_struct’ has no member named ‘rdx’
+   72 |   syscall_regs.rdx = rdx;
+      |               ^
+src/syscall_injector.c:73:15: error: ‘struct user_regs_struct’ has no member named ‘r10’
+   73 |   syscall_regs.r10 = r10;
+      |               ^
+src/syscall_injector.c:74:15: error: ‘struct user_regs_struct’ has no member named ‘r8’
+   74 |   syscall_regs.r8 = r8;
+      |               ^
+src/syscall_injector.c:75:15: error: ‘struct user_regs_struct’ has no member named ‘r9’
+   75 |   syscall_regs.r9 = r9;
+      |               ^
+src/syscall_injector.c:76:15: error: ‘struct user_regs_struct’ has no member named ‘rip’
+   76 |   syscall_regs.rip = syscall_address;
+      |               ^
+src/syscall_injector.c:78:14: error: ‘PTRACE_SETREGS’ undeclared (first use in this function); did you mean ‘PTRACE_SETREGSET’?
+   78 |   if (ptrace(PTRACE_SETREGS, tracked_proc->pid, NULL, &syscall_regs) < 0) {
+      |              ^~~~~~~~~~~~~~
+      |              PTRACE_SETREGSET
+src/syscall_injector.c:110:21: error: ‘struct user_regs_struct’ has no member named ‘rax’
+  110 |     if (syscall_regs.rax > -4096UL) {
+      |                     ^
+In file included from src/syscall_injector.h:14:
+src/syscall_injector.c:113:27: error: ‘struct user_regs_struct’ has no member named ‘orig_rax’
+  113 |               syscall_regs.orig_rax, strerror(-syscall_regs.rax),
+      |                           ^
+src/libs/xdebug.h:44:53: note: in definition of macro ‘iprintl’
+   44 |               sched_getcpu(), __func__, __LINE__, ##__VA_ARGS__);              \
+      |                                                     ^~~~~~~~~~~
+src/syscall_injector.c:113:60: error: ‘struct user_regs_struct’ has no member named ‘rax’
+  113 |               syscall_regs.orig_rax, strerror(-syscall_regs.rax),
+      |                                                            ^
+src/libs/xdebug.h:44:53: note: in definition of macro ‘iprintl’
+   44 |               sched_getcpu(), __func__, __LINE__, ##__VA_ARGS__);              \
+      |                                                     ^~~~~~~~~~~
+src/syscall_injector.c:122:24: error: ‘struct user_regs_struct’ has no member named ‘rax’
+  122 |   } while (syscall_regs.rax == rax);
+      |                        ^
+src/syscall_injector.c:139:22: error: ‘struct user_regs_struct’ has no member named ‘rax’
+  139 |   return syscall_regs.rax;
+      |                      ^
+src/syscall_injector.c: In function ‘do_fork’:
+src/syscall_injector.c:198:41: error: ‘__NR_fork’ undeclared (first use in this function)
+  198 |   return do_clean_syscall(tracked_proc, __NR_fork, 0, 0, 0, 0, 0, 0);
+      |                                         ^~~~~~~~~
+In file included from src/libs/xstats.h:16,
+                 from src/libs/xstats.c:9:
+src/libs/xtime.h: In function ‘get_current_time’:
+src/libs/xtime.h:40:15: error: implicit declaration of function ‘rdtscp’ [-Wimplicit-function-declaration]
+   40 |     curr_ts = rdtscp();
+      |               ^~~~~~
+make: *** [Makefile:12: gh] Error 1

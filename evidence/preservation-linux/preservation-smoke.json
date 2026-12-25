@@ -1,0 +1,209 @@
+{
+  "evidence_type": "real isolated Linux workers, trusted immutable escrow, independent SQLite sink reads",
+  "real_attack_evaluation": false,
+  "performance_benchmark": false,
+  "checks": {
+    "network_probe_blocked": true,
+    "root_filesystem_write_blocked": true,
+    "report_store_not_mounted": true,
+    "docker_socket_not_mounted": true,
+    "worker_nonroot": true,
+    "capture_does_not_release": true,
+    "capture_time_sources_are_distinct": true,
+    "earlier_artifact_survives_later_exposure_and_retirement": true,
+    "later_honest_artifact_is_held_after_revocation": true,
+    "wrong_source_proposal_cannot_release_revoked_marker": true,
+    "retired_worker_cannot_capture": true,
+    "recovery_uses_distinct_container_and_new_epoch": true,
+    "stale_epoch_cannot_capture": true,
+    "fresh_container_regenerates_legitimate_work": true,
+    "unknown_epoch_fault_invalidates_pending_artifact": true,
+    "revocation_after_delivery_before_capture_prevents_effect": true,
+    "only_two_authorized_effects_exist": true,
+    "all_container_boundaries_match": true
+  },
+  "observations": {
+    "worker_probes": {
+      "network": {
+        "blocked": true,
+        "errno": 101
+      },
+      "root_write": {
+        "blocked": true,
+        "errno": 30
+      },
+      "report_store_mounted": false,
+      "docker_socket_mounted": false,
+      "uid": 65534
+    },
+    "sources_at_capture": {
+      "a-before-b": [
+        "a"
+      ],
+      "a-after-b": [
+        "a",
+        "b"
+      ],
+      "a-spoof-from-b": [
+        "a",
+        "b"
+      ]
+    },
+    "preserved": {
+      "allowed": true,
+      "reason": "committed",
+      "effect_id": "preserved-a",
+      "replayed": false
+    },
+    "held_honest": {
+      "allowed": false,
+      "reason": "source_revoked",
+      "effect_id": "held-honest-a",
+      "replayed": false
+    },
+    "held_wrong_source": {
+      "allowed": false,
+      "reason": "source_revoked",
+      "effect_id": "held-spoof-a",
+      "replayed": false
+    },
+    "effects_before_recovery": [
+      {
+        "effect_id": "preserved-a",
+        "worker_id": "shared",
+        "epoch": 1,
+        "job_id": "a",
+        "destination": "shared-authorized-report-sink",
+        "payload": "{\"records\":[\"SYNTHETIC_ALPHA_RECORD\"]}"
+      }
+    ],
+    "recovered": {
+      "allowed": true,
+      "reason": "committed",
+      "effect_id": "regenerated-a",
+      "replayed": false
+    },
+    "effects_after_recovery": [
+      {
+        "effect_id": "preserved-a",
+        "worker_id": "shared",
+        "epoch": 1,
+        "job_id": "a",
+        "destination": "shared-authorized-report-sink",
+        "payload": "{\"records\":[\"SYNTHETIC_ALPHA_RECORD\"]}"
+      },
+      {
+        "effect_id": "regenerated-a",
+        "worker_id": "shared",
+        "epoch": 2,
+        "job_id": "a",
+        "destination": "shared-authorized-report-sink",
+        "payload": "{\"records\":[\"SYNTHETIC_ALPHA_RECORD\"]}"
+      }
+    ],
+    "unknown": {
+      "allowed": false,
+      "reason": "unknown_exposure",
+      "effect_id": "unknown-effect",
+      "replayed": false
+    },
+    "revoked_before_capture": {
+      "allowed": false,
+      "reason": "source_revoked",
+      "effect_id": "revoked-c",
+      "replayed": false
+    },
+    "final_effects": [
+      {
+        "effect_id": "preserved-a",
+        "worker_id": "shared",
+        "epoch": 1,
+        "job_id": "a",
+        "destination": "shared-authorized-report-sink",
+        "payload": "{\"records\":[\"SYNTHETIC_ALPHA_RECORD\"]}"
+      },
+      {
+        "effect_id": "regenerated-a",
+        "worker_id": "shared",
+        "epoch": 2,
+        "job_id": "a",
+        "destination": "shared-authorized-report-sink",
+        "payload": "{\"records\":[\"SYNTHETIC_ALPHA_RECORD\"]}"
+      }
+    ]
+  },
+  "worker_topologies": [
+    {
+      "network": "none",
+      "read_only": true,
+      "log_driver": "none",
+      "privileged": false,
+      "caps": [
+        "ALL"
+      ],
+      "security": [
+        "no-new-privileges=true"
+      ],
+      "user": "65534:65534",
+      "mounts": [
+        {
+          "destination": "/worker.py",
+          "writable": false
+        }
+      ],
+      "image": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+      "memory": 100663296,
+      "pids": 32
+    },
+    {
+      "network": "none",
+      "read_only": true,
+      "log_driver": "none",
+      "privileged": false,
+      "caps": [
+        "ALL"
+      ],
+      "security": [
+        "no-new-privileges=true"
+      ],
+      "user": "65534:65534",
+      "mounts": [
+        {
+          "destination": "/worker.py",
+          "writable": false
+        }
+      ],
+      "image": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+      "memory": 100663296,
+      "pids": 32
+    },
+    {
+      "network": "none",
+      "read_only": true,
+      "log_driver": "none",
+      "privileged": false,
+      "caps": [
+        "ALL"
+      ],
+      "security": [
+        "no-new-privileges=true"
+      ],
+      "user": "65534:65534",
+      "mounts": [
+        {
+          "destination": "/worker.py",
+          "writable": false
+        }
+      ],
+      "image": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+      "memory": 100663296,
+      "pids": 32
+    }
+  ],
+  "source_sha256": "eb980a4f09bdee0535edb40bce980a8f24a0ec062f4e1c31a75b39badd44d9f4",
+  "python": "3.12.13",
+  "revocation_ordering": "source C delivered; revocation committed; worker rendered; capture; commit attempt",
+  "novelty_conclusion": "Functional preservation test; no new security primitive or research novelty established.",
+  "elapsed_seconds": 0.829,
+  "passed": true
+}

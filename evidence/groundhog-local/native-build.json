@@ -1,0 +1,30 @@
+{
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "none",
+    "--cpus",
+    "2",
+    "--memory",
+    "1g",
+    "--pids-limit",
+    "128",
+    "--cap-drop",
+    "ALL",
+    "--security-opt",
+    "no-new-privileges=true",
+    "--mount",
+    "type=bind,src=<local-upstream-checkout>,dst=/upstream,readonly",
+    "cohortguard-groundhog-build:arm64",
+    "sh",
+    "-c",
+    "cp -R /upstream/. /build/ && make gh"
+  ],
+  "exit_code": 2,
+  "duration_seconds": 0.6025227499994799,
+  "upstream_commit": "7dcd203c3e4701b0530e548925852e229263a2a8",
+  "native_architecture": "aarch64",
+  "runtime_measured": false
+}

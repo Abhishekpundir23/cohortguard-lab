@@ -4,6 +4,8 @@ A running prototype for one server workload: exporting synthetic customer report
 
 **Status:** experimental enforcement and comparison apparatus. The first release rule is equivalent to conventional conservative information-flow control; it is not a demonstrated new firewall. The invention goal remains open. See [research findings](RESEARCH.md) and [measured results](RESULTS.md).
 
+The next experiment is implemented: **preserve immutable authorized outputs and place clean resets to limit collateral recomputation after a permission change**. See [the exact mechanism and reproduction guide](PRESERVATION.md), [prior-art research](research/permission-preservation.md), and the manual [native Groundhog workflow](.github/workflows/groundhog.yml). Research novelty and an availability advantage remain hypotheses.
+
 ## What runs
 
 The trusted coordinator supplies synthetic job records to a Linux worker. The worker can retain records, mislabel an output's origin, and propose a report. The coordinator tracks every supplied source for the worker's entire lifetime and checks current release authority before committing a report.
@@ -58,6 +60,8 @@ Control operations: `POST /jobs`, `/workers`, `/load`, `/render`, `/revoke`, `/u
 Ledger schema and policy mode are immutable. An unsafe negative-control controller cannot reopen a protected ledger. Unversioned scratch ledgers are rejected; this prototype has no migration path.
 
 Recovery in the demonstration retires the mixed worker and regenerates still-authorized jobs in fresh workers from the original trusted inputs. It does not transfer old memory or authorize revoked work. This is an explicit test orchestration, not an implemented autonomous recovery scheduler.
+
+The newer preservation experiment extends this with durable artifact capture and a bounded reset planner. It is a separate experimental driver, not yet integrated into the HTTP service. It uses independent reports whose source grants initially permit the same recipient; this makes changing permission, rather than a pre-existing recipient mismatch, the cause of recovery.
 
 ## Comparisons
 

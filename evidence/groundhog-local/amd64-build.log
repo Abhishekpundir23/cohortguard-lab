@@ -1,0 +1,3 @@
+gcc `pkg-config --cflags glib-2.0` src/c_lib_tracee.c src/communicator.c src/groundhog-launcher.c src/mem_diff.c src/mem_helpers.c src/print_helpers.c src/proc_control.c src/proc_cr.c src/proc_parsers.c src/stat_dump.c src/stat_helper.c src/syscall_injector.c src/libs/constants.c src/libs/jWrite.c src/libs/proc_privileges.c src/libs/thpool.c src/libs/xstats.c -o /build/build/groundhog-launcher -lrt -lm -g -lpthread  `pkg-config --libs glib-2.0`
+gcc -fPIC -shared -o /build/build/groundhog-tracee-lib.so src/c_lib_tracee.c  src/c_lib_tracee.h 
+gcc -static src/dump_sd_bits/dump_sd_pages.c -O0 -o build/dump_sd_pages -Wall

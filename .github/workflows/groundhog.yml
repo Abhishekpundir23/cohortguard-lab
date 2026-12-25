@@ -1,0 +1,43 @@
+name: Groundhog native baseline
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: groundhog-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  native-baseline:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    env:
+      COHORTGUARD_HOSTED_RUNNER: ${{ runner.environment }}
+    steps:
+      - name: Check out the research prototype
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Install Python 3.12
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Install upstream build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends build-essential libglib2.0-dev pkg-config libcap2-bin
+      - name: Verify local policy and recovery tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Build and measure pinned upstream Groundhog
+        run: bash scripts/groundhog_ci.sh "$RUNNER_TEMP/groundhog-evidence"
+      - name: Preserve evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: groundhog-${{ github.sha }}
+          path: ${{ runner.temp }}/groundhog-evidence/
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,1 @@
+{"machine": "x86_64", "stopped": true, "operations": [{"request": "PTRACE_GETREGS", "return": -1, "errno": 5, "error": "Input/output error"}, {"request": "PTRACE_GETFPREGS", "return": -1, "errno": 5, "error": "Input/output error"}]}

@@ -1,0 +1,3 @@
+Welcome to the simplist test case
+groundhog-launcher: src/proc_cr.c:66: store_threads_registers: Assertion `!ptrace(PTRACE_GETFPREGS, tid, NULL, &tracked_proc->txsave[i])' failed.
+Aborted
