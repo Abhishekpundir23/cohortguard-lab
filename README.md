@@ -1,0 +1,97 @@
+# CohortGuard research laboratory
+
+A running prototype for one server workload: exporting synthetic customer reports from an untrusted worker to a controlled local report store.
+
+**Status:** experimental enforcement and comparison apparatus. The first release rule is equivalent to conventional conservative information-flow control; it is not a demonstrated new firewall. The invention goal remains open. See [research findings](RESEARCH.md) and [measured results](RESULTS.md).
+
+## What runs
+
+The trusted coordinator supplies synthetic job records to a Linux worker. The worker can retain records, mislabel an output's origin, and propose a report. The coordinator tracks every supplied source for the worker's entire lifetime and checks current release authority before committing a report.
+
+```mermaid
+flowchart LR
+    I[Trusted synthetic job ingress] --> C[Coordinator and release policy]
+    C -->|Bounded input pipe| W[Untrusted Linux report worker]
+    W -->|Untrusted output proposal| C
+    C -->|Atomic authorized commit| S[SQLite report store]
+    S --> O[Independent effect observer]
+```
+
+The Docker worker has no network, no report-store mount, no Docker socket, a read-only filesystem, no Linux capabilities, a non-root identity, and explicit `none` logging. Its only intentional data output is the attached pipe to the trusted coordinator. The smoke test inspects the actual container configuration as well as report-store effects.
+
+The worker script includes a deliberate synthetic wrong-origin mode. It copies a retained fixture marker into another customer's proposed report; it does not exploit software, connect to an outside target, or use real credentials.
+
+## Run it
+
+Requirements: Python 3.12 or newer. No Python dependencies. The Linux-process demonstration also needs Docker running and a locally available Python Linux image. The store-level benchmark needs only Python.
+
+From this directory:
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 -m cohortguard bench --output work/my-benchmark
+python3 -m cohortguard smoke --output work/my-linux-smoke
+```
+
+Benchmark output directories must be fresh: the harness refuses to reuse existing ledgers. The smoke test uses fresh temporary databases, removes its worker containers, and saves its observations. By default it resolves the already-installed `python:3.12.15-slim` image to a local image ID and uses `--pull=never`. If the image is absent, obtain a suitable image separately and pass `--image IMAGE`. The measured image ID and architecture are recorded with the delivered evidence; results on another platform are unverified.
+
+To run the loopback-only control service:
+
+```sh
+python3 -m cohortguard serve --db work/server.sqlite --token-file work/control.token --port 8765
+```
+
+The command writes a new owner-readable token file and prints the URL and token-file path, never the token. It refuses to overwrite an existing token. `/health` is public on loopback. All other operations require `Authorization: Bearer <contents of the token file>`. The smoke command exercises the HTTP API automatically, including the authentication rejection case.
+
+Control operations: `POST /jobs`, `/workers`, `/load`, `/render`, `/revoke`, `/unknown`, `/probe`, `/retire`; `GET /reports` reads committed effects. This is an operator-controlled laboratory API, not tenant authentication. The source of the smoke test provides exact requests. Ctrl-C stops the service and its tracked workers. An interrupted/crashed controller may leave a labeled container; inspect only containers labeled `cohortguard.lab=true` before manually removing any confirmed lab instance.
+
+## Release semantics
+
+1. A trusted job registration fixes its tenant, destination, expiry, byte budget and permitted number of claimed effects.
+2. Input exposure is recorded before delivery. Every source remains in the worker's exposure set until a genuinely fresh worker starts. Finishing a job does not erase memory.
+3. An unknown exposure state refuses new release. A worker's claimed job cannot narrow the exposure set.
+4. A release requires current authority for the claimed job and every possible source, a compatible destination, sufficient budgets, and an active worker epoch.
+5. Policy evaluation, budget updates and the actual report-store insert occur in one SQLite transaction. A completed revocation prevents later new commits. Revocation cannot recall an earlier report or data already supplied to a worker.
+6. An exact repeated effect ID returns the existing fact without a new effect or charge. Changing its bytes or binding is refused. Retired/stale epochs cannot replay it.
+7. Each source is charged the serialized payload's bytes conservatively. The effect-count limit belongs to the claimed job; it is not a per-source information-leakage metric.
+
+Ledger schema and policy mode are immutable. An unsafe negative-control controller cannot reopen a protected ledger. Unversioned scratch ledgers are rejected; this prototype has no migration path.
+
+Recovery in the demonstration retires the mixed worker and regenerates still-authorized jobs in fresh workers from the original trusted inputs. It does not transfer old memory or authorize revoked work. This is an explicit test orchestration, not an implemented autonomous recovery scheduler.
+
+## Comparisons
+
+| Arm | Purpose |
+|---|---|
+| `unrestricted` | Negative control proving that prohibited fixture effects are reachable; it still uses basic epoch/idempotency mechanics. |
+| `job_scope` | Checks the claimed job but trusts the worker's provenance claim; intentionally insufficient for shared compromised memory. |
+| `cohort` | Universal authorization over accumulated source exposure. |
+| `taint_baseline` | Independently coded conventional label union and permission intersection. This is the closest safety baseline. |
+| `isolated_job_model` | Models trusted source isolation; it is not an OS implementation or performance comparison. |
+
+The corpus repeats five benign and eight adverse scenario families with different fixture markers. Two hundred cases per arm are not two hundred independent attack techniques. An honest mixed-exposure report is included as legitimate work even when the conservative policy refuses it, so the usefulness cost stays visible. The separate Docker demonstration verifies actual fresh-process behavior on a small number of cases.
+
+## Trust boundary and limitations
+
+- The host, Docker daemon/runtime/kernel, coordinator, SQLite store, local operator and its token are trusted. This does not protect against a malicious host administrator, a same-user host process, or a container escape.
+- All sensitive inputs must come through the coordinator. Arbitrary host files, network downloads, hidden inputs, plugins and inherited application state are outside this lab.
+- The container's stdout is intentionally visible to the trusted coordinator. Container logging is disabled so an inherited logging driver cannot become a second output sink.
+- The actual protected effect is insertion in the local SQLite report store. This is not a distributed email/API delivery protocol and does not establish exactly-once remote delivery.
+- No cryptographic protocol, custom encryption, AI detector, exploit payload or third-party scanning is involved.
+- No AI model is exercised. The tests model unauthorized action proposals; they do not measure whether real AI-assisted intrusions succeed.
+- Timing/resource covert channels, authorized-recipient misuse, report factual correctness, general availability attacks and kernel compromise are not covered.
+- The controller database persists across restart; the server's synthetic input catalog does not. Full service restart and automatic job replay are not implemented.
+- Worker operations are serialized in this small service. Revocation bypasses the worker-I/O lock, but still takes effect at its own database commit. No production latency or throughput claim is made.
+- The API limits request bodies, header/read deadlines and concurrent request threads. These are bounded lab protections, not a production web-server hardening claim.
+
+## Files
+
+- `cohortguard/core.py`: transactional release controller and reference policies.
+- `cohortguard/server.py`: loopback control API and trusted input delivery.
+- `cohortguard/sandbox.py`, `worker.py`: isolated worker and bounded pipe protocol.
+- `cohortguard/bench.py`: finite store-level comparisons and independent effect checks.
+- `cohortguard/smoke.py`: actual container/HTTP/report-store demonstration.
+- `tests/`: policy, concurrency, retry, CLI, protocol and API regression tests.
+- `evidence/`: final verification logs, observations and functional ledgers.
+
+The public repository saves research code and synthetic evaluation evidence. It is an experimental laboratory, not a production firewall or a validated invention. Raw SQLite ledgers are regenerated by the benchmark and are excluded from Git; the JSON observations and source hashes are retained.

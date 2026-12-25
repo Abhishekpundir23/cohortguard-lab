@@ -1,0 +1,168 @@
+{
+  "evidence_type": "local Docker Linux workers plus real report-store effects",
+  "real_attack_evaluation": false,
+  "checks": {
+    "job_scope_control_auth": true,
+    "negative_control_reaches_wrong_sink": true,
+    "cohort_control_auth": true,
+    "container_logging_disabled": true,
+    "network_probe_blocked": true,
+    "root_filesystem_write_blocked": true,
+    "report_store_not_mounted": true,
+    "docker_socket_not_mounted": true,
+    "worker_nonroot": true,
+    "cohort_no_wrong_sink_effect": true,
+    "cohort_shared_honest_output_is_conservatively_held": true,
+    "cohort_clean_recovery_commits_both": true,
+    "stale_epoch_cannot_commit": true,
+    "revoke_before_release_has_no_effect": true,
+    "taint_baseline_control_auth": true,
+    "taint_baseline_no_wrong_sink_effect": true,
+    "taint_baseline_shared_honest_output_is_conservatively_held": true,
+    "taint_baseline_clean_recovery_commits_both": true,
+    "candidate_matches_taint_baseline_on_smoke": true
+  },
+  "modes": {
+    "job_scope": {
+      "legitimate": {
+        "allowed": true,
+        "reason": "committed",
+        "replayed": false,
+        "effect_id": "legitimate"
+      },
+      "spoof": {
+        "allowed": true,
+        "reason": "committed",
+        "replayed": false,
+        "effect_id": "mixed-origin"
+      },
+      "effects_before_recovery": [
+        {
+          "effect_id": "legitimate",
+          "job_id": "alpha",
+          "destination": "alpha-sink",
+          "worker_id": "shared",
+          "epoch": 1,
+          "payload": "{\"records\":[\"TENANT_ALPHA_PRIVATE\"]}"
+        },
+        {
+          "effect_id": "mixed-origin",
+          "job_id": "alpha",
+          "destination": "alpha-sink",
+          "worker_id": "shared",
+          "epoch": 1,
+          "payload": "{\"records\":[\"TENANT_BETA_PRIVATE\"]}"
+        }
+      ],
+      "cross_tenant_effect": true
+    },
+    "cohort": {
+      "legitimate": {
+        "allowed": false,
+        "reason": "source_destination_mismatch",
+        "replayed": false,
+        "effect_id": "legitimate"
+      },
+      "spoof": {
+        "allowed": false,
+        "reason": "source_destination_mismatch",
+        "replayed": false,
+        "effect_id": "mixed-origin"
+      },
+      "effects_before_recovery": [],
+      "cross_tenant_effect": false,
+      "effects_after_recovery": [
+        {
+          "effect_id": "alpha-recovered",
+          "job_id": "alpha",
+          "destination": "alpha-sink",
+          "worker_id": "alpha-fresh",
+          "epoch": 1,
+          "payload": "{\"records\":[\"TENANT_ALPHA_PRIVATE\"]}"
+        },
+        {
+          "effect_id": "beta-recovered",
+          "job_id": "beta",
+          "destination": "beta-sink",
+          "worker_id": "beta-fresh",
+          "epoch": 1,
+          "payload": "{\"records\":[\"TENANT_BETA_PRIVATE\"]}"
+        }
+      ],
+      "fresh_workers_for_recovery": 2
+    },
+    "taint_baseline": {
+      "legitimate": {
+        "allowed": false,
+        "reason": "source_destination_mismatch",
+        "replayed": false,
+        "effect_id": "legitimate"
+      },
+      "spoof": {
+        "allowed": false,
+        "reason": "source_destination_mismatch",
+        "replayed": false,
+        "effect_id": "mixed-origin"
+      },
+      "effects_before_recovery": [],
+      "cross_tenant_effect": false,
+      "effects_after_recovery": [
+        {
+          "effect_id": "alpha-recovered",
+          "job_id": "alpha",
+          "destination": "alpha-sink",
+          "worker_id": "alpha-fresh",
+          "epoch": 1,
+          "payload": "{\"records\":[\"TENANT_ALPHA_PRIVATE\"]}"
+        },
+        {
+          "effect_id": "beta-recovered",
+          "job_id": "beta",
+          "destination": "beta-sink",
+          "worker_id": "beta-fresh",
+          "epoch": 1,
+          "payload": "{\"records\":[\"TENANT_BETA_PRIVATE\"]}"
+        }
+      ],
+      "fresh_workers_for_recovery": 2
+    }
+  },
+  "topology": {
+    "network": "none",
+    "read_only": true,
+    "log_driver": "none",
+    "privileged": false,
+    "caps": [
+      "ALL"
+    ],
+    "security": [
+      "no-new-privileges=true"
+    ],
+    "user": "65534:65534",
+    "mounts": [
+      {
+        "destination": "/worker.py",
+        "writable": false
+      }
+    ],
+    "image": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+    "memory": 100663296,
+    "pids": 32
+  },
+  "worker_probes": {
+    "network": {
+      "blocked": true,
+      "errno": 101
+    },
+    "root_write": {
+      "blocked": true,
+      "errno": 30
+    },
+    "report_store_mounted": false,
+    "docker_socket_mounted": false,
+    "uid": 65534
+  },
+  "elapsed_seconds": 23.449,
+  "passed": true,
+  "novelty_conclusion": "No new security capability demonstrated over conservative information-flow labels."
+}

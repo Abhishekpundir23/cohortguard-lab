@@ -1,0 +1,7 @@
+[project]
+name = "cohortguard-lab"
+version = "0.1.0"
+description = "Synthetic server-workload containment research, with explicit novelty controls"
+requires-python = ">=3.12"
+dependencies = []
+

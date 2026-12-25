@@ -1,0 +1,20 @@
+{
+  "python": "3.12.13",
+  "host_platform": "macOS-27.2.1-arm64-arm-64bit",
+  "source_sha256": {
+    "cohortguard/__init__.py": "94e548b85723914dd5e667bd6ae92e26c1c68e107443957d5ec3399b26653b60",
+    "cohortguard/__main__.py": "842452e3ccc6cabf4ab07c4efb240e90527af7c7bc194cc0c85e8c1e930923a9",
+    "cohortguard/bench.py": "9b43401f7e2b84668328b5565d0fa4c6c63fa2be093f60ec9377e8c2516095bb",
+    "cohortguard/core.py": "12cc9331bc15bce175dfce1b00cc6091116325a918fc2d02a9e9bd64a788ece9",
+    "cohortguard/sandbox.py": "25a0c315ca3294732d4a2199474bc536134f64b5af487bd00e1ba0454b44c91b",
+    "cohortguard/server.py": "20b52b701473327e12f6f09241e02c481af50c2750c76b2ee7e16cc5e97bafee",
+    "cohortguard/smoke.py": "91c4266bf71615ffddeef42a85933caa9e6f1a9d1cab5194364e6b381f55d643",
+    "cohortguard/worker.py": "c52d7bedd4fcd9c6c07d06949557d6b50084bc1cc3c1b6b3f8526b986fca1ec7",
+    "pyproject.toml": "e9074c447b8fbfe123594241d36d9f8a3d2542fc08f73b6c7aa225cd9204da25",
+    "tests/test_bench.py": "64908db055acc5a4c4b1185fe6ea0a8ea9777ddcef44147d1ecf7ab92a9c8806",
+    "tests/test_core.py": "e0264dcfb2679449a8266e6099f7b53d41ef508bc4e72edc499ae4dee5780144",
+    "tests/test_protocol.py": "8f3dc201f569748880d29c360505b038962f98e4385da1720be4f4bfa7023586",
+    "tests/test_server.py": "a3a08c754a14f3a6c757b48b52a8bebcc792f7eabb5ca8f43341ecadaaf56d45"
+  },
+  "verification": "See evidence/unit-tests.log, evidence/functional/results.json, evidence/linux/docker-smoke.json"
+}
