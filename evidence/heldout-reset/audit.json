@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "findings": [],
+  "checks": {
+    "cases": 648,
+    "committed": 2592,
+    "canceled": 1296,
+    "artifacts": 4005,
+    "journal_records": 1296,
+    "source_files": 19,
+    "frozen_plan_hash": true,
+    "per_case_frozen_plan_consistency": true,
+    "independent_recipe_aggregates": true,
+    "symbolic_capture_provenance": true,
+    "current_source_authority": true,
+    "effect_and_quota_bindings": true,
+    "group_summary_cells": 216,
+    "paired_summary_cells": 180,
+    "paired_ratio_observations": 540
+  },
+  "scope": "Completed synthetic evidence consistency; does not independently prove runtime containment or timing accuracy."
+}

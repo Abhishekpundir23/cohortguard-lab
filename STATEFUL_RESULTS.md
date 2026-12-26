@@ -1,5 +1,7 @@
 # Source-dependent state screening
 
+Follow-up: the [completed held-out comparison](HELDOUT_RESULTS.md) tests the frozen threshold on three different queues and six event traces. The screening measurements below remain unchanged.
+
 The larger-state fixture completed all 60 screened cases: all 300 still-authorized reports reached the SQLite effects store, with zero forbidden effects. The Linux product suite passed 105 tests. These results validate the tested adapter behavior and expose a conditional reset-cost tradeoff; they do not establish a general performance win, a new security primitive, or novelty.
 
 The experiment was [preregistered at commit `0e38699`](https://github.com/Abhishekpundir23/cohortguard-lab/commit/0e38699) in the [screening plan](research/stateful-screening-plan.md). The queue was `A B C A B C`, with work/pass values `(1, 8, 1, 1, 8, 1)`. Each profile/engine/policy ran once with no permission change and once with A revoked after the final initial capture. Plans were frozen using calibration before the event was supplied. All arms used the same fixture, cache behavior, escrow, current-authority release gate, and repair rules.

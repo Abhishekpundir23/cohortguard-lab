@@ -1,0 +1,1308 @@
+{
+  "calibrations": {
+    "exec": {
+      "startup_ms": 71.97391700000821,
+      "samples": [
+        {
+          "work": 1,
+          "source": "PUBLIC-0",
+          "cold_total_ms": 32.259499999995,
+          "warm_total_ms": 31.827915999997458,
+          "materialization_wall_ms": 0.223708,
+          "materialization_cpu_ms": 0.225583,
+          "reset_ms": 71.8169999999958
+        },
+        {
+          "work": 1,
+          "source": "PUBLIC-1",
+          "cold_total_ms": 31.919333000004713,
+          "warm_total_ms": 30.83320800000422,
+          "materialization_wall_ms": 0.214166,
+          "materialization_cpu_ms": 0.215875,
+          "reset_ms": 72.60758399999645
+        },
+        {
+          "work": 1,
+          "source": "PUBLIC-2",
+          "cold_total_ms": 32.4587919999999,
+          "warm_total_ms": 32.00379199999759,
+          "materialization_wall_ms": 0.220958,
+          "materialization_cpu_ms": 0.2225,
+          "reset_ms": 72.33220799999174
+        },
+        {
+          "work": 1,
+          "source": "PUBLIC-3",
+          "cold_total_ms": 32.21600000000535,
+          "warm_total_ms": 31.439750000004096,
+          "materialization_wall_ms": 0.223459,
+          "materialization_cpu_ms": 0.225,
+          "reset_ms": 72.23466700000358
+        },
+        {
+          "work": 1,
+          "source": "PUBLIC-4",
+          "cold_total_ms": 32.94420800000353,
+          "warm_total_ms": 32.87162499999852,
+          "materialization_wall_ms": 0.21325,
+          "materialization_cpu_ms": 0.215125,
+          "reset_ms": 72.14337500001022
+        },
+        {
+          "work": 8,
+          "source": "PUBLIC-0",
+          "cold_total_ms": 253.11475000000883,
+          "warm_total_ms": 256.4362090000003,
+          "materialization_wall_ms": 0.228625,
+          "materialization_cpu_ms": 0.230292,
+          "reset_ms": 72.44783300001245
+        },
+        {
+          "work": 8,
+          "source": "PUBLIC-1",
+          "cold_total_ms": 253.9510000000007,
+          "warm_total_ms": 253.81308299999716,
+          "materialization_wall_ms": 0.221708,
+          "materialization_cpu_ms": 0.22375,
+          "reset_ms": 74.54816700000322
+        },
+        {
+          "work": 8,
+          "source": "PUBLIC-2",
+          "cold_total_ms": 250.38329099999146,
+          "warm_total_ms": 251.4756660000046,
+          "materialization_wall_ms": 0.231625,
+          "materialization_cpu_ms": 0.233917,
+          "reset_ms": 72.22550000000183
+        },
+        {
+          "work": 8,
+          "source": "PUBLIC-3",
+          "cold_total_ms": 255.1267079999917,
+          "warm_total_ms": 252.96583399999406,
+          "materialization_wall_ms": 0.235667,
+          "materialization_cpu_ms": 0.237833,
+          "reset_ms": 72.72850000001085
+        },
+        {
+          "work": 8,
+          "source": "PUBLIC-4",
+          "cold_total_ms": 259.0124999999972,
+          "warm_total_ms": 256.60304199999473,
+          "materialization_wall_ms": 0.249583,
+          "materialization_cpu_ms": 0.251375,
+          "reset_ms": 72.2922920000002
+        }
+      ],
+      "scan_costs_ms": {
+        "1": 31.827915999997458,
+        "8": 253.81308299999716
+      },
+      "materialize_cost_ms": 0.2235835,
+      "reset_cost_ms": 72.31224999999597,
+      "scope": "five cold/warm pairs per work value; reset calibration has one retained source"
+    },
+    "fork": {
+      "startup_ms": 69.40200000001084,
+      "samples": [
+        {
+          "work": 1,
+          "source": "PUBLIC-0",
+          "cold_total_ms": 35.841082999994,
+          "warm_total_ms": 34.60649999999532,
+          "materialization_wall_ms": 0.252208,
+          "materialization_cpu_ms": 0.255292,
+          "reset_ms": 0.47462499999539887
+        },
+        {
+          "work": 1,
+          "source": "PUBLIC-1",
+          "cold_total_ms": 32.86916599999756,
+          "warm_total_ms": 37.87004100000502,
+          "materialization_wall_ms": 0.273875,
+          "materialization_cpu_ms": 0.276625,
+          "reset_ms": 0.43187500000385626
+        },
+        {
+          "work": 1,
+          "source": "PUBLIC-2",
+          "cold_total_ms": 32.92070899999544,
+          "warm_total_ms": 32.391875000001846,
+          "materialization_wall_ms": 0.242042,
+          "materialization_cpu_ms": 0.244666,
+          "reset_ms": 0.40358400001139216
+        },
+        {
+          "work": 1,
+          "source": "PUBLIC-3",
+          "cold_total_ms": 32.68674999999632,
+          "warm_total_ms": 32.14554100000555,
+          "materialization_wall_ms": 0.237166,
+          "materialization_cpu_ms": 0.239667,
+          "reset_ms": 0.4271659999943722
+        },
+        {
+          "work": 1,
+          "source": "PUBLIC-4",
+          "cold_total_ms": 33.14741600000559,
+          "warm_total_ms": 32.43154200001186,
+          "materialization_wall_ms": 0.236709,
+          "materialization_cpu_ms": 0.239292,
+          "reset_ms": 0.42658299999231986
+        },
+        {
+          "work": 8,
+          "source": "PUBLIC-0",
+          "cold_total_ms": 258.61454100000003,
+          "warm_total_ms": 258.7963760000065,
+          "materialization_wall_ms": 0.257667,
+          "materialization_cpu_ms": 0.260834,
+          "reset_ms": 0.46375000000864475
+        },
+        {
+          "work": 8,
+          "source": "PUBLIC-1",
+          "cold_total_ms": 261.2687510000029,
+          "warm_total_ms": 259.35745799999665,
+          "materialization_wall_ms": 0.24925,
+          "materialization_cpu_ms": 0.251708,
+          "reset_ms": 0.4677910000054908
+        },
+        {
+          "work": 8,
+          "source": "PUBLIC-2",
+          "cold_total_ms": 257.7190829999978,
+          "warm_total_ms": 256.5521249999989,
+          "materialization_wall_ms": 0.257417,
+          "materialization_cpu_ms": 0.2605,
+          "reset_ms": 0.4689579999990201
+        },
+        {
+          "work": 8,
+          "source": "PUBLIC-3",
+          "cold_total_ms": 256.2109170000042,
+          "warm_total_ms": 255.96337499999322,
+          "materialization_wall_ms": 0.249208,
+          "materialization_cpu_ms": 0.251834,
+          "reset_ms": 0.44683299999803694
+        },
+        {
+          "work": 8,
+          "source": "PUBLIC-4",
+          "cold_total_ms": 259.44200000000706,
+          "warm_total_ms": 259.2211249999963,
+          "materialization_wall_ms": 0.271,
+          "materialization_cpu_ms": 0.273958,
+          "reset_ms": 0.4739160000042375
+        }
+      ],
+      "scan_costs_ms": {
+        "1": 32.43154200001186,
+        "8": 258.7963760000065
+      },
+      "materialize_cost_ms": 0.250729,
+      "reset_cost_ms": 0.45529150000334084,
+      "scope": "five cold/warm pairs per work value; reset calibration has one retained source"
+    }
+  },
+  "plans": {
+    "exec": {
+      "clustered": {
+        "reset_each": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 1219.8257479999638,
+          "initial_scan_cost": 856.9229969999839,
+          "initial_materialization_cost": 1.341501,
+          "initial_reset_cost": 361.56124999997985,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 1219.8257479999638,
+          "planning_ms": 0.03483300000084455
+        },
+        "source_boundary": {
+          "cuts": [
+            2,
+            4
+          ],
+          "initial_cost": 1002.2182474999759,
+          "initial_scan_cost": 856.9229969999839,
+          "initial_materialization_cost": 0.6707505,
+          "initial_reset_cost": 144.62449999999194,
+          "initial_materializations": 3,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 1002.2182474999759,
+          "planning_ms": 0.010541999998281426
+        },
+        "fixed_pairs": {
+          "cuts": [
+            2,
+            4
+          ],
+          "initial_cost": 1002.2182474999759,
+          "initial_scan_cost": 856.9229969999839,
+          "initial_materialization_cost": 0.6707505,
+          "initial_reset_cost": 144.62449999999194,
+          "initial_materializations": 3,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 1002.2182474999759,
+          "planning_ms": 0.006999999996537554
+        },
+        "reactive_only": {
+          "cuts": [],
+          "initial_cost": 857.5937474999839,
+          "initial_scan_cost": 856.9229969999839,
+          "initial_materialization_cost": 0.6707505,
+          "initial_reset_cost": 0.0,
+          "initial_materializations": 3,
+          "collateral_repair_by_source": {
+            "A": 644.0414149999852,
+            "B": 358.1768324999906,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 2,
+            "B": 1,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 1,
+            "B": 1,
+            "C": 0
+          },
+          "worst_collateral_repair": 644.0414149999852,
+          "objective": 1501.6351624999693,
+          "planning_ms": 0.009833999996544662
+        },
+        "minimax": {
+          "cuts": [
+            2,
+            4
+          ],
+          "initial_cost": 1002.2182474999759,
+          "initial_scan_cost": 856.9229969999839,
+          "initial_materialization_cost": 0.6707505,
+          "initial_reset_cost": 144.62449999999194,
+          "initial_materializations": 3,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 1002.2182474999759,
+          "partitions_considered": 32,
+          "max_resets": 5,
+          "planning_ms": 0.11041700000191668
+        },
+        "threshold": {
+          "cuts": [
+            1,
+            3,
+            5
+          ],
+          "initial_cost": 1075.2012479999717,
+          "initial_scan_cost": 856.9229969999839,
+          "initial_materialization_cost": 1.341501,
+          "initial_reset_cost": 216.9367499999879,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 32.051499499997455,
+            "B": 31.827915999997458,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 1,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 32.051499499997455,
+          "objective": 1107.252747499969,
+          "planning_ms": 0.015082999993865087
+        }
+      },
+      "reordered": {
+        "reset_each": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 997.840580999964,
+          "initial_scan_cost": 634.9378299999842,
+          "initial_materialization_cost": 1.341501,
+          "initial_reset_cost": 361.56124999997985,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 997.840580999964,
+          "planning_ms": 0.0061669999951163845
+        },
+        "source_boundary": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 997.840580999964,
+          "initial_scan_cost": 634.9378299999842,
+          "initial_materialization_cost": 1.341501,
+          "initial_reset_cost": 361.56124999997985,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 997.840580999964,
+          "planning_ms": 0.005541999996694358
+        },
+        "fixed_pairs": {
+          "cuts": [
+            2,
+            4
+          ],
+          "initial_cost": 780.9038309999761,
+          "initial_scan_cost": 634.9378299999842,
+          "initial_materialization_cost": 1.341501,
+          "initial_reset_cost": 144.62449999999194,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 104.36374949999342,
+            "B": 104.36374949999342,
+            "C": 31.827915999997458
+          },
+          "repair_materializations_by_source": {
+            "A": 1,
+            "B": 1,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 1,
+            "B": 1,
+            "C": 0
+          },
+          "worst_collateral_repair": 104.36374949999342,
+          "objective": 885.2675804999695,
+          "planning_ms": 0.0057919999960631685
+        },
+        "reactive_only": {
+          "cuts": [],
+          "initial_cost": 635.6085804999842,
+          "initial_scan_cost": 634.9378299999842,
+          "initial_materialization_cost": 0.6707505,
+          "initial_reset_cost": 0.0,
+          "initial_materializations": 3,
+          "collateral_repair_by_source": {
+            "A": 168.24316499998832,
+            "B": 358.40041599999057,
+            "C": 422.0562479999855
+          },
+          "repair_materializations_by_source": {
+            "A": 2,
+            "B": 2,
+            "C": 2
+          },
+          "repair_resets_by_source": {
+            "A": 1,
+            "B": 1,
+            "C": 1
+          },
+          "worst_collateral_repair": 422.0562479999855,
+          "objective": 1057.6648284999696,
+          "planning_ms": 0.005958999992117242
+        },
+        "minimax": {
+          "cuts": [
+            4
+          ],
+          "initial_cost": 708.3679974999801,
+          "initial_scan_cost": 634.9378299999842,
+          "initial_materialization_cost": 1.1179175,
+          "initial_reset_cost": 72.31224999999597,
+          "initial_materializations": 5,
+          "collateral_repair_by_source": {
+            "A": 168.24316499998832,
+            "B": 104.36374949999342,
+            "C": 63.655831999994916
+          },
+          "repair_materializations_by_source": {
+            "A": 2,
+            "B": 1,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 1,
+            "B": 1,
+            "C": 0
+          },
+          "worst_collateral_repair": 168.24316499998832,
+          "objective": 876.6111624999685,
+          "partitions_considered": 32,
+          "max_resets": 5,
+          "planning_ms": 0.1085420000066506
+        },
+        "threshold": {
+          "cuts": [
+            4
+          ],
+          "initial_cost": 708.3679974999801,
+          "initial_scan_cost": 634.9378299999842,
+          "initial_materialization_cost": 1.1179175,
+          "initial_reset_cost": 72.31224999999597,
+          "initial_materializations": 5,
+          "collateral_repair_by_source": {
+            "A": 168.24316499998832,
+            "B": 104.36374949999342,
+            "C": 63.655831999994916
+          },
+          "repair_materializations_by_source": {
+            "A": 2,
+            "B": 1,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 1,
+            "B": 1,
+            "C": 0
+          },
+          "worst_collateral_repair": 168.24316499998832,
+          "objective": 876.6111624999685,
+          "planning_ms": 0.012374999997177838
+        }
+      },
+      "repeated": {
+        "reset_each": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 997.840580999964,
+          "initial_scan_cost": 634.9378299999842,
+          "initial_materialization_cost": 1.341501,
+          "initial_reset_cost": 361.56124999997985,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 997.840580999964,
+          "planning_ms": 0.005458999993379621
+        },
+        "source_boundary": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 997.840580999964,
+          "initial_scan_cost": 634.9378299999842,
+          "initial_materialization_cost": 1.341501,
+          "initial_reset_cost": 361.56124999997985,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 997.840580999964,
+          "planning_ms": 0.005125000001271474
+        },
+        "fixed_pairs": {
+          "cuts": [
+            2,
+            4
+          ],
+          "initial_cost": 780.9038309999761,
+          "initial_scan_cost": 634.9378299999842,
+          "initial_materialization_cost": 1.341501,
+          "initial_reset_cost": 144.62449999999194,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 63.655831999994916,
+            "B": 326.34891649999315,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 1,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 1,
+            "C": 0
+          },
+          "worst_collateral_repair": 326.34891649999315,
+          "objective": 1107.2527474999692,
+          "planning_ms": 0.005874999999377906
+        },
+        "reactive_only": {
+          "cuts": [],
+          "initial_cost": 635.6085804999842,
+          "initial_scan_cost": 634.9378299999842,
+          "initial_materialization_cost": 0.6707505,
+          "initial_reset_cost": 0.0,
+          "initial_materializations": 3,
+          "collateral_repair_by_source": {
+            "A": 422.0562479999855,
+            "B": 612.2134989999878,
+            "C": 104.36374949999342
+          },
+          "repair_materializations_by_source": {
+            "A": 2,
+            "B": 2,
+            "C": 1
+          },
+          "repair_resets_by_source": {
+            "A": 1,
+            "B": 1,
+            "C": 1
+          },
+          "worst_collateral_repair": 612.2134989999878,
+          "objective": 1247.822079499972,
+          "planning_ms": 0.005333000004270616
+        },
+        "minimax": {
+          "cuts": [
+            2,
+            5
+          ],
+          "initial_cost": 780.9038309999761,
+          "initial_scan_cost": 634.9378299999842,
+          "initial_materialization_cost": 1.341501,
+          "initial_reset_cost": 144.62449999999194,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 95.70733149999238,
+            "B": 0.0,
+            "C": 104.36374949999342
+          },
+          "repair_materializations_by_source": {
+            "A": 1,
+            "B": 0,
+            "C": 1
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 1
+          },
+          "worst_collateral_repair": 104.36374949999342,
+          "objective": 885.2675804999695,
+          "partitions_considered": 32,
+          "max_resets": 5,
+          "planning_ms": 0.1041659999998501
+        },
+        "threshold": {
+          "cuts": [
+            2,
+            5
+          ],
+          "initial_cost": 780.9038309999761,
+          "initial_scan_cost": 634.9378299999842,
+          "initial_materialization_cost": 1.341501,
+          "initial_reset_cost": 144.62449999999194,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 95.70733149999238,
+            "B": 0.0,
+            "C": 104.36374949999342
+          },
+          "repair_materializations_by_source": {
+            "A": 1,
+            "B": 0,
+            "C": 1
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 1
+          },
+          "worst_collateral_repair": 104.36374949999342,
+          "objective": 885.2675804999695,
+          "planning_ms": 0.011207999989437667
+        }
+      }
+    },
+    "fork": {
+      "clustered": {
+        "reset_each": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 877.4645855000717,
+          "initial_scan_cost": 873.683754000055,
+          "initial_materialization_cost": 1.5043739999999999,
+          "initial_reset_cost": 2.276457500016704,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 877.4645855000717,
+          "planning_ms": 0.040957999999591266
+        },
+        "source_boundary": {
+          "cuts": [
+            2,
+            4
+          ],
+          "initial_cost": 875.3465240000618,
+          "initial_scan_cost": 873.683754000055,
+          "initial_materialization_cost": 0.7521869999999999,
+          "initial_reset_cost": 0.9105830000066817,
+          "initial_materializations": 3,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 875.3465240000618,
+          "planning_ms": 0.0069159999895873625
+        },
+        "fixed_pairs": {
+          "cuts": [
+            2,
+            4
+          ],
+          "initial_cost": 875.3465240000618,
+          "initial_scan_cost": 873.683754000055,
+          "initial_materialization_cost": 0.7521869999999999,
+          "initial_reset_cost": 0.9105830000066817,
+          "initial_materializations": 3,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 875.3465240000618,
+          "planning_ms": 0.005291999997325547
+        },
+        "reactive_only": {
+          "cuts": [],
+          "initial_cost": 874.4359410000551,
+          "initial_scan_cost": 873.683754000055,
+          "initial_materialization_cost": 0.7521869999999999,
+          "initial_reset_cost": 0.0,
+          "initial_materializations": 3,
+          "collateral_repair_by_source": {
+            "A": 583.41258550004,
+            "B": 291.93393850002167,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 2,
+            "B": 1,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 1,
+            "B": 1,
+            "C": 0
+          },
+          "worst_collateral_repair": 583.41258550004,
+          "objective": 1457.848526500095,
+          "planning_ms": 0.00683300000048348
+        },
+        "minimax": {
+          "cuts": [
+            2,
+            4
+          ],
+          "initial_cost": 875.3465240000618,
+          "initial_scan_cost": 873.683754000055,
+          "initial_materialization_cost": 0.7521869999999999,
+          "initial_reset_cost": 0.9105830000066817,
+          "initial_materializations": 3,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 875.3465240000618,
+          "partitions_considered": 32,
+          "max_resets": 5,
+          "planning_ms": 0.11166599999512528
+        },
+        "threshold": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 877.4645855000717,
+          "initial_scan_cost": 873.683754000055,
+          "initial_materialization_cost": 1.5043739999999999,
+          "initial_reset_cost": 2.276457500016704,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 877.4645855000717,
+          "planning_ms": 0.012875000010126314
+        }
+      },
+      "reordered": {
+        "reset_each": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 651.0997515000771,
+          "initial_scan_cost": 647.3189200000604,
+          "initial_materialization_cost": 1.5043739999999999,
+          "initial_reset_cost": 2.276457500016704,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 651.0997515000771,
+          "planning_ms": 0.005290999993690093
+        },
+        "source_boundary": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 651.0997515000771,
+          "initial_scan_cost": 647.3189200000604,
+          "initial_materialization_cost": 1.5043739999999999,
+          "initial_reset_cost": 2.276457500016704,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 651.0997515000771,
+          "planning_ms": 0.005165999994005688
+        },
+        "fixed_pairs": {
+          "cuts": [
+            2,
+            4
+          ],
+          "initial_cost": 649.7338770000671,
+          "initial_scan_cost": 647.3189200000604,
+          "initial_materialization_cost": 1.5043739999999999,
+          "initial_reset_cost": 0.9105830000066817,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 33.1375625000152,
+            "B": 33.1375625000152,
+            "C": 32.43154200001186
+          },
+          "repair_materializations_by_source": {
+            "A": 1,
+            "B": 1,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 1,
+            "B": 1,
+            "C": 0
+          },
+          "worst_collateral_repair": 33.1375625000152,
+          "objective": 682.8714395000823,
+          "planning_ms": 0.00550000000032469
+        },
+        "reactive_only": {
+          "cuts": [],
+          "initial_cost": 648.0711070000605,
+          "initial_scan_cost": 647.3189200000604,
+          "initial_materialization_cost": 0.7521869999999999,
+          "initial_reset_cost": 0.0,
+          "initial_materializations": 3,
+          "collateral_repair_by_source": {
+            "A": 98.25137550003892,
+            "B": 292.1846675000217,
+            "C": 357.0477515000454
+          },
+          "repair_materializations_by_source": {
+            "A": 2,
+            "B": 2,
+            "C": 2
+          },
+          "repair_resets_by_source": {
+            "A": 1,
+            "B": 1,
+            "C": 1
+          },
+          "worst_collateral_repair": 357.0477515000454,
+          "objective": 1005.118858500106,
+          "planning_ms": 0.0057499999996935
+        },
+        "minimax": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 651.0997515000771,
+          "initial_scan_cost": 647.3189200000604,
+          "initial_materialization_cost": 1.5043739999999999,
+          "initial_reset_cost": 2.276457500016704,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 651.0997515000771,
+          "partitions_considered": 32,
+          "max_resets": 5,
+          "planning_ms": 0.1068750000001728
+        },
+        "threshold": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 651.0997515000771,
+          "initial_scan_cost": 647.3189200000604,
+          "initial_materialization_cost": 1.5043739999999999,
+          "initial_reset_cost": 2.276457500016704,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 651.0997515000771,
+          "planning_ms": 0.010875000000964974
+        }
+      },
+      "repeated": {
+        "reset_each": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 651.0997515000771,
+          "initial_scan_cost": 647.3189200000604,
+          "initial_materialization_cost": 1.5043739999999999,
+          "initial_reset_cost": 2.276457500016704,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 651.0997515000771,
+          "planning_ms": 0.005540999993058904
+        },
+        "source_boundary": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 651.0997515000771,
+          "initial_scan_cost": 647.3189200000604,
+          "initial_materialization_cost": 1.5043739999999999,
+          "initial_reset_cost": 2.276457500016704,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 651.0997515000771,
+          "planning_ms": 0.0049999999873762135
+        },
+        "fixed_pairs": {
+          "cuts": [
+            2,
+            4
+          ],
+          "initial_cost": 649.7338770000671,
+          "initial_scan_cost": 647.3189200000604,
+          "initial_materialization_cost": 1.5043739999999999,
+          "initial_reset_cost": 0.9105830000066817,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 64.86308400002372,
+            "B": 259.5023965000098,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 1,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 1,
+            "C": 0
+          },
+          "worst_collateral_repair": 259.5023965000098,
+          "objective": 909.2362735000769,
+          "planning_ms": 0.005458000003955021
+        },
+        "reactive_only": {
+          "cuts": [],
+          "initial_cost": 648.0711070000605,
+          "initial_scan_cost": 647.3189200000604,
+          "initial_materialization_cost": 0.7521869999999999,
+          "initial_reset_cost": 0.0,
+          "initial_materializations": 3,
+          "collateral_repair_by_source": {
+            "A": 357.0477515000454,
+            "B": 550.9810435000281,
+            "C": 33.1375625000152
+          },
+          "repair_materializations_by_source": {
+            "A": 2,
+            "B": 2,
+            "C": 1
+          },
+          "repair_resets_by_source": {
+            "A": 1,
+            "B": 1,
+            "C": 1
+          },
+          "worst_collateral_repair": 550.9810435000281,
+          "objective": 1199.0521505000886,
+          "planning_ms": 0.005250000000955879
+        },
+        "minimax": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 651.0997515000771,
+          "initial_scan_cost": 647.3189200000604,
+          "initial_materialization_cost": 1.5043739999999999,
+          "initial_reset_cost": 2.276457500016704,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 651.0997515000771,
+          "partitions_considered": 32,
+          "max_resets": 5,
+          "planning_ms": 0.10600000000238197
+        },
+        "threshold": {
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "initial_cost": 651.0997515000771,
+          "initial_scan_cost": 647.3189200000604,
+          "initial_materialization_cost": 1.5043739999999999,
+          "initial_reset_cost": 2.276457500016704,
+          "initial_materializations": 6,
+          "collateral_repair_by_source": {
+            "A": 0.0,
+            "B": 0.0,
+            "C": 0.0
+          },
+          "repair_materializations_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "repair_resets_by_source": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "worst_collateral_repair": 0.0,
+          "objective": 651.0997515000771,
+          "planning_ms": 0.010832999990384451
+        }
+      }
+    }
+  }
+}

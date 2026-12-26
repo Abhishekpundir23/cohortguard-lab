@@ -1,0 +1,12 @@
+{
+  "platform": "Linux-6.12.76-linuxkit-aarch64-with-glibc2.41",
+  "python": "3.12.15 (main, Oct 21 2026, 01:13:23) [GCC 14.2.0]",
+  "cgroup": {
+    "cpu.max": "100000 100000",
+    "memory.max": "268435456",
+    "pids.max": "64",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.current": "9809920",
+    "memory.peak": "10444800"
+  }
+}

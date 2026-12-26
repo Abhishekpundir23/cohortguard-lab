@@ -4,9 +4,11 @@ A running prototype for one server workload: exporting synthetic customer report
 
 **Status:** experimental enforcement and comparison apparatus. The first release rule is equivalent to conventional conservative information-flow control; it is not a demonstrated new firewall. The invention goal remains open. See [research findings](RESEARCH.md) and [measured results](RESULTS.md).
 
-The preservation experiment is implemented: **preserve immutable authorized outputs and place clean resets to limit collateral recomputation after a permission change**. See [the exact mechanism](PRESERVATION.md), [measured preservation results](PRESERVATION_RESULTS.md), and [prior-art research](research/permission-preservation.md). The latest suite has 105 passing Linux tests. Real Groundhog integration was attempted and remains unstable in the tested environments; no speedup over it is claimed. Research novelty and an availability advantage remain hypotheses.
+The preservation experiment is implemented: **preserve immutable authorized outputs and place clean resets to limit collateral recomputation after a permission change**. See [the exact mechanism](PRESERVATION.md), [measured preservation results](PRESERVATION_RESULTS.md), and [prior-art research](research/permission-preservation.md). The latest suite has 121 passing Linux tests. Real Groundhog integration was attempted and remains unstable in the tested environments; no speedup over it is claimed. Research novelty and an availability advantage remain hypotheses.
 
 The [larger-state screening](STATEFUL_RESULTS.md) adds source-dependent reports, retained source caches and partition-dependent materialization costs. All 60 cases completed with 300 authorized reports and zero forbidden effects. Five of six profile/engine groups selected existing baseline policies; a simple threshold also reproduces all six selected plans in a post-hoc check. This screening establishes neither a new invention nor a general performance advantage. [Next work and recurring-run instructions](NEXT_WORK.md) preserve the limitations and the next comparison.
+
+The [648-case held-out comparison](HELDOUT_RESULTS.md) completed all 2592 authorized reports with zero forbidden effects, confirmed by an independent ledger audit. Every candidate plan matched a simple baseline. Its clustered-source improvement over threshold was already supplied by source-boundary/fixed-pair policies, and it was slower than reactive recovery in all 18 unchanged-permission pairs. Extra optimization and novelty remain unjustified by this evidence. The next milestone is temporal authority auditing before streaming/deadline experiments.
 
 ## What runs
 
@@ -38,6 +40,8 @@ python3 -m cohortguard smoke --output work/my-linux-smoke
 ```
 
 On Linux, the separate larger-state process screening is `python3 -m cohortguard.stateful_bench --output work/my-stateful-screening`. It uses honest synthetic workers and actual SQLite effects. See [its preregistration](research/stateful-screening-plan.md) and [recorded container settings](evidence/stateful-screening/environment.json) before comparing timing. This process driver does not establish containment of arbitrary native-code compromise.
+
+The fixed holdout runs with `python3 -m cohortguard.heldout_bench --output work/my-heldout`. Its [preregistered matrix](research/heldout-plan.md) is intentionally fixed; run it with the [recorded resource settings](evidence/heldout-reset/environment.json) for a comparable experiment. To re-audit the saved evidence, extract `evidence/heldout-reset/raw-evidence.zip`, check out the measured source revision in a separate directory, then run `python3 evidence/heldout-reset/audit.py PATH_TO_EXTRACTED/run-001 --repo PATH_TO_MEASURED_SOURCE_CHECKOUT`.
 
 Benchmark output directories must be fresh: the harness refuses to reuse existing ledgers. The smoke test uses fresh temporary databases, removes its worker containers, and saves its observations. By default it resolves the already-installed `python:3.12.15-slim` image to a local image ID and uses `--pull=never`. If the image is absent, obtain a suitable image separately and pass `--image IMAGE`. The measured image ID and architecture are recorded with the delivered evidence; results on another platform are unverified.
 

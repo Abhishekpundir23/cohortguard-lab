@@ -1,0 +1,7 @@
+{
+  "cpu.stat": "usage_usec 1046955547\nuser_usec 1035522019\nsystem_usec 11433528\nnice_usec 0\nnr_periods 11383\nnr_throttled 862\nthrottled_usec 638089\nnr_bursts 0\nburst_usec 0",
+  "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+  "memory.current": "61722624",
+  "memory.peak": "96055296",
+  "pids.current": "3"
+}

@@ -1,0 +1,50 @@
+{
+  "scope": "Descriptive counts for the frozen synthetic holdout, not a significance test or general policy equivalence claim.",
+  "counts": {
+    "candidate_plans_matching_at_least_one_baseline": 6,
+    "plan_groups": 6,
+    "same_cut_paired_comparisons": 216,
+    "unchanged_candidate_slower_than_reactive": 18,
+    "unchanged_pairs": 18,
+    "clustered_candidate_faster_than_threshold": {
+      "exec": {
+        "count": 18,
+        "pairs": 18
+      },
+      "fork": {
+        "count": 17,
+        "pairs": 18
+      }
+    }
+  },
+  "matching_baselines": {
+    "exec": {
+      "clustered": [
+        "source_boundary",
+        "fixed_pairs"
+      ],
+      "reordered": [
+        "threshold"
+      ],
+      "repeated": [
+        "threshold"
+      ]
+    },
+    "fork": {
+      "clustered": [
+        "source_boundary",
+        "fixed_pairs"
+      ],
+      "reordered": [
+        "reset_each",
+        "source_boundary",
+        "threshold"
+      ],
+      "repeated": [
+        "reset_each",
+        "source_boundary",
+        "threshold"
+      ]
+    }
+  }
+}
