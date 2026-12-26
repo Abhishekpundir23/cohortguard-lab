@@ -10,10 +10,13 @@ import time
 
 
 class ProcessRunner:
-    def __init__(self, mode, stats_dir, launcher=None, library=None):
+    def __init__(self, mode, stats_dir, launcher=None, library=None, *, state_kib=None):
         if sys.platform != "linux":
             raise RuntimeError("The process-reset benchmark requires Linux")
         self.mode = mode
+        if state_kib is not None and (type(state_kib) is not int or not 0 <= state_kib <= 8192):
+            raise ValueError("state_kib must be None or an integer in 0..8192")
+        self.state_kib = state_kib
         self.stats_dir = Path(stats_dir).resolve()
         self.stats_dir.mkdir(parents=True, exist_ok=True)
         script = str(Path(__file__).with_name("replay_worker.py").resolve())
@@ -27,6 +30,8 @@ class ProcessRunner:
             command = [str(Path(launcher).resolve()), "10000", str(self.stats_dir)] + command
         elif mode not in {"fork", "exec"}:
             raise ValueError("unknown reset implementation")
+        if state_kib is not None:
+            command += ["--report-state-kib", str(state_kib)]
         self.command = command
         self._log = open(self.stats_dir / "process.log", "ab")
         self._buffer = b""
@@ -34,6 +39,10 @@ class ProcessRunner:
         self.reset_ms = []
         self.compute_cpu_ms = 0
         self.worker_peak_rss_kib = 0
+        self.retained_payload_peak_bytes = 0
+        self.materialization_cpu_ms = 0
+        self.materialization_wall_ms = 0
+        self.materializations = 0
         self._closed = False
         self.process = None
         started = time.perf_counter()
@@ -100,6 +109,11 @@ class ProcessRunner:
         self.compute_cpu_ms += result["cpu_ms"]
         self.worker_peak_rss_kib = max(self.worker_peak_rss_kib,
                                        result["worker_peak_rss_kib"])
+        self.retained_payload_peak_bytes = max(self.retained_payload_peak_bytes,
+                                               result.get("retained_payload_bytes", 0))
+        self.materialization_cpu_ms += result.get("materialization_cpu_ms", 0)
+        self.materialization_wall_ms += result.get("materialization_wall_ms", 0)
+        self.materializations += int(result.get("source_materialized", False))
         return result
 
     def reset(self):

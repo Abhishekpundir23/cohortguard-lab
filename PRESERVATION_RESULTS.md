@@ -2,6 +2,8 @@
 
 25 December 2026. The prototype preserves authorized captured reports and regenerates authorized work after permission changes. Its reset planner remains an experimental candidate: neither unique invention nor a consistent performance advantage is established.
 
+Follow-up, 26 December: [larger-state screening results](STATEFUL_RESULTS.md) add source-dependent reports, 105 passing Linux tests and 60 completed cases. The original measurements below remain the evidence for this earlier experiment.
+
 ## Local functional evidence
 
 - **All 88 tests passed on native Linux** in [prototype CI](https://github.com/Abhishekpundir23/cohortguard-lab/actions/runs/51831343405). The independent planner oracle covers 2,916 queue/cost/budget combinations within that suite. On macOS, 84 tests passed and four Linux-only process tests were skipped. Those four also passed locally in Docker under Python optimization. Prototype CI is separate from experimental Groundhog compatibility.

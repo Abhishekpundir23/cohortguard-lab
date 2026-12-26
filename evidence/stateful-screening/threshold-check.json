@@ -1,0 +1,111 @@
+{
+  "scope": "Post-hoc cut-set check on screening calibration only; threshold was not a measured screening arm and no general equivalence is established.",
+  "rule": "Cut before task i > 0 iff scan_costs_ms[work_i] > reset_cost_ms",
+  "queue": "ABCABC",
+  "work_passes": [
+    1,
+    8,
+    1,
+    1,
+    8,
+    1
+  ],
+  "groups": [
+    {
+      "group": "exec-0kib",
+      "scan_costs_ms": {
+        "1": 0.04374999998901785,
+        "8": 0.05400000000577165
+      },
+      "reset_cost_ms": 74.18579149999971,
+      "threshold_cuts": [],
+      "candidate_cuts": [],
+      "equal": true
+    },
+    {
+      "group": "fork-0kib",
+      "scan_costs_ms": {
+        "1": 0.07154200000059063,
+        "8": 0.06300000001147055
+      },
+      "reset_cost_ms": 0.36635399999340734,
+      "threshold_cuts": [],
+      "candidate_cuts": [],
+      "equal": true
+    },
+    {
+      "group": "fork-256kib",
+      "scan_costs_ms": {
+        "1": 4.1739170000028025,
+        "8": 36.11241699999823
+      },
+      "reset_cost_ms": 0.4682494999883602,
+      "threshold_cuts": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "candidate_cuts": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "equal": true
+    },
+    {
+      "group": "exec-256kib",
+      "scan_costs_ms": {
+        "1": 4.10149999999021,
+        "8": 32.33654100000649
+      },
+      "reset_cost_ms": 74.23281250000002,
+      "threshold_cuts": [],
+      "candidate_cuts": [],
+      "equal": true
+    },
+    {
+      "group": "exec-2048kib",
+      "scan_costs_ms": {
+        "1": 32.61154199998373,
+        "8": 256.7732089999879
+      },
+      "reset_cost_ms": 74.20243750000566,
+      "threshold_cuts": [
+        1,
+        4
+      ],
+      "candidate_cuts": [
+        1,
+        4
+      ],
+      "equal": true
+    },
+    {
+      "group": "fork-2048kib",
+      "scan_costs_ms": {
+        "1": 32.65933400001586,
+        "8": 263.64204199998653
+      },
+      "reset_cost_ms": 0.5904165000032435,
+      "threshold_cuts": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "candidate_cuts": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "equal": true
+    }
+  ]
+}

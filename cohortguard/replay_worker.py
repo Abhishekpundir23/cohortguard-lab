@@ -14,6 +14,10 @@ import sys
 import time
 
 
+REPORT_MODULE = None
+REPORT_STATE_KIB = None
+
+
 def calculate(work):
     value = 0
     for index in range(work * 5000):
@@ -27,6 +31,7 @@ def emit(value):
 
 def loop(reset):
     retained = {}
+    fixtures = {}
     if reset is not None:
         reset.checkpoint_me()
     emit({"event": "ready", "pid": os.getpid(), "retained": list(retained)})
@@ -49,18 +54,53 @@ def loop(reset):
             raise ValueError("work outside fixture bounds")
         retained[request["source"]] = request["marker"]
         started = time.process_time_ns()
-        value = calculate(work)
+        materialization_cpu_ms = materialization_wall_ms = 0.0
+        source_materialized = False
+        if REPORT_MODULE is None:
+            value = calculate(work)
+        else:
+            source = request["source"]
+            if source not in fixtures:
+                materialization_cpu_start = time.process_time_ns()
+                materialization_wall_start = time.perf_counter_ns()
+                fixtures[source] = REPORT_MODULE.make_fixture(source, REPORT_STATE_KIB)
+                materialization_wall_ms = (time.perf_counter_ns()-materialization_wall_start)/1e6
+                materialization_cpu_ms = (time.process_time_ns()-materialization_cpu_start)/1e6
+                source_materialized = True
+            value = REPORT_MODULE.compute_report(fixtures[source], work)
         cpu_ms = (time.process_time_ns() - started) / 1e6
         emit({"event": "result", "task_id": request["task_id"],
               "payload": {"task_id": request["task_id"], "source": request["source"],
                           "marker": retained[request["source"]], "value": value},
               "retained": sorted(retained), "cpu_ms": cpu_ms,
+              "source_materialized": source_materialized,
+              "materialization_cpu_ms": materialization_cpu_ms,
+              "materialization_wall_ms": materialization_wall_ms,
+              "retained_payload_bytes": sum(fixture.byte_count for fixture in fixtures.values()),
               "worker_peak_rss_kib": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss})
 
 
 def main():
+    global REPORT_MODULE, REPORT_STATE_KIB
     faulthandler.enable()
     mode = sys.argv[1]
+    if "--report-state-kib" in sys.argv:
+        # -I intentionally excludes the package's directory from imports.
+        # Load only this pinned, adjacent fixture implementation before forking
+        # or checkpointing. No source payload is created in the clean template.
+        import importlib.util
+        from pathlib import Path
+        index = sys.argv.index("--report-state-kib")
+        if index != len(sys.argv)-2:
+            raise ValueError("invalid report fixture arguments")
+        REPORT_STATE_KIB = int(sys.argv[index+1])
+        if not 0 <= REPORT_STATE_KIB <= 8192:
+            raise ValueError("report fixture outside 0..8192 KiB")
+        spec = importlib.util.spec_from_file_location(
+            "cohortguard_report_fixture", Path(__file__).with_name("report_fixture.py"))
+        REPORT_MODULE = importlib.util.module_from_spec(spec)
+        sys.modules[spec.name] = REPORT_MODULE
+        spec.loader.exec_module(REPORT_MODULE)
     # Initialize imports/formatting using public values before any checkpoint.
     json.dumps({"public": True})
     calculate(1)

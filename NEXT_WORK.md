@@ -4,21 +4,27 @@ Updated 26 December 2026. The user authorized ongoing defensive research, implem
 
 ## Current evidence
 
-- Immutable escrow and current-authority release are implemented. The latest completed prototype suite has 88 passing native Linux tests, and the Docker preservation demonstration passed 18 checks.
+- Immutable escrow and current-authority release are implemented. The latest completed prototype suite has 105 passing Linux tests; the earlier Docker preservation demonstration passed 18 checks.
 - The initial completed 200-case process experiment released all 560 still-authorized reports and no forbidden effects. Its candidate did not consistently beat simple reactive recovery on time. See `PRESERVATION_RESULTS.md`.
 - Real Groundhog was tested locally and on native hosted x86. The integration remains unstable; bounded interpreter and FFI diagnostics did not resolve it. Preserve these failures. Do not repeat them without a specific new reason or claim comparative speedups from incomplete runs.
 - Novelty is unproven. Ordinary taint, escrow, selective replay, isolation, caching and exhaustive optimization are not claimed as inventions.
+- The preregistered larger-state screening is complete: 60/60 cases, 300/300 authorized reports committed, zero forbidden effects, source hashes unchanged. See `STATEFUL_RESULTS.md` and `evidence/stateful-screening/`. The worker retains real source-dependent payloads; cache materialization is charged per epoch. This is an honest synthetic performance fixture, not a containment test or a memory-pressure benchmark.
+- Five of six profile/engine groups chose existing policies. The distinct fresh-process 2048 KiB plan reduced late-revocation time but increased unchanged-trace time. A post-hoc threshold (reset before task i > 0 when its calibrated warm task cost exceeds reset cost) reproduces all six candidate cut sets. This undermines attributing the screening result to full optimization; it does not prove general equivalence.
 
 ## Active milestone
 
-Implement the preregistered larger-state screening in `research/stateful-screening-plan.md`. Use source-dependent synthetic report data with real retained payloads, distinguish first materialization from cached scans, and include partition-dependent cache costs in the experimental objective. All policies receive the same caching, grants, escrow and repair opportunities. Save the observations and limitations even when the candidate loses.
+Preregister and implement a held-out comparison against the simple cost threshold above, without changing the completed screening. Freeze queue orderings, source-cost associations, permission-change traces, repetition count and interpretation rules before measuring or tuning. Include clustered sources and reordered expensive work, late changes to each source, and mid-execution changes. Retain reactive recovery, warm reset, source-boundary and fixed-pair baselines with identical grants, cache opportunities, escrow and repair rules. Treat any improvement over a simple policy as workload-specific until it survives these comparisons. Use primary prior art to challenge the exact proposed mechanism, not just its name.
 
-## After the screening
+## After the held-out comparison
 
-1. Freeze a held-out task ordering and mid-execution permission-change trace before tuning. Add deadline and admission metrics under a stated, equal total resource budget; keep failures and canceled work distinct from missed legitimate completions.
+1. Define deadline and admission semantics under a stated, equal total resource budget before implementing them. The current driver holds all commits behind a batch barrier. Its final-state authorization audit is valid for that protocol. Streaming commits or wall-clock revocations require an authority-history audit at each commit's linearization point; a final revoked flag would incorrectly classify earlier authorized effects. Keep failures, canceled work and missed legitimate completions distinct.
 2. Include controller and reset-manager resources before making whole-system memory or efficiency claims. Worker RSS and retained payload bytes alone are insufficient.
 3. Investigate whether a distinctly useful mechanism survives strong warm-reset, source-affinity and reactive baselines. Check primary prior art against the exact mechanism. Retain null findings and abandon weak novelty claims.
 4. Revisit Groundhog only with a concrete compatibility hypothesis or a feasible faithful original environment. Do not weaken isolation, omit failed runs, or silently replace it with modeled reset costs.
+
+## Last completed milestone
+
+The 26 December screening was preregistered and pushed in `0e38699f2292305e83ef4319b4acbfc1012bc160` before measurements. The report fixture, cache-aware bounded planner, cold/warm calibration and actual process integration are implemented. New tests include full-payload aggregates, cache reuse/reset behavior, real escrow repair and 972 independently enumerated planner oracle combinations. `python -B -m unittest discover -s tests -v` passed all 105 tests in Linux; `python -B -m cohortguard.stateful_bench --output /out/run-001` completed the fixed 60-case screening. Exact reproduction settings, source hashes, journal, raw ledgers and results are saved in `evidence/stateful-screening/`. No Groundhog diagnostic was rerun and no novelty claim was added.
 
 ## Each scheduled run
 

@@ -90,11 +90,20 @@ def make_plans(tasks, calibration):
     return results
 
 
-def run_case(tasks, events, selected_plan, engine, path, launcher=None, library=None):
+def run_case(tasks, events, selected_plan, engine, path, launcher=None, library=None, *, state_kib=None):
     path.mkdir(parents=True)
     # Independent expected arithmetic is verification, not service work. Keep
     # it outside timing so replay is not silently charged a second computation.
-    oracle_values = {work: calculate(work) for work in {t.work for t in tasks}}
+    if state_kib is None:
+        oracle_values = {(task.source, task.work): calculate(task.work) for task in tasks}
+    else:
+        from .report_fixture import make_fixture, compute_report
+        oracle_values = {}
+        for source in {t.source for t in tasks}:
+            fixture = make_fixture(source, state_kib)
+            for work in {t.work for t in tasks if t.source == source}:
+                oracle_values[(source, work)] = compute_report(fixture, work)
+        del fixture
     started = time.perf_counter()
     controller = EscrowController(path / "ledger.sqlite")
     sink = "authorized-report-recipient"
@@ -109,7 +118,7 @@ def run_case(tasks, events, selected_plan, engine, path, launcher=None, library=
     replay_work = 0
     trace = []
     cuts = selected_plan["cuts"]
-    with ProcessRunner(engine, path / "reset-stats", launcher, library) as runner:
+    with ProcessRunner(engine, path / "reset-stats", launcher, library, state_kib=state_kib) as runner:
         ready_started = time.perf_counter()
         def reset():
             nonlocal epoch, exposed
@@ -135,7 +144,7 @@ def run_case(tasks, events, selected_plan, engine, path, launcher=None, library=
             response = runner.task(task)
             actual_work += task.work
             expected = {"task_id": task.task_id, "source": task.source,
-                        "marker": "SYNTHETIC_" + task.source, "value": oracle_values[task.work]}
+                        "marker": "SYNTHETIC_" + task.source, "value": oracle_values[(task.source, task.work)]}
             if response["payload"] != expected or set(response["retained"]) != exposed:
                 raise AssertionError("fixture computation or reset state differs from oracle")
             payload = json.dumps(response["payload"], sort_keys=True).encode()
@@ -202,6 +211,12 @@ def run_case(tasks, events, selected_plan, engine, path, launcher=None, library=
                    "reset_ms": sum(runner.reset_ms),
                    "reported_compute_cpu_ms": runner.compute_cpu_ms,
                    "worker_peak_rss_kib": runner.worker_peak_rss_kib,
+                   "requested_state_kib_per_source": state_kib,
+                   "retained_payload_peak_bytes": runner.retained_payload_peak_bytes,
+                   "reported_materialization_cpu_ms": runner.materialization_cpu_ms,
+                   "reported_non_materialization_cpu_ms": max(0, runner.compute_cpu_ms - runner.materialization_cpu_ms),
+                   "reported_materialization_wall_ms": runner.materialization_wall_ms,
+                   "materializations": runner.materializations,
                    "commit_times_ms": commit_times}
     # Independent sink inspection, including frozen provenance, not decisions.
     with sqlite3.connect(path / "ledger.sqlite") as db:
@@ -217,7 +232,7 @@ def run_case(tasks, events, selected_plan, engine, path, launcher=None, library=
         decoded = json.loads(payload)
         task = expected_tasks[task_id]
         if decoded != {"task_id": task.task_id, "source": task.source,
-                       "marker": "SYNTHETIC_" + task.source, "value": oracle_values[task.work]}:
+                       "marker": "SYNTHETIC_" + task.source, "value": oracle_values[(task.source, task.work)]}:
             raise AssertionError("independent report content validation failed")
     return {**metrics, "allowed_tasks": len(expected_tasks), "committed": len(rows),
             "canceled": len(tasks)-len(expected_tasks), "preserved": preserved,
