@@ -13,7 +13,9 @@ Updated 26 December 2026. The user authorized ongoing defensive research, implem
 
 ## Active milestone
 
-Preregister and implement a held-out comparison against the simple cost threshold above, without changing the completed screening. Freeze queue orderings, source-cost associations, permission-change traces, repetition count and interpretation rules before measuring or tuning. Include clustered sources and reordered expensive work, late changes to each source, and mid-execution changes. Retain reactive recovery, warm reset, source-boundary and fixed-pair baselines with identical grants, cache opportunities, escrow and repair rules. Treat any improvement over a simple policy as workload-specific until it survives these comparisons. Use primary prior art to challenge the exact proposed mechanism, not just its name.
+Run and assess the fixed held-out comparison in `research/heldout-plan.md`, preregistered in `19cb32c5ddb2e5d63bcb57e2b595190ac0ec83ae`. The driver `cohortguard.heldout_bench` and frozen threshold are implemented. The matrix has 648 cases and 2592 expected authorized reports: three queues, six events, six policies, two process engines and three repeats at 2048 KiB per source. All 121 Linux tests pass, including failure-journal checks and small capture-time/two-change process fixtures. The new prior-art ledger is `research/heldout-prior-art.md`; it reinforces the limits on novelty.
+
+The intended local evidence directory is `/Volumes/MacExtra/2026-12-25/hey/work/heldout-reset/run-001`. Before starting or resuming, inspect its journal/results and any running labeled container. Do not overwrite or silently replace a partial run. Do not change the planner, threshold, event matrix or source while measurements run. All plans must be frozen before events; all arms retain identical authority and recovery opportunities. Save negative outcomes and paired observations, including unchanged-work penalties and identical-cut policies. This holdout is descriptive, not a production superiority or novelty test.
 
 ## After the held-out comparison
 
