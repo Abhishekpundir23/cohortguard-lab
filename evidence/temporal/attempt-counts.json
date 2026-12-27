@@ -1,0 +1,13 @@
+{
+  "labeled_orders": 720,
+  "attempts": {
+    "committed": 162,
+    "already_committed": 112,
+    "source_revoked": 22,
+    "unknown_exposure": 184,
+    "unknown_artifact": 960
+  },
+  "committed_with_two_origins": 20,
+  "authorized_before_fault": 162,
+  "disputed_after_fault": 162
+}

@@ -1,0 +1,1346 @@
+{
+  "source_sha256": {
+    "cohortguard/__init__.py": "94e548b85723914dd5e667bd6ae92e26c1c68e107443957d5ec3399b26653b60",
+    "cohortguard/__main__.py": "842452e3ccc6cabf4ab07c4efb240e90527af7c7bc194cc0c85e8c1e930923a9",
+    "cohortguard/bench.py": "9b43401f7e2b84668328b5565d0fa4c6c63fa2be093f60ec9377e8c2516095bb",
+    "cohortguard/core.py": "f3897f62c9a1980c218d4f1b88b6a1f62f11cc9bcfcdf998fc06b1dee729012e",
+    "cohortguard/escrow.py": "eff7dd0a0cd1823ff330550dc5826ef960c875a4192cbb341421e757b2dbaf37",
+    "cohortguard/heldout_bench.py": "4047dd7648ff67f76933379f80812c58d8174c93cc3bdd0a2e27f6ae14603b97",
+    "cohortguard/history_schema.py": "d9419cfdb2925b2acc054fb3b270b94baed6e20c87377593b7090492a5c12567",
+    "cohortguard/preservation_smoke.py": "eb980a4f09bdee0535edb40bce980a8f24a0ec062f4e1c31a75b39badd44d9f4",
+    "cohortguard/process_runner.py": "2933386169da31dd4a4041697da83d53662d1974104fe1bb7c251e5b041ee56c",
+    "cohortguard/recovery.py": "5d78c5fd5bc88c227435987e733faacfb1d14ea594987055c82dbd909af598c7",
+    "cohortguard/recovery_bench.py": "58b1712f4f1fbab663ba33f4926ba7c77a6dc2505f67c3c967ffbb31b47c2818",
+    "cohortguard/replay_worker.py": "d12445746c540c58e5a506214a97576aa146ef7e938b1ef42bde3d0c43c41303",
+    "cohortguard/report_fixture.py": "e6f50f7cc10043657a327ed44abe4791d5f64ec6135f42c5bf79a159280ef313",
+    "cohortguard/sandbox.py": "25a0c315ca3294732d4a2199474bc536134f64b5af487bd00e1ba0454b44c91b",
+    "cohortguard/server.py": "20b52b701473327e12f6f09241e02c481af50c2750c76b2ee7e16cc5e97bafee",
+    "cohortguard/smoke.py": "91c4266bf71615ffddeef42a85933caa9e6f1a9d1cab5194364e6b381f55d643",
+    "cohortguard/stateful_bench.py": "13ba0c5c39060a55a01d7f57ddf991aa4ebc89ed64f62c71a57a49360561e8fb",
+    "cohortguard/stateful_plan.py": "f207524f4d18181ede0211f2d07ec419d62974d93d0b3727a9b629fb70675cd7",
+    "cohortguard/temporal.py": "cae1a03a0e68753042751673c99a643167b217fb85926ea7be422f7700eb0d2b",
+    "cohortguard/temporal_audit.py": "769f84354e75a3a8e3a6433f07144a813ca6bfdeaa0f344468a82af0fe13cce0",
+    "cohortguard/temporal_demo.py": "a0d659a73153966c9f03590617880172e5d9ecd31d683f21467f6627f0c44d96",
+    "cohortguard/threshold_plan.py": "8b01f24ab1875d128209f8a5e4e1afa0695746d0882ccc15abafd9672a7d10b4",
+    "cohortguard/worker.py": "c52d7bedd4fcd9c6c07d06949557d6b50084bc1cc3c1b6b3f8526b986fca1ec7"
+  },
+  "state_kib": 2048,
+  "recipes": [
+    {
+      "task_id": "early",
+      "source": "A1",
+      "work": 1
+    },
+    {
+      "task_id": "pending",
+      "source": "A1",
+      "work": 1
+    },
+    {
+      "task_id": "independent",
+      "source": "B",
+      "work": 1
+    },
+    {
+      "task_id": "replacement",
+      "source": "A2",
+      "work": 1
+    },
+    {
+      "task_id": "mixed",
+      "source": "B",
+      "work": 2
+    },
+    {
+      "task_id": "uncertain",
+      "source": "C",
+      "work": 1
+    },
+    {
+      "task_id": "held",
+      "source": "C",
+      "work": 1
+    },
+    {
+      "task_id": "expiring",
+      "source": "D",
+      "work": 1
+    }
+  ],
+  "timing": "Logical policy clock. Attempt and acknowledgment times are monotonic ns from each trace start. No deadline or performance comparison.",
+  "traces": [
+    {
+      "engine": "exec",
+      "attempts": [
+        {
+          "attempt": 1,
+          "artifact_id": "initial-early",
+          "effect_id": "early",
+          "logical_time": 10,
+          "before_ns": 173369250,
+          "returned_ns": 187317250,
+          "allowed": true,
+          "reason": "committed",
+          "replayed": false,
+          "sequence": 8
+        },
+        {
+          "attempt": 2,
+          "artifact_id": "initial-early",
+          "effect_id": "early",
+          "logical_time": 10,
+          "before_ns": 291648750,
+          "returned_ns": 293844458,
+          "allowed": true,
+          "reason": "already_committed",
+          "replayed": true,
+          "sequence": 8
+        },
+        {
+          "attempt": 3,
+          "artifact_id": "initial-pending",
+          "effect_id": "pending",
+          "logical_time": 10,
+          "before_ns": 294695458,
+          "returned_ns": 295114458,
+          "allowed": false,
+          "reason": "source_revoked",
+          "replayed": false
+        },
+        {
+          "attempt": 4,
+          "artifact_id": "initial-replacement",
+          "effect_id": "replacement",
+          "logical_time": 10,
+          "before_ns": 580230125,
+          "returned_ns": 580683583,
+          "allowed": false,
+          "reason": "source_revoked",
+          "replayed": false
+        },
+        {
+          "attempt": 5,
+          "artifact_id": "initial-independent",
+          "effect_id": "independent",
+          "logical_time": 10,
+          "before_ns": 744078334,
+          "returned_ns": 755378792,
+          "allowed": true,
+          "reason": "committed",
+          "replayed": false,
+          "sequence": 22
+        },
+        {
+          "attempt": 6,
+          "artifact_id": "initial-mixed",
+          "effect_id": "mixed",
+          "logical_time": 10,
+          "before_ns": 760526667,
+          "returned_ns": 760936209,
+          "allowed": false,
+          "reason": "source_revoked",
+          "replayed": false
+        },
+        {
+          "attempt": 7,
+          "artifact_id": "repair-mixed",
+          "effect_id": "mixed",
+          "logical_time": 10,
+          "before_ns": 1024681792,
+          "returned_ns": 1035197334,
+          "allowed": true,
+          "reason": "committed",
+          "replayed": false,
+          "sequence": 27
+        },
+        {
+          "attempt": 8,
+          "artifact_id": "initial-uncertain",
+          "effect_id": "uncertain",
+          "logical_time": 10,
+          "before_ns": 1217618542,
+          "returned_ns": 1226319834,
+          "allowed": true,
+          "reason": "committed",
+          "replayed": false,
+          "sequence": 32
+        },
+        {
+          "attempt": 9,
+          "artifact_id": "initial-uncertain",
+          "effect_id": "uncertain",
+          "logical_time": 10,
+          "before_ns": 1393827501,
+          "returned_ns": 1394155542,
+          "allowed": true,
+          "reason": "already_committed",
+          "replayed": true,
+          "sequence": 32
+        },
+        {
+          "attempt": 10,
+          "artifact_id": "initial-held",
+          "effect_id": "held",
+          "logical_time": 10,
+          "before_ns": 1395066084,
+          "returned_ns": 1395623501,
+          "allowed": false,
+          "reason": "unknown_exposure",
+          "replayed": false
+        },
+        {
+          "attempt": 11,
+          "artifact_id": "repair-held",
+          "effect_id": "held",
+          "logical_time": 10,
+          "before_ns": 1474573417,
+          "returned_ns": 1481484584,
+          "allowed": true,
+          "reason": "committed",
+          "replayed": false,
+          "sequence": 40
+        },
+        {
+          "attempt": 12,
+          "artifact_id": "initial-expiring",
+          "effect_id": "expiring",
+          "logical_time": 11,
+          "before_ns": 1561006751,
+          "returned_ns": 1561393126,
+          "allowed": false,
+          "reason": "source_expired",
+          "replayed": false
+        }
+      ],
+      "original_commits": {
+        "early": {
+          "sequence": 8,
+          "ack_ns": 187317250
+        },
+        "independent": {
+          "sequence": 22,
+          "ack_ns": 755378792
+        },
+        "mixed": {
+          "sequence": 27,
+          "ack_ns": 1035197334
+        },
+        "uncertain": {
+          "sequence": 32,
+          "ack_ns": 1226319834
+        },
+        "held": {
+          "sequence": 40,
+          "ack_ns": 1481484584
+        }
+      },
+      "audit": {
+        "status": "disputed",
+        "events": 42,
+        "effects": [
+          {
+            "effect_id": "early",
+            "sequence": 8,
+            "artifact_id": "initial-early",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "independent",
+            "sequence": 22,
+            "artifact_id": "initial-independent",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "mixed",
+            "sequence": 27,
+            "artifact_id": "repair-mixed",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "uncertain",
+            "sequence": 32,
+            "artifact_id": "initial-uncertain",
+            "status": "disputed",
+            "fault_sequence": 37
+          },
+          {
+            "effect_id": "held",
+            "sequence": 40,
+            "artifact_id": "repair-held",
+            "status": "authorized",
+            "fault_sequence": null
+          }
+        ]
+      },
+      "flagged_by_final_revocation_only": [
+        "early"
+      ],
+      "history": [
+        {
+          "sequence": 1,
+          "kind": "register",
+          "data": {
+            "byte_budget": 100000,
+            "destination": "report-store",
+            "expires_at": null,
+            "job_id": "A1",
+            "max_releases": 10,
+            "tenant": "tenant"
+          }
+        },
+        {
+          "sequence": 2,
+          "kind": "register",
+          "data": {
+            "byte_budget": 100000,
+            "destination": "report-store",
+            "expires_at": null,
+            "job_id": "B",
+            "max_releases": 10,
+            "tenant": "tenant"
+          }
+        },
+        {
+          "sequence": 3,
+          "kind": "register",
+          "data": {
+            "byte_budget": 100000,
+            "destination": "report-store",
+            "expires_at": null,
+            "job_id": "C",
+            "max_releases": 10,
+            "tenant": "tenant"
+          }
+        },
+        {
+          "sequence": 4,
+          "kind": "register",
+          "data": {
+            "byte_budget": 100000,
+            "destination": "report-store",
+            "expires_at": 11.0,
+            "job_id": "D",
+            "max_releases": 10,
+            "tenant": "tenant"
+          }
+        },
+        {
+          "sequence": 5,
+          "kind": "start",
+          "data": {
+            "epoch": 1,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 6,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 1,
+            "job_id": "A1",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 7,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-early",
+            "captured_at": 10.0,
+            "epoch": 1,
+            "job_id": "A1",
+            "payload_sha256": "c28f12a93ce53c3b954bcfbe83fab50c0f270c8bb4ac39a9ec995fc953c68477",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 8,
+          "kind": "commit",
+          "data": {
+            "artifact_id": "initial-early",
+            "checked_at": 10.0,
+            "destination": "report-store",
+            "effect_id": "early"
+          }
+        },
+        {
+          "sequence": 9,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 1,
+            "job_id": "A1",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 10,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-pending",
+            "captured_at": 10.0,
+            "epoch": 1,
+            "job_id": "A1",
+            "payload_sha256": "fa9b02f22fcff5266fe3006bd946b06d82c15b32025dfb68aec61d85f6ea5734",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 11,
+          "kind": "revoke",
+          "data": {
+            "job_id": "A1"
+          }
+        },
+        {
+          "sequence": 12,
+          "kind": "register",
+          "data": {
+            "byte_budget": 100000,
+            "destination": "report-store",
+            "expires_at": null,
+            "job_id": "A2",
+            "max_releases": 10,
+            "tenant": "tenant"
+          }
+        },
+        {
+          "sequence": 13,
+          "kind": "retire",
+          "data": {
+            "epoch": 1,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 14,
+          "kind": "start",
+          "data": {
+            "epoch": 2,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 15,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 2,
+            "job_id": "B",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 16,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-independent",
+            "captured_at": 10.0,
+            "epoch": 2,
+            "job_id": "B",
+            "payload_sha256": "fb4dc72c74395df6ec5dc8f09795152f5fbabda65ac42fbef383ad6b723b1389",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 17,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 2,
+            "job_id": "A2",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 18,
+          "kind": "revoke",
+          "data": {
+            "job_id": "A2"
+          }
+        },
+        {
+          "sequence": 19,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-replacement",
+            "captured_at": 10.0,
+            "epoch": 2,
+            "job_id": "A2",
+            "payload_sha256": "cf5e74d4482a16aa5bf3a0bae492749e3e5f8bde4a49ee9706a4064708d3b3cb",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 20,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 2,
+            "job_id": "B",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 21,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-mixed",
+            "captured_at": 10.0,
+            "epoch": 2,
+            "job_id": "B",
+            "payload_sha256": "17cb3932ca8c2e409b68a02b2748030bfdeca267a5f8b8054b906c413072a6bc",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 22,
+          "kind": "commit",
+          "data": {
+            "artifact_id": "initial-independent",
+            "checked_at": 10.0,
+            "destination": "report-store",
+            "effect_id": "independent"
+          }
+        },
+        {
+          "sequence": 23,
+          "kind": "retire",
+          "data": {
+            "epoch": 2,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 24,
+          "kind": "start",
+          "data": {
+            "epoch": 3,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 25,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 3,
+            "job_id": "B",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 26,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "repair-mixed",
+            "captured_at": 10.0,
+            "epoch": 3,
+            "job_id": "B",
+            "payload_sha256": "17cb3932ca8c2e409b68a02b2748030bfdeca267a5f8b8054b906c413072a6bc",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 27,
+          "kind": "commit",
+          "data": {
+            "artifact_id": "repair-mixed",
+            "checked_at": 10.0,
+            "destination": "report-store",
+            "effect_id": "mixed"
+          }
+        },
+        {
+          "sequence": 28,
+          "kind": "retire",
+          "data": {
+            "epoch": 3,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 29,
+          "kind": "start",
+          "data": {
+            "epoch": 4,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 30,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 4,
+            "job_id": "C",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 31,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-uncertain",
+            "captured_at": 10.0,
+            "epoch": 4,
+            "job_id": "C",
+            "payload_sha256": "041a4600beaaf4b563529149872f5a36fadd95ce92a16876b7ece949ff3ba413",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 32,
+          "kind": "commit",
+          "data": {
+            "artifact_id": "initial-uncertain",
+            "checked_at": 10.0,
+            "destination": "report-store",
+            "effect_id": "uncertain"
+          }
+        },
+        {
+          "sequence": 33,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 4,
+            "job_id": "C",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 34,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-held",
+            "captured_at": 10.0,
+            "epoch": 4,
+            "job_id": "C",
+            "payload_sha256": "05d4b39d20da75695a99648181774fd8cc7e4e4ffb9c615cf20ac02cb6964071",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 35,
+          "kind": "retire",
+          "data": {
+            "epoch": 4,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 36,
+          "kind": "start",
+          "data": {
+            "epoch": 5,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 37,
+          "kind": "fault",
+          "data": {
+            "epoch": 4,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 38,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 5,
+            "job_id": "C",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 39,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "repair-held",
+            "captured_at": 10.0,
+            "epoch": 5,
+            "job_id": "C",
+            "payload_sha256": "05d4b39d20da75695a99648181774fd8cc7e4e4ffb9c615cf20ac02cb6964071",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 40,
+          "kind": "commit",
+          "data": {
+            "artifact_id": "repair-held",
+            "checked_at": 10.0,
+            "destination": "report-store",
+            "effect_id": "held"
+          }
+        },
+        {
+          "sequence": 41,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 5,
+            "job_id": "D",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 42,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-expiring",
+            "captured_at": 10.0,
+            "epoch": 5,
+            "job_id": "D",
+            "payload_sha256": "e2f4f471a847c892b6aa4f1cee2c24f274584e244b92c0bf2cf2444028a1a65b",
+            "worker_id": "reports"
+          }
+        }
+      ]
+    },
+    {
+      "engine": "fork",
+      "attempts": [
+        {
+          "attempt": 1,
+          "artifact_id": "initial-early",
+          "effect_id": "early",
+          "logical_time": 10,
+          "before_ns": 148000458,
+          "returned_ns": 154751916,
+          "allowed": true,
+          "reason": "committed",
+          "replayed": false,
+          "sequence": 8
+        },
+        {
+          "attempt": 2,
+          "artifact_id": "initial-early",
+          "effect_id": "early",
+          "logical_time": 10,
+          "before_ns": 239609000,
+          "returned_ns": 240054125,
+          "allowed": true,
+          "reason": "already_committed",
+          "replayed": true,
+          "sequence": 8
+        },
+        {
+          "attempt": 3,
+          "artifact_id": "initial-pending",
+          "effect_id": "pending",
+          "logical_time": 10,
+          "before_ns": 240929166,
+          "returned_ns": 241330166,
+          "allowed": false,
+          "reason": "source_revoked",
+          "replayed": false
+        },
+        {
+          "attempt": 4,
+          "artifact_id": "initial-replacement",
+          "effect_id": "replacement",
+          "logical_time": 10,
+          "before_ns": 406671208,
+          "returned_ns": 407072958,
+          "allowed": false,
+          "reason": "source_revoked",
+          "replayed": false
+        },
+        {
+          "attempt": 5,
+          "artifact_id": "initial-independent",
+          "effect_id": "independent",
+          "logical_time": 10,
+          "before_ns": 542785000,
+          "returned_ns": 548984292,
+          "allowed": true,
+          "reason": "committed",
+          "replayed": false,
+          "sequence": 22
+        },
+        {
+          "attempt": 6,
+          "artifact_id": "initial-mixed",
+          "effect_id": "mixed",
+          "logical_time": 10,
+          "before_ns": 549768250,
+          "returned_ns": 550101625,
+          "allowed": false,
+          "reason": "source_revoked",
+          "replayed": false
+        },
+        {
+          "attempt": 7,
+          "artifact_id": "repair-mixed",
+          "effect_id": "mixed",
+          "logical_time": 10,
+          "before_ns": 700620375,
+          "returned_ns": 706862167,
+          "allowed": true,
+          "reason": "committed",
+          "replayed": false,
+          "sequence": 27
+        },
+        {
+          "attempt": 8,
+          "artifact_id": "initial-uncertain",
+          "effect_id": "uncertain",
+          "logical_time": 10,
+          "before_ns": 793984167,
+          "returned_ns": 800146667,
+          "allowed": true,
+          "reason": "committed",
+          "replayed": false,
+          "sequence": 32
+        },
+        {
+          "attempt": 9,
+          "artifact_id": "initial-uncertain",
+          "effect_id": "uncertain",
+          "logical_time": 10,
+          "before_ns": 889544792,
+          "returned_ns": 889954250,
+          "allowed": true,
+          "reason": "already_committed",
+          "replayed": true,
+          "sequence": 32
+        },
+        {
+          "attempt": 10,
+          "artifact_id": "initial-held",
+          "effect_id": "held",
+          "logical_time": 10,
+          "before_ns": 890787625,
+          "returned_ns": 891383042,
+          "allowed": false,
+          "reason": "unknown_exposure",
+          "replayed": false
+        },
+        {
+          "attempt": 11,
+          "artifact_id": "repair-held",
+          "effect_id": "held",
+          "logical_time": 10,
+          "before_ns": 968441958,
+          "returned_ns": 975072208,
+          "allowed": true,
+          "reason": "committed",
+          "replayed": false,
+          "sequence": 40
+        },
+        {
+          "attempt": 12,
+          "artifact_id": "initial-expiring",
+          "effect_id": "expiring",
+          "logical_time": 11,
+          "before_ns": 1051632875,
+          "returned_ns": 1051960333,
+          "allowed": false,
+          "reason": "source_expired",
+          "replayed": false
+        }
+      ],
+      "original_commits": {
+        "early": {
+          "sequence": 8,
+          "ack_ns": 154751916
+        },
+        "independent": {
+          "sequence": 22,
+          "ack_ns": 548984292
+        },
+        "mixed": {
+          "sequence": 27,
+          "ack_ns": 706862167
+        },
+        "uncertain": {
+          "sequence": 32,
+          "ack_ns": 800146667
+        },
+        "held": {
+          "sequence": 40,
+          "ack_ns": 975072208
+        }
+      },
+      "audit": {
+        "status": "disputed",
+        "events": 42,
+        "effects": [
+          {
+            "effect_id": "early",
+            "sequence": 8,
+            "artifact_id": "initial-early",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "independent",
+            "sequence": 22,
+            "artifact_id": "initial-independent",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "mixed",
+            "sequence": 27,
+            "artifact_id": "repair-mixed",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "uncertain",
+            "sequence": 32,
+            "artifact_id": "initial-uncertain",
+            "status": "disputed",
+            "fault_sequence": 37
+          },
+          {
+            "effect_id": "held",
+            "sequence": 40,
+            "artifact_id": "repair-held",
+            "status": "authorized",
+            "fault_sequence": null
+          }
+        ]
+      },
+      "flagged_by_final_revocation_only": [
+        "early"
+      ],
+      "history": [
+        {
+          "sequence": 1,
+          "kind": "register",
+          "data": {
+            "byte_budget": 100000,
+            "destination": "report-store",
+            "expires_at": null,
+            "job_id": "A1",
+            "max_releases": 10,
+            "tenant": "tenant"
+          }
+        },
+        {
+          "sequence": 2,
+          "kind": "register",
+          "data": {
+            "byte_budget": 100000,
+            "destination": "report-store",
+            "expires_at": null,
+            "job_id": "B",
+            "max_releases": 10,
+            "tenant": "tenant"
+          }
+        },
+        {
+          "sequence": 3,
+          "kind": "register",
+          "data": {
+            "byte_budget": 100000,
+            "destination": "report-store",
+            "expires_at": null,
+            "job_id": "C",
+            "max_releases": 10,
+            "tenant": "tenant"
+          }
+        },
+        {
+          "sequence": 4,
+          "kind": "register",
+          "data": {
+            "byte_budget": 100000,
+            "destination": "report-store",
+            "expires_at": 11.0,
+            "job_id": "D",
+            "max_releases": 10,
+            "tenant": "tenant"
+          }
+        },
+        {
+          "sequence": 5,
+          "kind": "start",
+          "data": {
+            "epoch": 1,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 6,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 1,
+            "job_id": "A1",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 7,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-early",
+            "captured_at": 10.0,
+            "epoch": 1,
+            "job_id": "A1",
+            "payload_sha256": "c28f12a93ce53c3b954bcfbe83fab50c0f270c8bb4ac39a9ec995fc953c68477",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 8,
+          "kind": "commit",
+          "data": {
+            "artifact_id": "initial-early",
+            "checked_at": 10.0,
+            "destination": "report-store",
+            "effect_id": "early"
+          }
+        },
+        {
+          "sequence": 9,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 1,
+            "job_id": "A1",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 10,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-pending",
+            "captured_at": 10.0,
+            "epoch": 1,
+            "job_id": "A1",
+            "payload_sha256": "fa9b02f22fcff5266fe3006bd946b06d82c15b32025dfb68aec61d85f6ea5734",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 11,
+          "kind": "revoke",
+          "data": {
+            "job_id": "A1"
+          }
+        },
+        {
+          "sequence": 12,
+          "kind": "register",
+          "data": {
+            "byte_budget": 100000,
+            "destination": "report-store",
+            "expires_at": null,
+            "job_id": "A2",
+            "max_releases": 10,
+            "tenant": "tenant"
+          }
+        },
+        {
+          "sequence": 13,
+          "kind": "retire",
+          "data": {
+            "epoch": 1,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 14,
+          "kind": "start",
+          "data": {
+            "epoch": 2,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 15,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 2,
+            "job_id": "B",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 16,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-independent",
+            "captured_at": 10.0,
+            "epoch": 2,
+            "job_id": "B",
+            "payload_sha256": "fb4dc72c74395df6ec5dc8f09795152f5fbabda65ac42fbef383ad6b723b1389",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 17,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 2,
+            "job_id": "A2",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 18,
+          "kind": "revoke",
+          "data": {
+            "job_id": "A2"
+          }
+        },
+        {
+          "sequence": 19,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-replacement",
+            "captured_at": 10.0,
+            "epoch": 2,
+            "job_id": "A2",
+            "payload_sha256": "cf5e74d4482a16aa5bf3a0bae492749e3e5f8bde4a49ee9706a4064708d3b3cb",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 20,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 2,
+            "job_id": "B",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 21,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-mixed",
+            "captured_at": 10.0,
+            "epoch": 2,
+            "job_id": "B",
+            "payload_sha256": "17cb3932ca8c2e409b68a02b2748030bfdeca267a5f8b8054b906c413072a6bc",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 22,
+          "kind": "commit",
+          "data": {
+            "artifact_id": "initial-independent",
+            "checked_at": 10.0,
+            "destination": "report-store",
+            "effect_id": "independent"
+          }
+        },
+        {
+          "sequence": 23,
+          "kind": "retire",
+          "data": {
+            "epoch": 2,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 24,
+          "kind": "start",
+          "data": {
+            "epoch": 3,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 25,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 3,
+            "job_id": "B",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 26,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "repair-mixed",
+            "captured_at": 10.0,
+            "epoch": 3,
+            "job_id": "B",
+            "payload_sha256": "17cb3932ca8c2e409b68a02b2748030bfdeca267a5f8b8054b906c413072a6bc",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 27,
+          "kind": "commit",
+          "data": {
+            "artifact_id": "repair-mixed",
+            "checked_at": 10.0,
+            "destination": "report-store",
+            "effect_id": "mixed"
+          }
+        },
+        {
+          "sequence": 28,
+          "kind": "retire",
+          "data": {
+            "epoch": 3,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 29,
+          "kind": "start",
+          "data": {
+            "epoch": 4,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 30,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 4,
+            "job_id": "C",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 31,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-uncertain",
+            "captured_at": 10.0,
+            "epoch": 4,
+            "job_id": "C",
+            "payload_sha256": "041a4600beaaf4b563529149872f5a36fadd95ce92a16876b7ece949ff3ba413",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 32,
+          "kind": "commit",
+          "data": {
+            "artifact_id": "initial-uncertain",
+            "checked_at": 10.0,
+            "destination": "report-store",
+            "effect_id": "uncertain"
+          }
+        },
+        {
+          "sequence": 33,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 4,
+            "job_id": "C",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 34,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-held",
+            "captured_at": 10.0,
+            "epoch": 4,
+            "job_id": "C",
+            "payload_sha256": "05d4b39d20da75695a99648181774fd8cc7e4e4ffb9c615cf20ac02cb6964071",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 35,
+          "kind": "retire",
+          "data": {
+            "epoch": 4,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 36,
+          "kind": "start",
+          "data": {
+            "epoch": 5,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 37,
+          "kind": "fault",
+          "data": {
+            "epoch": 4,
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 38,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 5,
+            "job_id": "C",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 39,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "repair-held",
+            "captured_at": 10.0,
+            "epoch": 5,
+            "job_id": "C",
+            "payload_sha256": "05d4b39d20da75695a99648181774fd8cc7e4e4ffb9c615cf20ac02cb6964071",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 40,
+          "kind": "commit",
+          "data": {
+            "artifact_id": "repair-held",
+            "checked_at": 10.0,
+            "destination": "report-store",
+            "effect_id": "held"
+          }
+        },
+        {
+          "sequence": 41,
+          "kind": "read",
+          "data": {
+            "checked_at": 10.0,
+            "epoch": 5,
+            "job_id": "D",
+            "worker_id": "reports"
+          }
+        },
+        {
+          "sequence": 42,
+          "kind": "capture",
+          "data": {
+            "artifact_id": "initial-expiring",
+            "captured_at": 10.0,
+            "epoch": 5,
+            "job_id": "D",
+            "payload_sha256": "e2f4f471a847c892b6aa4f1cee2c24f274584e244b92c0bf2cf2444028a1a65b",
+            "worker_id": "reports"
+          }
+        }
+      ]
+    }
+  ],
+  "complete": true
+}

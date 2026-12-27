@@ -1,0 +1,10 @@
+{
+  "scope": "Six labeled operations, one epoch, constant clock, sequential logical orders.",
+  "orders": 720,
+  "passed": 720,
+  "committed": 162,
+  "disputed": 162,
+  "retries": 112,
+  "failures": [],
+  "complete": true
+}

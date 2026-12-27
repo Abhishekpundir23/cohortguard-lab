@@ -1,6 +1,6 @@
 # Design gate before streaming report commits
 
-Draft, 26 December 2026. This is the next-step design, not an implemented feature, a new experiment result, or a novelty claim. It is based on inspection of [core.py](../cohortguard/core.py), [escrow.py](../cohortguard/escrow.py), their existing tests, and [recovery_bench.py](../cohortguard/recovery_bench.py). It leaves the completed batch-barrier experiments unchanged.
+Design recorded 26 December 2026. The [27 December results](../TEMPORAL_RESULTS.md) cover the ordered ledger, independent replay, and controlled Linux traces. The schema gaps below describe the original version 1 ledger. The proposed deadline accounting and scheduling comparisons remain future work.
 
 The first implementation should establish a trustworthy temporal audit before adding a deadline optimizer. Removing the batch barrier changes what an authorized result means: a report committed before a later revocation remains an existing effect. Joining every effect to the final `jobs.revoked` value would incorrectly flag it as forbidden.
 

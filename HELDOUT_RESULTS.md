@@ -1,5 +1,7 @@
 # Held-out reset threshold results
 
+The [follow-up experiment](TEMPORAL_RESULTS.md) now checks release authority in transaction order. The measurements below used the original batch protocol.
+
 26 December 2026. **All 648 cases completed: 2592/2592 authorized reports committed, 1296 revoked-source tasks canceled, and zero forbidden report-store effects.** The independent audit passed on every ledger, 4005 captured artifacts, 1296 journal records and all 540 paired timing ratios. Source hashes remained unchanged and match the committed implementation. The run took 1138.22 seconds including calibration, untimed oracle work and evidence recording.
 
 The main research result is negative for the optimizer's distinctive value: **every candidate plan matched at least one simple baseline**. The holdout does not establish a new scheduling mechanism or a general performance advantage. All policies eventually completed the same authorized work; differences were in preservation, recomputation and time, not final legitimate completion count.

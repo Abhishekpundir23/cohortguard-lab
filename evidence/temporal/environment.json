@@ -1,0 +1,43 @@
+{
+  "source_commit": "ab92922978e50595237e4be0bfff38494d6cc3c0",
+  "run_date_utc": "2026-12-27",
+  "python": "3.12.15",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.12.76-linuxkit-aarch64-with-glibc2.41",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "invocation_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands_in_separate_containers": [
+    "python -B -m unittest discover -s tests -v",
+    "python -B -m cohortguard.temporal_demo --output /out/stream",
+    "python -B -m scripts.temporal_orders --output /out/orders"
+  ],
+  "notes": "Use absolute paths for REPO and FRESH_OUTPUT. Unit test stdout and stderr saved to /out/linux-tests.log. Stream and order checks ran concurrently in separate containers. No timing comparison. The order check stored temporary ledgers in /tmp and retained the observations for each order.",
+  "source_hashes_in": "stream.json:source_sha256",
+  "experiment_and_test_sha256": {
+    "scripts/temporal_orders.py": "b02270e9662e1eaf6534daa01b169c3f12ec7e57b567ced841ca27a40c10f534",
+    "tests/test_bench.py": "64908db055acc5a4c4b1185fe6ea0a8ea9777ddcef44147d1ecf7ab92a9c8806",
+    "tests/test_core.py": "e0264dcfb2679449a8266e6099f7b53d41ef508bc4e72edc499ae4dee5780144",
+    "tests/test_escrow.py": "f45761be3ec1b22d9e54c1d839faf21ab9b9c711275c197c5577cd276d7b01e2",
+    "tests/test_heldout_bench.py": "4eb6c73f194fea9f207518e949323fe82bc04b6a72610ab63e981c901102428d",
+    "tests/test_process_runner.py": "0a26b733d421a8d0d0289bdc5633bed24ec23b736c6841c37119bcf1028811c3",
+    "tests/test_protocol.py": "8f3dc201f569748880d29c360505b038962f98e4385da1720be4f4bfa7023586",
+    "tests/test_recovery.py": "72c5eb5e65fddd11e8e09e36952bd7646501ca97d35f29f317a457f0c9e00edc",
+    "tests/test_recovery_evidence.py": "b33fa6149da27dec7f59a3a55cc27e7ab4e8add328b3e51d7b9754b2f32d9996",
+    "tests/test_recovery_oracle.py": "6f44b4201551bd72b4c25aec149a9dda2fda4d7f04ce54ee32fd08fe423e804f",
+    "tests/test_report_fixture.py": "1f0ec7640c0f38f5c7ca5f8e17ad14f14d0da78c9fdcfca37f889a3b1aa28a45",
+    "tests/test_server.py": "a3a08c754a14f3a6c757b48b52a8bebcc792f7eabb5ca8f43341ecadaaf56d45",
+    "tests/test_stateful_plan.py": "be39a3cf95702d5acecdb2112a8e6cf4eaf9785309645097b3d4c28e0da2da71",
+    "tests/test_temporal_audit.py": "208a11c88e008eef81caefd439c5c846e1ae8cc50a179807a959223c3eecef2d",
+    "tests/test_temporal_demo.py": "2072ee9fed226015ea21be682bb3b68248ffd54479d19eb1bbd397e76e260cd3",
+    "tests/test_temporal_transactions.py": "f8c39290058138c139a8f2146929f39afd25e25cf2a88071272dde786a42375e",
+    "tests/test_threshold_plan.py": "827f61a9f361e77be0eb4725a24ba56a38e7386e64c78f1725e7629959348bb7"
+  },
+  "artifact_sha256": {
+    "attempt-counts.json": "03650229d89f65ef6d574fdbccdb479a5af7bbb9b012595b9516f40cf3dff0c3",
+    "linux-tests.log": "407d05e5a4e4719e7b0e355f7c0b301c880a080808a13e5e1bd98585860b67ba",
+    "orders.jsonl": "27d070f063b22842bca0807251f5c256b95902cc9bb88a281bedad66b15b7a4b",
+    "stream-ledgers.zip": "41c557dc9d43103633f4b53216071ad57e32fd3d859f292812b6b91b82e12429",
+    "stream.json": "5e4f83c6d07d433b3d67edb25f5f1992713c8ea54900b4d4d1b0e15255e88614",
+    "summary.json": "d346165b9659d5c6679b17ef992aeb8c4221ae7fb3d46cd1285810fa2a76f1ae"
+  }
+}
