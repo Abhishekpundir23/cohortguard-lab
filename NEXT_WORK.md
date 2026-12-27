@@ -1,6 +1,6 @@
 # CohortGuard continuation
 
-Updated 27 December 2026. The user authorized ongoing defensive research, implementation, tests, commits and normal pushes to `Abhishekpundir23/cohortguard-lab`. An active local automation resumes the originating chat every eight hours. It requires the device, local execution environment and `/Volumes/MacExtra` workspace to be available; this is not a cloud execution guarantee.
+Updated 27 December 2026. The user authorized ongoing defensive research, implementation, tests, commits and normal pushes to `Abhishekpundir23/cohortguard-lab`. The local automation resumes the originating chat every hour. Runs depend on the device, local execution environment and mounted workspace being available.
 
 ## Current evidence
 
@@ -37,4 +37,4 @@ Inspect Git status, current remote state and recent evidence before editing. Pre
 
 Before every publication commit and push, load the local `github-commit-identity` skill. Both author and committer must be `Abhishekpundir23 <74260202+Abhishekpundir23@users.noreply.github.com>`. Run its pre-commit and HEAD verifiers and inspect every newly authored commit in the push range. Do not add assistant attribution, rewrite existing history, force-push or publish credentials. Verify the remote SHA after pushing.
 
-Relevant prototype unit/integration checks must pass. An experimental failure may be committed as clearly labeled evidence; it is not a passing product check. Keep the work defensive and synthetic/authorized. Do not contact others, purchase infrastructure or alter host security settings. Report unavailable storage, tools or authentication as a concrete blocker. Continue the eight-hour schedule until the user pauses or changes it.
+The relevant unit and integration checks must pass. Label experimental failures separately from passing product checks. Use only defensive, authorized fixtures. Do not contact others, purchase infrastructure or alter host security settings. Report unavailable storage, tools or authentication as a concrete blocker. Continue the hourly schedule until the user pauses or changes it.
