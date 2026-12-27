@@ -1,0 +1,15 @@
+# What a timed preservation experiment must distinguish
+
+27 December 2026. The [logical deadline fixture](../DEADLINE_RESULTS.md) controls the order of operations. A wall-clock comparison must also measure when the workload reached the service and when each permission change took effect.
+
+## Timing and resources
+
+- **Offered load.** [Schroeder, Wierman and Harchol-Balter](https://www.usenix.org/legacy/event/nsdi06/tech/full_papers/schroeder/schroeder_html/) show why scheduling results depend on whether arrivals wait for previous completions. Give every policy the same independent arrival and revocation schedule. Anchor deadlines to nominal arrival, record actual dispatch lag and retain every offer, including rejected work. Reveal only events already observed by the scheduler.
+- **Permission changes.** [Herlihy and Wing](https://cs.brown.edu/people/mph/HerlihyW90/p463-herlihy.pdf#page=1) place the effect of a linearizable operation between invocation and response. [SQLite serializes writes](https://sqlite.org/isolation.html). The local ledger orders committed releases and revocations, while the caller can only bound the instant of a successful revocation. If invocation was at 97 ms, return at 104 ms and a pending report was due at 100 ms, the two time samples alone cannot settle whether it was canceled or missed. Record the ambiguity. Separately flag releases between the scheduled revocation and the committed change so delays in applying policy remain visible.
+- **Resource boundary.** The [Linux 6.12 cgroup v2 documentation](https://docs.kernel.org/6.12/admin-guide/cgroup-v2.html) defines CPU usage in microseconds and memory peaks across the group and its descendants. Use a fresh group per measured run. Retain CPU usage since group creation through the final sample alongside the interval delta. Read the peak directly. Subtracting two peaks cannot reconstruct an interval maximum. State which setup, teardown and instrumentation costs the samples include. Record throttling and memory events alongside limits.
+
+## What a candidate must add
+
+[Archipelago §4.2](https://par.nsf.gov/servlets/purl/10175844#page=5) prioritizes feasible requests by shortest remaining slack and breaks ties by remaining work. [Hermod](https://www.cs.columbia.edu/~kkaffes/papers/hermod-socc22.pdf) accounts for locality when scheduling serverless functions. [Spark](https://static.usenix.org/events/hotcloud10/tech/full_papers/Zaharia.pdf#page=1) uses lineage to reconstruct lost partitions selectively. These precedents motivate controls for slack, warm reuse and selective regeneration.
+
+The open question is whether knowing which captured copies share a revocable source changes a scheduling decision in a way that saves another timely, authorized report. Compare against reactive repair, source affinity and earliest deadline first. If the candidate uses estimated execution costs, include a remaining-slack control with the same estimates. Repeat with the candidate's exposure information removed from its scheduling decision alone. Keep the independent release checks, escrow and recovery options identical throughout.
