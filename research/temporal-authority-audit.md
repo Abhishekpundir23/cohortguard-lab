@@ -1,6 +1,6 @@
 # Design gate before streaming report commits
 
-Design recorded 26 December 2026. The [27 December results](../TEMPORAL_RESULTS.md) cover the ordered ledger, independent replay, and controlled Linux traces. The schema gaps below describe the original version 1 ledger. The proposed deadline accounting and scheduling comparisons remain future work.
+Design recorded 26 December 2026. The [27 December results](../TEMPORAL_RESULTS.md) cover the ordered ledger, independent replay, and controlled Linux traces. The [deadline fixture](../DEADLINE_RESULTS.md) covers the logical clock and original response accounting. The schema gaps below describe the original version 1 ledger. Wall-clock scheduling comparisons remain future work.
 
 The first implementation should establish a trustworthy temporal audit before adding a deadline optimizer. Removing the batch barrier changes what an authorized result means: a report committed before a later revocation remains an existing effect. Joining every effect to the final `jobs.revoked` value would incorrectly flag it as forbidden.
 

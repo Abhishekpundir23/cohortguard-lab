@@ -4,6 +4,8 @@ A running prototype for one server workload: exporting synthetic customer report
 
 **Status:** experimental enforcement and comparison apparatus. The first release rule is equivalent to conventional conservative information-flow control; it is not a demonstrated new firewall. The invention goal remains open. See [research findings](RESEARCH.md) and [measured results](RESULTS.md).
 
+The [deadline experiment](DEADLINE_RESULTS.md) distinguishes a canceled report from a missed deadline, an unconfirmed reply and a disputed origin. Both Linux engines recovered a report from its still-authorized source after a mixed copy was denied. All 150 Linux tests passed. The experiment uses real workers and SQLite effects with scripted timing. Replay the archived results with `python3 -B evidence/deadline/replay.py`.
+
 The [temporal audit experiment](TEMPORAL_RESULTS.md) checks permission at the moment each report was released. It distinguished a valid earlier release from a separate report whose origins became uncertain after a tracking fault. Both Linux process traces and 720 labeled operation orders matched the expected decisions. All 140 Linux tests passed. This version uses fresh experimental ledgers and is separate from the HTTP service.
 
 The preservation experiment explores how to keep authorized outputs and place clean resets to limit recomputation after a permission change. See [the mechanism](PRESERVATION.md), [preservation results](PRESERVATION_RESULTS.md), and [prior-art research](research/permission-preservation.md). Real Groundhog integration remains unstable in the tested environments. A performance advantage over it remains unproven.

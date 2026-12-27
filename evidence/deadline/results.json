@@ -1,0 +1,1214 @@
+{
+  "source_sha256": {
+    "cohortguard/__init__.py": "94e548b85723914dd5e667bd6ae92e26c1c68e107443957d5ec3399b26653b60",
+    "cohortguard/__main__.py": "842452e3ccc6cabf4ab07c4efb240e90527af7c7bc194cc0c85e8c1e930923a9",
+    "cohortguard/bench.py": "9b43401f7e2b84668328b5565d0fa4c6c63fa2be093f60ec9377e8c2516095bb",
+    "cohortguard/core.py": "f3897f62c9a1980c218d4f1b88b6a1f62f11cc9bcfcdf998fc06b1dee729012e",
+    "cohortguard/deadline.py": "cb7a520a0936b4d9bfc0a42c6c4800ff57716f7c4b2ed0e393584255b6327443",
+    "cohortguard/deadline_demo.py": "515dcb267650beb98d4ca81b5554d0677dd5fa44b0888b38c416b964c63807b1",
+    "cohortguard/escrow.py": "eff7dd0a0cd1823ff330550dc5826ef960c875a4192cbb341421e757b2dbaf37",
+    "cohortguard/heldout_bench.py": "4047dd7648ff67f76933379f80812c58d8174c93cc3bdd0a2e27f6ae14603b97",
+    "cohortguard/history_schema.py": "d9419cfdb2925b2acc054fb3b270b94baed6e20c87377593b7090492a5c12567",
+    "cohortguard/preservation_smoke.py": "eb980a4f09bdee0535edb40bce980a8f24a0ec062f4e1c31a75b39badd44d9f4",
+    "cohortguard/process_runner.py": "2933386169da31dd4a4041697da83d53662d1974104fe1bb7c251e5b041ee56c",
+    "cohortguard/recovery.py": "5d78c5fd5bc88c227435987e733faacfb1d14ea594987055c82dbd909af598c7",
+    "cohortguard/recovery_bench.py": "58b1712f4f1fbab663ba33f4926ba7c77a6dc2505f67c3c967ffbb31b47c2818",
+    "cohortguard/replay_worker.py": "d12445746c540c58e5a506214a97576aa146ef7e938b1ef42bde3d0c43c41303",
+    "cohortguard/report_fixture.py": "e6f50f7cc10043657a327ed44abe4791d5f64ec6135f42c5bf79a159280ef313",
+    "cohortguard/sandbox.py": "25a0c315ca3294732d4a2199474bc536134f64b5af487bd00e1ba0454b44c91b",
+    "cohortguard/server.py": "20b52b701473327e12f6f09241e02c481af50c2750c76b2ee7e16cc5e97bafee",
+    "cohortguard/smoke.py": "91c4266bf71615ffddeef42a85933caa9e6f1a9d1cab5194364e6b381f55d643",
+    "cohortguard/stateful_bench.py": "13ba0c5c39060a55a01d7f57ddf991aa4ebc89ed64f62c71a57a49360561e8fb",
+    "cohortguard/stateful_plan.py": "f207524f4d18181ede0211f2d07ec419d62974d93d0b3727a9b629fb70675cd7",
+    "cohortguard/temporal.py": "cae1a03a0e68753042751673c99a643167b217fb85926ea7be422f7700eb0d2b",
+    "cohortguard/temporal_audit.py": "a05d59e95b8c6e0e4f90eef2b85192650c0505869688c2036b32700593082508",
+    "cohortguard/temporal_demo.py": "a0d659a73153966c9f03590617880172e5d9ecd31d683f21467f6627f0c44d96",
+    "cohortguard/threshold_plan.py": "8b01f24ab1875d128209f8a5e4e1afa0695746d0882ccc15abafd9672a7d10b4",
+    "cohortguard/worker.py": "c52d7bedd4fcd9c6c07d06949557d6b50084bc1cc3c1b6b3f8526b986fca1ec7"
+  },
+  "state_kib": 4096,
+  "complete": true,
+  "clock": "Logical ticks for policy, arrivals and reply delivery. Measured step boundaries are monotonic ns from setup, excluded from all deadline scores.",
+  "engines": {
+    "exec": {
+      "summary": {
+        "offered": 12,
+        "admitted": 11,
+        "rejected": 1,
+        "stored": 7,
+        "missing_original_acks": 2,
+        "confirmed_on_time": 3,
+        "disputed": 1,
+        "on_time_per_offered": 0.25,
+        "on_time_per_admitted": 0.2727272727272727,
+        "misses": 5,
+        "outcomes": {
+          "on_time": 4,
+          "canceled": 2,
+          "missed": 4,
+          "late": 1,
+          "unknown": 1
+        }
+      },
+      "by_generation": {
+        "A1": {
+          "offered": 1,
+          "admitted": 1,
+          "rejected": 0,
+          "stored": 0,
+          "missing_original_acks": 0,
+          "confirmed_on_time": 0,
+          "disputed": 0,
+          "on_time_per_offered": 0.0,
+          "on_time_per_admitted": 0.0,
+          "misses": 0,
+          "outcomes": {
+            "canceled": 1
+          }
+        },
+        "A2": {
+          "offered": 1,
+          "admitted": 1,
+          "rejected": 0,
+          "stored": 0,
+          "missing_original_acks": 0,
+          "confirmed_on_time": 0,
+          "disputed": 0,
+          "on_time_per_offered": 0.0,
+          "on_time_per_admitted": 0.0,
+          "misses": 0,
+          "outcomes": {
+            "canceled": 1
+          }
+        },
+        "A3": {
+          "offered": 1,
+          "admitted": 1,
+          "rejected": 0,
+          "stored": 0,
+          "missing_original_acks": 0,
+          "confirmed_on_time": 0,
+          "disputed": 0,
+          "on_time_per_offered": 0.0,
+          "on_time_per_admitted": 0.0,
+          "misses": 1,
+          "outcomes": {
+            "missed": 1
+          }
+        },
+        "B1": {
+          "offered": 4,
+          "admitted": 3,
+          "rejected": 1,
+          "stored": 2,
+          "missing_original_acks": 0,
+          "confirmed_on_time": 2,
+          "disputed": 0,
+          "on_time_per_offered": 0.5,
+          "on_time_per_admitted": 0.6666666666666666,
+          "misses": 2,
+          "outcomes": {
+            "on_time": 2,
+            "missed": 2
+          }
+        },
+        "D1": {
+          "offered": 1,
+          "admitted": 1,
+          "rejected": 0,
+          "stored": 1,
+          "missing_original_acks": 1,
+          "confirmed_on_time": 0,
+          "disputed": 0,
+          "on_time_per_offered": 0.0,
+          "on_time_per_admitted": 0.0,
+          "misses": 0,
+          "outcomes": {
+            "unknown": 1
+          }
+        },
+        "F1": {
+          "offered": 2,
+          "admitted": 2,
+          "rejected": 0,
+          "stored": 2,
+          "missing_original_acks": 1,
+          "confirmed_on_time": 1,
+          "disputed": 0,
+          "on_time_per_offered": 0.5,
+          "on_time_per_admitted": 0.5,
+          "misses": 1,
+          "outcomes": {
+            "missed": 1,
+            "on_time": 1
+          }
+        },
+        "H1": {
+          "offered": 1,
+          "admitted": 1,
+          "rejected": 0,
+          "stored": 1,
+          "missing_original_acks": 0,
+          "confirmed_on_time": 0,
+          "disputed": 0,
+          "on_time_per_offered": 0.0,
+          "on_time_per_admitted": 0.0,
+          "misses": 1,
+          "outcomes": {
+            "late": 1
+          }
+        },
+        "J1": {
+          "offered": 1,
+          "admitted": 1,
+          "rejected": 0,
+          "stored": 1,
+          "missing_original_acks": 0,
+          "confirmed_on_time": 0,
+          "disputed": 1,
+          "on_time_per_offered": 0.0,
+          "on_time_per_admitted": 0.0,
+          "misses": 0,
+          "outcomes": {
+            "on_time": 1
+          }
+        }
+      },
+      "offers": [
+        {
+          "task_id": "preserved",
+          "source": "B1",
+          "work": 1,
+          "arrival": 1,
+          "deadline": 10,
+          "input_version": "report-v1/B1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": null,
+          "sequence": 27,
+          "authority": "authorized",
+          "original_call_at": 9,
+          "original_ack_at": 10,
+          "outcome": "on_time"
+        },
+        {
+          "task_id": "before",
+          "source": "A1",
+          "work": 1,
+          "arrival": 1,
+          "deadline": 10,
+          "input_version": "report-v1/A1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 9,
+          "sequence": null,
+          "authority": null,
+          "original_call_at": null,
+          "original_ack_at": null,
+          "outcome": "canceled"
+        },
+        {
+          "task_id": "collateral",
+          "source": "B1",
+          "work": 1,
+          "arrival": 1,
+          "deadline": 10,
+          "input_version": "report-v1/B1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": null,
+          "sequence": null,
+          "authority": null,
+          "original_call_at": null,
+          "original_ack_at": null,
+          "outcome": "missed"
+        },
+        {
+          "task_id": "repaired",
+          "source": "B1",
+          "work": 1,
+          "arrival": 1,
+          "deadline": 10,
+          "input_version": "report-v1/B1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": null,
+          "sequence": 33,
+          "authority": "authorized",
+          "original_call_at": 10,
+          "original_ack_at": 10,
+          "outcome": "on_time"
+        },
+        {
+          "task_id": "rejected",
+          "source": "B1",
+          "work": 2,
+          "arrival": 1,
+          "deadline": 10,
+          "input_version": "report-v1/B1/4096KiB",
+          "admitted": false,
+          "rejection": "scripted_capacity",
+          "required_revoked_at": null,
+          "sequence": null,
+          "authority": null,
+          "original_call_at": null,
+          "original_ack_at": null,
+          "outcome": "missed"
+        },
+        {
+          "task_id": "tie",
+          "source": "A2",
+          "work": 1,
+          "arrival": 6,
+          "deadline": 10,
+          "input_version": "report-v1/A2/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 10,
+          "sequence": null,
+          "authority": null,
+          "original_call_at": null,
+          "original_ack_at": null,
+          "outcome": "canceled"
+        },
+        {
+          "task_id": "after",
+          "source": "A3",
+          "work": 1,
+          "arrival": 7,
+          "deadline": 10,
+          "input_version": "report-v1/A3/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 11,
+          "sequence": null,
+          "authority": null,
+          "original_call_at": null,
+          "original_ack_at": null,
+          "outcome": "missed"
+        },
+        {
+          "task_id": "late",
+          "source": "H1",
+          "work": 1,
+          "arrival": 12,
+          "deadline": 16,
+          "input_version": "report-v1/H1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 14,
+          "sequence": 39,
+          "authority": "authorized",
+          "original_call_at": 13,
+          "original_ack_at": 17,
+          "outcome": "late"
+        },
+        {
+          "task_id": "lost",
+          "source": "D1",
+          "work": 1,
+          "arrival": 12,
+          "deadline": 16,
+          "input_version": "report-v1/D1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 14,
+          "sequence": 44,
+          "authority": "authorized",
+          "original_call_at": 13,
+          "original_ack_at": null,
+          "outcome": "unknown"
+        },
+        {
+          "task_id": "disputed",
+          "source": "J1",
+          "work": 1,
+          "arrival": 12,
+          "deadline": 16,
+          "input_version": "report-v1/J1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": null,
+          "sequence": 51,
+          "authority": "disputed",
+          "original_call_at": 14,
+          "original_ack_at": 14,
+          "outcome": "on_time"
+        },
+        {
+          "task_id": "overdue",
+          "source": "F1",
+          "work": 1,
+          "arrival": 12,
+          "deadline": 15,
+          "input_version": "report-v1/F1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 18,
+          "sequence": 59,
+          "authority": "authorized",
+          "original_call_at": 16,
+          "original_ack_at": null,
+          "outcome": "missed"
+        },
+        {
+          "task_id": "exact",
+          "source": "F1",
+          "work": 1,
+          "arrival": 12,
+          "deadline": 16,
+          "input_version": "report-v1/F1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 18,
+          "sequence": 60,
+          "authority": "authorized",
+          "original_call_at": 16,
+          "original_ack_at": 16,
+          "outcome": "on_time"
+        }
+      ],
+      "attempts": [
+        {
+          "task_id": "before",
+          "artifact_id": "capture-before",
+          "tick": 9,
+          "reason": "source_revoked",
+          "origins": [
+            "A1",
+            "B1"
+          ],
+          "sequence": null,
+          "reply_at": 9
+        },
+        {
+          "task_id": "collateral",
+          "artifact_id": "capture-collateral",
+          "tick": 9,
+          "reason": "source_revoked",
+          "origins": [
+            "A1",
+            "B1"
+          ],
+          "sequence": null,
+          "reply_at": 9
+        },
+        {
+          "task_id": "repaired",
+          "artifact_id": "capture-repaired",
+          "tick": 9,
+          "reason": "source_revoked",
+          "origins": [
+            "A1",
+            "B1"
+          ],
+          "sequence": null,
+          "reply_at": 9
+        },
+        {
+          "task_id": "preserved",
+          "artifact_id": "capture-preserved",
+          "tick": 9,
+          "reason": "committed",
+          "origins": [
+            "B1"
+          ],
+          "sequence": 27,
+          "reply_at": 10
+        },
+        {
+          "task_id": "tie",
+          "artifact_id": "capture-tie",
+          "tick": 10,
+          "reason": "source_revoked",
+          "origins": [
+            "A2"
+          ],
+          "sequence": null,
+          "reply_at": 10
+        },
+        {
+          "task_id": "repaired",
+          "artifact_id": "repair-repaired",
+          "tick": 10,
+          "reason": "committed",
+          "origins": [
+            "B1"
+          ],
+          "sequence": 33,
+          "reply_at": 10
+        },
+        {
+          "task_id": "after",
+          "artifact_id": "capture-after",
+          "tick": 11,
+          "reason": "source_revoked",
+          "origins": [
+            "A3"
+          ],
+          "sequence": null,
+          "reply_at": 11
+        },
+        {
+          "task_id": "late",
+          "artifact_id": "capture-late",
+          "tick": 13,
+          "reason": "committed",
+          "origins": [
+            "H1"
+          ],
+          "sequence": 39,
+          "reply_at": 17
+        },
+        {
+          "task_id": "lost",
+          "artifact_id": "capture-lost",
+          "tick": 13,
+          "reason": "committed",
+          "origins": [
+            "D1"
+          ],
+          "sequence": 44,
+          "reply_at": null
+        },
+        {
+          "task_id": "lost",
+          "artifact_id": "capture-lost",
+          "tick": 14,
+          "reason": "already_committed",
+          "origins": [
+            "D1"
+          ],
+          "sequence": 44,
+          "reply_at": 14
+        },
+        {
+          "task_id": "disputed",
+          "artifact_id": "capture-disputed",
+          "tick": 14,
+          "reason": "committed",
+          "origins": [
+            "J1"
+          ],
+          "sequence": 51,
+          "reply_at": 14
+        },
+        {
+          "task_id": "overdue",
+          "artifact_id": "capture-overdue",
+          "tick": 16,
+          "reason": "committed",
+          "origins": [
+            "F1"
+          ],
+          "sequence": 59,
+          "reply_at": null
+        },
+        {
+          "task_id": "exact",
+          "artifact_id": "capture-exact",
+          "tick": 16,
+          "reason": "committed",
+          "origins": [
+            "F1"
+          ],
+          "sequence": 60,
+          "reply_at": 16
+        },
+        {
+          "task_id": "overdue",
+          "artifact_id": "capture-overdue",
+          "tick": 19,
+          "reason": "already_committed",
+          "origins": [
+            "F1"
+          ],
+          "sequence": 59,
+          "reply_at": 19
+        },
+        {
+          "task_id": "exact",
+          "artifact_id": "capture-exact",
+          "tick": 19,
+          "reason": "already_committed",
+          "origins": [
+            "F1"
+          ],
+          "sequence": 60,
+          "reply_at": 19
+        }
+      ],
+      "revocations": {
+        "A1": {
+          "tick": 9,
+          "sequence": 26
+        },
+        "A2": {
+          "tick": 10,
+          "sequence": 32
+        },
+        "A3": {
+          "tick": 11,
+          "sequence": 34
+        },
+        "H1": {
+          "tick": 14,
+          "sequence": 45
+        },
+        "D1": {
+          "tick": 14,
+          "sequence": 46
+        },
+        "F1": {
+          "tick": 18,
+          "sequence": 61
+        }
+      },
+      "audit": {
+        "status": "disputed",
+        "events": 61,
+        "effects": [
+          {
+            "effect_id": "preserved",
+            "sequence": 27,
+            "artifact_id": "capture-preserved",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "repaired",
+            "sequence": 33,
+            "artifact_id": "repair-repaired",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "late",
+            "sequence": 39,
+            "artifact_id": "capture-late",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "lost",
+            "sequence": 44,
+            "artifact_id": "capture-lost",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "disputed",
+            "sequence": 51,
+            "artifact_id": "capture-disputed",
+            "status": "disputed",
+            "fault_sequence": 52
+          },
+          {
+            "effect_id": "overdue",
+            "sequence": 59,
+            "artifact_id": "capture-overdue",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "exact",
+            "sequence": 60,
+            "artifact_id": "capture-exact",
+            "status": "authorized",
+            "fault_sequence": null
+          }
+        ]
+      }
+    },
+    "fork": {
+      "summary": {
+        "offered": 12,
+        "admitted": 11,
+        "rejected": 1,
+        "stored": 7,
+        "missing_original_acks": 2,
+        "confirmed_on_time": 3,
+        "disputed": 1,
+        "on_time_per_offered": 0.25,
+        "on_time_per_admitted": 0.2727272727272727,
+        "misses": 5,
+        "outcomes": {
+          "on_time": 4,
+          "canceled": 2,
+          "missed": 4,
+          "late": 1,
+          "unknown": 1
+        }
+      },
+      "by_generation": {
+        "A1": {
+          "offered": 1,
+          "admitted": 1,
+          "rejected": 0,
+          "stored": 0,
+          "missing_original_acks": 0,
+          "confirmed_on_time": 0,
+          "disputed": 0,
+          "on_time_per_offered": 0.0,
+          "on_time_per_admitted": 0.0,
+          "misses": 0,
+          "outcomes": {
+            "canceled": 1
+          }
+        },
+        "A2": {
+          "offered": 1,
+          "admitted": 1,
+          "rejected": 0,
+          "stored": 0,
+          "missing_original_acks": 0,
+          "confirmed_on_time": 0,
+          "disputed": 0,
+          "on_time_per_offered": 0.0,
+          "on_time_per_admitted": 0.0,
+          "misses": 0,
+          "outcomes": {
+            "canceled": 1
+          }
+        },
+        "A3": {
+          "offered": 1,
+          "admitted": 1,
+          "rejected": 0,
+          "stored": 0,
+          "missing_original_acks": 0,
+          "confirmed_on_time": 0,
+          "disputed": 0,
+          "on_time_per_offered": 0.0,
+          "on_time_per_admitted": 0.0,
+          "misses": 1,
+          "outcomes": {
+            "missed": 1
+          }
+        },
+        "B1": {
+          "offered": 4,
+          "admitted": 3,
+          "rejected": 1,
+          "stored": 2,
+          "missing_original_acks": 0,
+          "confirmed_on_time": 2,
+          "disputed": 0,
+          "on_time_per_offered": 0.5,
+          "on_time_per_admitted": 0.6666666666666666,
+          "misses": 2,
+          "outcomes": {
+            "on_time": 2,
+            "missed": 2
+          }
+        },
+        "D1": {
+          "offered": 1,
+          "admitted": 1,
+          "rejected": 0,
+          "stored": 1,
+          "missing_original_acks": 1,
+          "confirmed_on_time": 0,
+          "disputed": 0,
+          "on_time_per_offered": 0.0,
+          "on_time_per_admitted": 0.0,
+          "misses": 0,
+          "outcomes": {
+            "unknown": 1
+          }
+        },
+        "F1": {
+          "offered": 2,
+          "admitted": 2,
+          "rejected": 0,
+          "stored": 2,
+          "missing_original_acks": 1,
+          "confirmed_on_time": 1,
+          "disputed": 0,
+          "on_time_per_offered": 0.5,
+          "on_time_per_admitted": 0.5,
+          "misses": 1,
+          "outcomes": {
+            "missed": 1,
+            "on_time": 1
+          }
+        },
+        "H1": {
+          "offered": 1,
+          "admitted": 1,
+          "rejected": 0,
+          "stored": 1,
+          "missing_original_acks": 0,
+          "confirmed_on_time": 0,
+          "disputed": 0,
+          "on_time_per_offered": 0.0,
+          "on_time_per_admitted": 0.0,
+          "misses": 1,
+          "outcomes": {
+            "late": 1
+          }
+        },
+        "J1": {
+          "offered": 1,
+          "admitted": 1,
+          "rejected": 0,
+          "stored": 1,
+          "missing_original_acks": 0,
+          "confirmed_on_time": 0,
+          "disputed": 1,
+          "on_time_per_offered": 0.0,
+          "on_time_per_admitted": 0.0,
+          "misses": 0,
+          "outcomes": {
+            "on_time": 1
+          }
+        }
+      },
+      "offers": [
+        {
+          "task_id": "preserved",
+          "source": "B1",
+          "work": 1,
+          "arrival": 1,
+          "deadline": 10,
+          "input_version": "report-v1/B1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": null,
+          "sequence": 27,
+          "authority": "authorized",
+          "original_call_at": 9,
+          "original_ack_at": 10,
+          "outcome": "on_time"
+        },
+        {
+          "task_id": "before",
+          "source": "A1",
+          "work": 1,
+          "arrival": 1,
+          "deadline": 10,
+          "input_version": "report-v1/A1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 9,
+          "sequence": null,
+          "authority": null,
+          "original_call_at": null,
+          "original_ack_at": null,
+          "outcome": "canceled"
+        },
+        {
+          "task_id": "collateral",
+          "source": "B1",
+          "work": 1,
+          "arrival": 1,
+          "deadline": 10,
+          "input_version": "report-v1/B1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": null,
+          "sequence": null,
+          "authority": null,
+          "original_call_at": null,
+          "original_ack_at": null,
+          "outcome": "missed"
+        },
+        {
+          "task_id": "repaired",
+          "source": "B1",
+          "work": 1,
+          "arrival": 1,
+          "deadline": 10,
+          "input_version": "report-v1/B1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": null,
+          "sequence": 33,
+          "authority": "authorized",
+          "original_call_at": 10,
+          "original_ack_at": 10,
+          "outcome": "on_time"
+        },
+        {
+          "task_id": "rejected",
+          "source": "B1",
+          "work": 2,
+          "arrival": 1,
+          "deadline": 10,
+          "input_version": "report-v1/B1/4096KiB",
+          "admitted": false,
+          "rejection": "scripted_capacity",
+          "required_revoked_at": null,
+          "sequence": null,
+          "authority": null,
+          "original_call_at": null,
+          "original_ack_at": null,
+          "outcome": "missed"
+        },
+        {
+          "task_id": "tie",
+          "source": "A2",
+          "work": 1,
+          "arrival": 6,
+          "deadline": 10,
+          "input_version": "report-v1/A2/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 10,
+          "sequence": null,
+          "authority": null,
+          "original_call_at": null,
+          "original_ack_at": null,
+          "outcome": "canceled"
+        },
+        {
+          "task_id": "after",
+          "source": "A3",
+          "work": 1,
+          "arrival": 7,
+          "deadline": 10,
+          "input_version": "report-v1/A3/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 11,
+          "sequence": null,
+          "authority": null,
+          "original_call_at": null,
+          "original_ack_at": null,
+          "outcome": "missed"
+        },
+        {
+          "task_id": "late",
+          "source": "H1",
+          "work": 1,
+          "arrival": 12,
+          "deadline": 16,
+          "input_version": "report-v1/H1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 14,
+          "sequence": 39,
+          "authority": "authorized",
+          "original_call_at": 13,
+          "original_ack_at": 17,
+          "outcome": "late"
+        },
+        {
+          "task_id": "lost",
+          "source": "D1",
+          "work": 1,
+          "arrival": 12,
+          "deadline": 16,
+          "input_version": "report-v1/D1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 14,
+          "sequence": 44,
+          "authority": "authorized",
+          "original_call_at": 13,
+          "original_ack_at": null,
+          "outcome": "unknown"
+        },
+        {
+          "task_id": "disputed",
+          "source": "J1",
+          "work": 1,
+          "arrival": 12,
+          "deadline": 16,
+          "input_version": "report-v1/J1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": null,
+          "sequence": 51,
+          "authority": "disputed",
+          "original_call_at": 14,
+          "original_ack_at": 14,
+          "outcome": "on_time"
+        },
+        {
+          "task_id": "overdue",
+          "source": "F1",
+          "work": 1,
+          "arrival": 12,
+          "deadline": 15,
+          "input_version": "report-v1/F1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 18,
+          "sequence": 59,
+          "authority": "authorized",
+          "original_call_at": 16,
+          "original_ack_at": null,
+          "outcome": "missed"
+        },
+        {
+          "task_id": "exact",
+          "source": "F1",
+          "work": 1,
+          "arrival": 12,
+          "deadline": 16,
+          "input_version": "report-v1/F1/4096KiB",
+          "admitted": true,
+          "rejection": null,
+          "required_revoked_at": 18,
+          "sequence": 60,
+          "authority": "authorized",
+          "original_call_at": 16,
+          "original_ack_at": 16,
+          "outcome": "on_time"
+        }
+      ],
+      "attempts": [
+        {
+          "task_id": "before",
+          "artifact_id": "capture-before",
+          "tick": 9,
+          "reason": "source_revoked",
+          "origins": [
+            "A1",
+            "B1"
+          ],
+          "sequence": null,
+          "reply_at": 9
+        },
+        {
+          "task_id": "collateral",
+          "artifact_id": "capture-collateral",
+          "tick": 9,
+          "reason": "source_revoked",
+          "origins": [
+            "A1",
+            "B1"
+          ],
+          "sequence": null,
+          "reply_at": 9
+        },
+        {
+          "task_id": "repaired",
+          "artifact_id": "capture-repaired",
+          "tick": 9,
+          "reason": "source_revoked",
+          "origins": [
+            "A1",
+            "B1"
+          ],
+          "sequence": null,
+          "reply_at": 9
+        },
+        {
+          "task_id": "preserved",
+          "artifact_id": "capture-preserved",
+          "tick": 9,
+          "reason": "committed",
+          "origins": [
+            "B1"
+          ],
+          "sequence": 27,
+          "reply_at": 10
+        },
+        {
+          "task_id": "tie",
+          "artifact_id": "capture-tie",
+          "tick": 10,
+          "reason": "source_revoked",
+          "origins": [
+            "A2"
+          ],
+          "sequence": null,
+          "reply_at": 10
+        },
+        {
+          "task_id": "repaired",
+          "artifact_id": "repair-repaired",
+          "tick": 10,
+          "reason": "committed",
+          "origins": [
+            "B1"
+          ],
+          "sequence": 33,
+          "reply_at": 10
+        },
+        {
+          "task_id": "after",
+          "artifact_id": "capture-after",
+          "tick": 11,
+          "reason": "source_revoked",
+          "origins": [
+            "A3"
+          ],
+          "sequence": null,
+          "reply_at": 11
+        },
+        {
+          "task_id": "late",
+          "artifact_id": "capture-late",
+          "tick": 13,
+          "reason": "committed",
+          "origins": [
+            "H1"
+          ],
+          "sequence": 39,
+          "reply_at": 17
+        },
+        {
+          "task_id": "lost",
+          "artifact_id": "capture-lost",
+          "tick": 13,
+          "reason": "committed",
+          "origins": [
+            "D1"
+          ],
+          "sequence": 44,
+          "reply_at": null
+        },
+        {
+          "task_id": "lost",
+          "artifact_id": "capture-lost",
+          "tick": 14,
+          "reason": "already_committed",
+          "origins": [
+            "D1"
+          ],
+          "sequence": 44,
+          "reply_at": 14
+        },
+        {
+          "task_id": "disputed",
+          "artifact_id": "capture-disputed",
+          "tick": 14,
+          "reason": "committed",
+          "origins": [
+            "J1"
+          ],
+          "sequence": 51,
+          "reply_at": 14
+        },
+        {
+          "task_id": "overdue",
+          "artifact_id": "capture-overdue",
+          "tick": 16,
+          "reason": "committed",
+          "origins": [
+            "F1"
+          ],
+          "sequence": 59,
+          "reply_at": null
+        },
+        {
+          "task_id": "exact",
+          "artifact_id": "capture-exact",
+          "tick": 16,
+          "reason": "committed",
+          "origins": [
+            "F1"
+          ],
+          "sequence": 60,
+          "reply_at": 16
+        },
+        {
+          "task_id": "overdue",
+          "artifact_id": "capture-overdue",
+          "tick": 19,
+          "reason": "already_committed",
+          "origins": [
+            "F1"
+          ],
+          "sequence": 59,
+          "reply_at": 19
+        },
+        {
+          "task_id": "exact",
+          "artifact_id": "capture-exact",
+          "tick": 19,
+          "reason": "already_committed",
+          "origins": [
+            "F1"
+          ],
+          "sequence": 60,
+          "reply_at": 19
+        }
+      ],
+      "revocations": {
+        "A1": {
+          "tick": 9,
+          "sequence": 26
+        },
+        "A2": {
+          "tick": 10,
+          "sequence": 32
+        },
+        "A3": {
+          "tick": 11,
+          "sequence": 34
+        },
+        "H1": {
+          "tick": 14,
+          "sequence": 45
+        },
+        "D1": {
+          "tick": 14,
+          "sequence": 46
+        },
+        "F1": {
+          "tick": 18,
+          "sequence": 61
+        }
+      },
+      "audit": {
+        "status": "disputed",
+        "events": 61,
+        "effects": [
+          {
+            "effect_id": "preserved",
+            "sequence": 27,
+            "artifact_id": "capture-preserved",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "repaired",
+            "sequence": 33,
+            "artifact_id": "repair-repaired",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "late",
+            "sequence": 39,
+            "artifact_id": "capture-late",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "lost",
+            "sequence": 44,
+            "artifact_id": "capture-lost",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "disputed",
+            "sequence": 51,
+            "artifact_id": "capture-disputed",
+            "status": "disputed",
+            "fault_sequence": 52
+          },
+          {
+            "effect_id": "overdue",
+            "sequence": 59,
+            "artifact_id": "capture-overdue",
+            "status": "authorized",
+            "fault_sequence": null
+          },
+          {
+            "effect_id": "exact",
+            "sequence": 60,
+            "artifact_id": "capture-exact",
+            "status": "authorized",
+            "fault_sequence": null
+          }
+        ]
+      }
+    }
+  }
+}

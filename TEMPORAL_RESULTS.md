@@ -1,5 +1,7 @@
 # Was the report authorized when the store accepted it?
 
+The [follow-up deadline experiment](DEADLINE_RESULTS.md) checks when a stored report can also count as a timely completion.
+
 27 December 2026. Both Linux workers produced the same 42-event history. A report released at event 8 was valid even though its grant was revoked at event 11. A separate report released at event 32 became questionable when the monitor discovered a tracking fault at event 37. Looking only at the final revoked flags points to the wrong report in this example.
 
 The [implementation](https://github.com/Abhishekpundir23/cohortguard-lab/commit/ab92922978e50595237e4be0bfff38494d6cc3c0) passed [all 140 Linux tests](evidence/temporal/linux-tests.log) and [GitHub CI](https://github.com/Abhishekpundir23/cohortguard-lab/actions/runs/52064315566). This is a local correctness result. [Existing work on authority histories and incomplete evidence](research/temporal-prior-art.md) limits what we can claim as new.
