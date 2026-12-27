@@ -191,7 +191,9 @@ class _Replay:
         return {"status": "disputed" if disputed else "ok", "events": count, "effects": effects}
 
 
-def _snapshot(db):
+def audit_snapshot(db):
+    """Replay and reconcile a caller's open read transaction."""
+    _require(db.in_transaction, "snapshot requires an open transaction")
     tables = {row[0] for row in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
     required = {"controller_metadata", "escrow_metadata", "history_metadata", "authority_events",
                 "jobs", "workers", "exposures", "escrow_epoch_faults", "escrow_sources",
@@ -232,7 +234,7 @@ def audit(path):
         uri = Path(path).resolve().as_uri() + "?mode=ro"
         with closing(sqlite3.connect(uri, uri=True, isolation_level=None)) as db:
             db.execute("BEGIN")
-            return _snapshot(db)
+            return audit_snapshot(db)
     except (sqlite3.Error, OSError) as error:
         raise AuditError(f"cannot read temporal ledger: {error}") from error
 
