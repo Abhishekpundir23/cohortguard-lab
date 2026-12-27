@@ -12,7 +12,7 @@ from .placement_oracle import simulate
 from .placement_policy import ACTIONS, Ready, losses, policies
 
 
-# Scores use all six offers. Only the last four depend on the choice.
+# Count every offer including both common warmups.
 GROUPS = {"unchanged": range(1), "during": range(1, 4), "after": range(4, 7),
           "modeled": range(7), "shifted": range(7, 10)}
 
@@ -21,12 +21,15 @@ def changes(names):
     return (None,) + tuple((source, t) for t in (10, 13, 15) for source in names)
 
 
-def queues(names):
-    for order in product(names[:2], repeat=3):
+def queues(names, length=3):
+    if length not in (3, 4):
+        raise ValueError("unsupported queue length")
+    passes = (1, 2) if length == 3 else (1,)
+    for order in product(names[:2], repeat=length):
         if len(set(order)) != 2:
             continue
-        for work in product((1, 2), repeat=3):
-            for deadlines in combinations_with_replacement(range(14, 22), 3):
+        for work in product(passes, repeat=length):
+            for deadlines in combinations_with_replacement(range(14, 22), length):
                 for focus in (11, 14):
                     yield Ready(names, tuple(zip(order, work, deadlines)), focus)
 
@@ -60,10 +63,10 @@ def describe(ready):
                 deadlines=" ".join(str(d) for _, _, d in ready.jobs), focus=ready.focus_deadline)
 
 
-def run(directory):
+def run(directory, length=3):
     directory.mkdir(parents=True, exist_ok=False)
     canonical = tuple("ABC")
-    first = next(queues(canonical))
+    first = next(queues(canonical, length))
     names = tuple(policies(first))
     totals = {group: {p: Counter() for p in names} for group in GROUPS}
     distinct, choice, tied, count = Counter(), Counter(), 0, 0
@@ -74,7 +77,7 @@ def run(directory):
         writer.writeheader()
         # The order of the three roles is fixed. All six labelings must agree.
         # Store one canonical row and count its equivalent relabelings only once.
-        for variants in zip(*(queues(n) for n in permutations(canonical)), strict=True):
+        for variants in zip(*(queues(n, length) for n in permutations(canonical)), strict=True):
             ready = variants[0]
             selections = policies(ready)
             results = scores(ready)
@@ -105,7 +108,7 @@ def run(directory):
                             key = f"{group}_{'win' if a > b else 'loss'}"
                             witnesses.setdefault(key, dict(describe(ready), index=i, both=pick,
                                                            next_use=action, scores=[a, b]))
-    report = dict(queues=count, labelings=6, choices=choice, tied_modeled_shares=tied,
+    report = dict(queues=count, labelings=6, tail_length=length, choices=choice, tied_modeled_shares=tied,
                   different_actions=distinct, comparisons=totals, first_examples=witnesses)
     (directory / "summary.json").write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
     return report
@@ -114,7 +117,9 @@ def run(directory):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", type=Path)
-    report = run(parser.parse_args().directory)
+    parser.add_argument("--length", type=int, choices=(3, 4), default=3)
+    options = parser.parse_args()
+    report = run(options.directory, options.length)
     print(json.dumps(report, indent=2, sort_keys=True))
 
 

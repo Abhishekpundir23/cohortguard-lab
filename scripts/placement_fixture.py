@@ -1,7 +1,7 @@
 """Exercise placement choices with real report bytes and SQLite on a logical clock."""
 
 import argparse
-from dataclasses import asdict
+from dataclasses import asdict, dataclass
 import json
 from pathlib import Path
 
@@ -37,17 +37,27 @@ def save(path, data):
         stream.write("\n")
 
 
+@dataclass
+class Clock:
+    """The controller can read the tick without retaining the worker caches."""
+
+    tick: int = 0
+
+    def __call__(self):
+        return self.tick
+
+
 class Service:
     """One independent broker with two in-process synthetic worker caches."""
 
     def __init__(self, directory, spec, state_kib):
-        self.clock = 0
+        self.timer = Clock()
         self.change = spec["change"]
         self.revoked = set()
         self.inputs = [{}, {}]
         self.epochs = [0, 0]
         self.state_kib = state_kib
-        self.controller = TemporalController(directory / "ledger.sqlite", clock=lambda: self.clock)
+        self.controller = TemporalController(directory / "ledger.sqlite", clock=self.timer)
         for source in spec["names"]:
             self.controller.register_job(source, "tenant", "report-store")
         self.reports = []
@@ -55,12 +65,12 @@ class Service:
     def advance(self, ticks):
         # The broker alone knows the future event. Publish before any operation
         # at the same tick, including a read after a reset and a release.
-        end = self.clock + ticks
-        if self.change and self.clock < self.change[1] <= end:
-            source, self.clock = self.change
+        end = self.timer.tick + ticks
+        if self.change and self.timer.tick < self.change[1] <= end:
+            source, self.timer.tick = self.change
             check(self.controller.revoke_job(source)["reason"] == "job_revoked", "change failed")
             self.revoked.add(source)
-        self.clock = end
+        self.timer.tick = end
 
     def restart(self, index):
         name = f"slot-{index}"
@@ -75,7 +85,7 @@ class Service:
         slot, source, task = row["slot"], row["source"], row["task"]
         worker, epoch = f"slot-{slot}", self.epochs[slot]
         artifact = f"{task}-{len(row['attempts'])}"
-        entry = dict(artifact=artifact, epoch=epoch, read_tick=self.clock, end_tick=self.clock,
+        entry = dict(artifact=artifact, epoch=epoch, read_tick=self.timer.tick, end_tick=self.timer.tick,
                      origins=[], sequence=None)
         row["attempts"].append(entry)
         read = self.controller.observe_read(worker, epoch, source)
@@ -94,11 +104,11 @@ class Service:
         captured = self.controller.capture_artifact(worker, epoch, source, payload, artifact)
         check(captured["reason"] == "captured", "missing capture")
         result = self.controller.commit_artifact(artifact, "report-store", task)
-        entry.update(origins=sorted(cache), end_tick=self.clock, reason=result["reason"],
+        entry.update(origins=sorted(cache), end_tick=self.timer.tick, reason=result["reason"],
                      sequence=result.get("sequence"))
         if result["allowed"]:
             check(result["reason"] == "committed" and not result["replayed"], "unexpected replay")
-            row["ack"] = self.clock
+            row["ack"] = self.timer.tick
             return "stored"
         check(result["reason"] == "source_revoked", "unexpected release denial")
         return "required_revoked" if source in self.revoked else "collateral"
@@ -129,7 +139,7 @@ def execute(directory, spec, state_kib):
     a, b, focus = spec["names"]
     service.report("warm0", a, 1, 4, 0, True)
     service.report("warm1", b, 1, 8, 1, True)
-    check(service.clock == 8 and all(r["credited"] for r in service.reports), "warmup failed")
+    check(service.timer.tick == 8 and all(r["credited"] for r in service.reports), "warmup failed")
     action = spec["action"]
     check(action in ACTIONS, "unknown action")
     service.report("focus", focus, 1, spec["focus_deadline"], int(action[-1]), action.startswith("clean"))
@@ -138,7 +148,7 @@ def execute(directory, spec, state_kib):
         slot = (a, b).index(source)
         service.report(f"q{i}", source, work, deadline, slot, source not in service.inputs[slot])
     check(bool(service.revoked) == bool(spec["change"]), "undelivered change")
-    save(directory / "trace.json", dict(case=spec["case"], end_tick=service.clock,
+    save(directory / "trace.json", dict(case=spec["case"], end_tick=service.timer.tick,
                                        change=spec["change"], reports=service.reports))
 
 
