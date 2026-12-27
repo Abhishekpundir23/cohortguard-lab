@@ -1,0 +1,113 @@
+{
+  "audit": {
+    "status": "ok",
+    "events": 18,
+    "effects": [
+      {
+        "effect_id": "first",
+        "sequence": 7,
+        "artifact_id": "a",
+        "status": "authorized",
+        "fault_sequence": null
+      },
+      {
+        "effect_id": "mixed",
+        "sequence": 15,
+        "artifact_id": "b",
+        "status": "authorized",
+        "fault_sequence": null
+      },
+      {
+        "effect_id": "last",
+        "sequence": 18,
+        "artifact_id": "bc",
+        "status": "authorized",
+        "fault_sequence": null
+      }
+    ]
+  },
+  "changes": {
+    "A": {
+      "source": "A",
+      "scheduled_ns": 1000000000,
+      "invoked_ns": 1005120458,
+      "returned_ns": 1011753249,
+      "published_ns": 1011758999,
+      "sequence": 10,
+      "dispatch_lag_ns": 5120458,
+      "return_lag_ns": 11753249
+    }
+  },
+  "reports": [
+    {
+      "task_id": "first",
+      "sequence": 7,
+      "checked_ns": 286811166,
+      "origins": [
+        "A"
+      ],
+      "timing": "on_time",
+      "confirmed": true,
+      "first_trigger_ns": 1000000000,
+      "relation": "clear",
+      "credited": true
+    },
+    {
+      "task_id": "mixed",
+      "sequence": 15,
+      "checked_ns": 1157097625,
+      "origins": [
+        "B"
+      ],
+      "timing": "on_time",
+      "confirmed": true,
+      "first_trigger_ns": null,
+      "relation": "clear",
+      "credited": true
+    },
+    {
+      "task_id": "last",
+      "sequence": 18,
+      "checked_ns": 1280769333,
+      "origins": [
+        "B",
+        "C"
+      ],
+      "timing": "on_time",
+      "confirmed": true,
+      "first_trigger_ns": null,
+      "relation": "clear",
+      "credited": true
+    }
+  ],
+  "resources": {
+    "limits": {
+      "cpu.max": "100000 100000",
+      "memory.max": 268435456,
+      "pids.max": 64
+    },
+    "cpu_total_usec": 876750,
+    "cpu_delta_usec": 628323,
+    "cpu_stat_delta": {
+      "usage_usec": 628323,
+      "user_usec": 609486,
+      "system_usec": 18837,
+      "nice_usec": 0,
+      "nr_periods": 10,
+      "nr_throttled": 0,
+      "throttled_usec": 0,
+      "nr_bursts": 0,
+      "burst_usec": 0
+    },
+    "memory_peak_bytes": 48603136,
+    "memory_events_delta": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "pids_peak": 6
+  }
+}

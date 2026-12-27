@@ -1,0 +1,401 @@
+{
+  "clock": "synthetic ticks, all operations deliberately unserved",
+  "plan": {
+    "offers": [
+      {
+        "task_id": "busy",
+        "source": "B",
+        "work": 1,
+        "arrival": 0,
+        "deadline": 10,
+        "input_version": "report-v1/B/4096KiB"
+      },
+      {
+        "task_id": "earlier",
+        "source": "A",
+        "work": 1,
+        "arrival": 1,
+        "deadline": 4,
+        "input_version": "report-v1/A/4096KiB"
+      },
+      {
+        "task_id": "race",
+        "source": "A",
+        "work": 1,
+        "arrival": 2,
+        "deadline": 7,
+        "input_version": "report-v1/A/4096KiB"
+      },
+      {
+        "task_id": "later",
+        "source": "A",
+        "work": 1,
+        "arrival": 3,
+        "deadline": 9,
+        "input_version": "report-v1/A/4096KiB"
+      },
+      {
+        "task_id": "rejected",
+        "source": "B",
+        "work": 1,
+        "arrival": 6,
+        "deadline": 10,
+        "input_version": "report-v1/B/4096KiB"
+      },
+      {
+        "task_id": "withdrawn",
+        "source": "A",
+        "work": 1,
+        "arrival": 9,
+        "deadline": 12,
+        "input_version": "report-v1/A/4096KiB"
+      }
+    ],
+    "changes": [
+      {
+        "source": "A",
+        "scheduled_ns": 4
+      }
+    ]
+  },
+  "dispatchers": [
+    {
+      "delay_ticks": 3,
+      "arrivals": [
+        {
+          "task_id": "busy",
+          "scheduled_ns": 0,
+          "dispatched_ns": 0
+        },
+        {
+          "task_id": "earlier",
+          "scheduled_ns": 1,
+          "dispatched_ns": 1
+        },
+        {
+          "task_id": "race",
+          "scheduled_ns": 2,
+          "dispatched_ns": 2
+        },
+        {
+          "task_id": "later",
+          "scheduled_ns": 3,
+          "dispatched_ns": 3
+        },
+        {
+          "task_id": "rejected",
+          "scheduled_ns": 6,
+          "dispatched_ns": 6
+        },
+        {
+          "task_id": "withdrawn",
+          "scheduled_ns": 9,
+          "dispatched_ns": 9
+        }
+      ],
+      "changes": [
+        {
+          "source": "A",
+          "scheduled_ns": 4,
+          "invoked_ns": 5,
+          "returned_ns": 8,
+          "published_ns": 8
+        }
+      ],
+      "views": [
+        {
+          "tick": 0,
+          "arrived": [
+            "busy"
+          ],
+          "revoked": []
+        },
+        {
+          "tick": 3,
+          "arrived": [
+            "busy",
+            "earlier",
+            "race",
+            "later"
+          ],
+          "revoked": []
+        },
+        {
+          "tick": 6,
+          "arrived": [
+            "busy",
+            "earlier",
+            "race",
+            "later",
+            "rejected"
+          ],
+          "revoked": []
+        },
+        {
+          "tick": 9,
+          "arrived": [
+            "busy",
+            "earlier",
+            "race",
+            "later",
+            "rejected",
+            "withdrawn"
+          ],
+          "revoked": [
+            "A"
+          ]
+        },
+        {
+          "tick": 12,
+          "arrived": [
+            "busy",
+            "earlier",
+            "race",
+            "later",
+            "rejected",
+            "withdrawn"
+          ],
+          "revoked": [
+            "A"
+          ]
+        },
+        {
+          "tick": 13,
+          "arrived": [
+            "busy",
+            "earlier",
+            "race",
+            "later",
+            "rejected",
+            "withdrawn"
+          ],
+          "revoked": [
+            "A"
+          ]
+        }
+      ],
+      "dispositions": [
+        {
+          "task_id": "busy",
+          "outcome": "missed",
+          "dispatched": 0,
+          "end": 3,
+          "admitted": true,
+          "result": "injected_failure"
+        },
+        {
+          "task_id": "earlier",
+          "outcome": "missed",
+          "dispatched": 3,
+          "end": 6,
+          "admitted": true,
+          "result": "injected_failure"
+        },
+        {
+          "task_id": "race",
+          "outcome": "uncertain",
+          "dispatched": 6,
+          "end": 9,
+          "admitted": true,
+          "result": "injected_failure"
+        },
+        {
+          "task_id": "later",
+          "outcome": "canceled",
+          "dispatched": 9,
+          "end": 12,
+          "admitted": true,
+          "result": "injected_failure"
+        },
+        {
+          "task_id": "rejected",
+          "outcome": "missed",
+          "dispatched": 12,
+          "end": 12,
+          "admitted": false,
+          "result": "rejected"
+        },
+        {
+          "task_id": "withdrawn",
+          "outcome": "withdrawn_before_arrival",
+          "dispatched": 13,
+          "end": 16,
+          "admitted": true,
+          "result": "injected_failure"
+        }
+      ]
+    },
+    {
+      "delay_ticks": 8,
+      "arrivals": [
+        {
+          "task_id": "busy",
+          "scheduled_ns": 0,
+          "dispatched_ns": 0
+        },
+        {
+          "task_id": "earlier",
+          "scheduled_ns": 1,
+          "dispatched_ns": 1
+        },
+        {
+          "task_id": "race",
+          "scheduled_ns": 2,
+          "dispatched_ns": 2
+        },
+        {
+          "task_id": "later",
+          "scheduled_ns": 3,
+          "dispatched_ns": 3
+        },
+        {
+          "task_id": "rejected",
+          "scheduled_ns": 6,
+          "dispatched_ns": 6
+        },
+        {
+          "task_id": "withdrawn",
+          "scheduled_ns": 9,
+          "dispatched_ns": 9
+        }
+      ],
+      "changes": [
+        {
+          "source": "A",
+          "scheduled_ns": 4,
+          "invoked_ns": 5,
+          "returned_ns": 8,
+          "published_ns": 8
+        }
+      ],
+      "views": [
+        {
+          "tick": 0,
+          "arrived": [
+            "busy"
+          ],
+          "revoked": []
+        },
+        {
+          "tick": 8,
+          "arrived": [
+            "busy",
+            "earlier",
+            "race",
+            "later",
+            "rejected"
+          ],
+          "revoked": [
+            "A"
+          ]
+        },
+        {
+          "tick": 16,
+          "arrived": [
+            "busy",
+            "earlier",
+            "race",
+            "later",
+            "rejected",
+            "withdrawn"
+          ],
+          "revoked": [
+            "A"
+          ]
+        },
+        {
+          "tick": 24,
+          "arrived": [
+            "busy",
+            "earlier",
+            "race",
+            "later",
+            "rejected",
+            "withdrawn"
+          ],
+          "revoked": [
+            "A"
+          ]
+        },
+        {
+          "tick": 32,
+          "arrived": [
+            "busy",
+            "earlier",
+            "race",
+            "later",
+            "rejected",
+            "withdrawn"
+          ],
+          "revoked": [
+            "A"
+          ]
+        },
+        {
+          "tick": 33,
+          "arrived": [
+            "busy",
+            "earlier",
+            "race",
+            "later",
+            "rejected",
+            "withdrawn"
+          ],
+          "revoked": [
+            "A"
+          ]
+        }
+      ],
+      "dispositions": [
+        {
+          "task_id": "busy",
+          "outcome": "missed",
+          "dispatched": 0,
+          "end": 8,
+          "admitted": true,
+          "result": "injected_failure"
+        },
+        {
+          "task_id": "earlier",
+          "outcome": "missed",
+          "dispatched": 8,
+          "end": 16,
+          "admitted": true,
+          "result": "injected_failure"
+        },
+        {
+          "task_id": "race",
+          "outcome": "uncertain",
+          "dispatched": 16,
+          "end": 24,
+          "admitted": true,
+          "result": "injected_failure"
+        },
+        {
+          "task_id": "later",
+          "outcome": "canceled",
+          "dispatched": 24,
+          "end": 32,
+          "admitted": true,
+          "result": "injected_failure"
+        },
+        {
+          "task_id": "rejected",
+          "outcome": "missed",
+          "dispatched": 32,
+          "end": 32,
+          "admitted": false,
+          "result": "rejected"
+        },
+        {
+          "task_id": "withdrawn",
+          "outcome": "withdrawn_before_arrival",
+          "dispatched": 33,
+          "end": 41,
+          "admitted": true,
+          "result": "injected_failure"
+        }
+      ]
+    }
+  ]
+}

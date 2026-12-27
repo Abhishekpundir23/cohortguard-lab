@@ -1,0 +1,323 @@
+{
+  "plan": {
+    "offers": [
+      {
+        "task_id": "first",
+        "source": "A",
+        "work": 1,
+        "arrival": 0,
+        "deadline": 900000000,
+        "input_version": "report-v1/A/4096KiB"
+      },
+      {
+        "task_id": "mixed",
+        "source": "B",
+        "work": 1,
+        "arrival": 10000000,
+        "deadline": 1800000000,
+        "input_version": "report-v1/B/4096KiB"
+      },
+      {
+        "task_id": "last",
+        "source": "C",
+        "work": 1,
+        "arrival": 100000000,
+        "deadline": 2100000000,
+        "input_version": "report-v1/C/4096KiB"
+      }
+    ],
+    "changes": [
+      {
+        "source": "A",
+        "scheduled_ns": 1000000000
+      }
+    ]
+  },
+  "source_sha256": {
+    "cohortguard/__init__.py": "94e548b85723914dd5e667bd6ae92e26c1c68e107443957d5ec3399b26653b60",
+    "cohortguard/__main__.py": "842452e3ccc6cabf4ab07c4efb240e90527af7c7bc194cc0c85e8c1e930923a9",
+    "cohortguard/bench.py": "9b43401f7e2b84668328b5565d0fa4c6c63fa2be093f60ec9377e8c2516095bb",
+    "cohortguard/clock_probe.py": "f7c7172355e1f5fea74a8963fc06fb822ddd2cdbfc99e1fffbab38535bd34d08",
+    "cohortguard/core.py": "f3897f62c9a1980c218d4f1b88b6a1f62f11cc9bcfcdf998fc06b1dee729012e",
+    "cohortguard/deadline.py": "cb7a520a0936b4d9bfc0a42c6c4800ff57716f7c4b2ed0e393584255b6327443",
+    "cohortguard/deadline_demo.py": "515dcb267650beb98d4ca81b5554d0677dd5fa44b0888b38c416b964c63807b1",
+    "cohortguard/escrow.py": "eff7dd0a0cd1823ff330550dc5826ef960c875a4192cbb341421e757b2dbaf37",
+    "cohortguard/heldout_bench.py": "4047dd7648ff67f76933379f80812c58d8174c93cc3bdd0a2e27f6ae14603b97",
+    "cohortguard/history_schema.py": "d9419cfdb2925b2acc054fb3b270b94baed6e20c87377593b7090492a5c12567",
+    "cohortguard/preservation_smoke.py": "eb980a4f09bdee0535edb40bce980a8f24a0ec062f4e1c31a75b39badd44d9f4",
+    "cohortguard/process_runner.py": "2933386169da31dd4a4041697da83d53662d1974104fe1bb7c251e5b041ee56c",
+    "cohortguard/recovery.py": "5d78c5fd5bc88c227435987e733faacfb1d14ea594987055c82dbd909af598c7",
+    "cohortguard/recovery_bench.py": "58b1712f4f1fbab663ba33f4926ba7c77a6dc2505f67c3c967ffbb31b47c2818",
+    "cohortguard/replay_worker.py": "d12445746c540c58e5a506214a97576aa146ef7e938b1ef42bde3d0c43c41303",
+    "cohortguard/report_fixture.py": "e6f50f7cc10043657a327ed44abe4791d5f64ec6135f42c5bf79a159280ef313",
+    "cohortguard/resources.py": "17472cba3fbde717d3c1cd45d8320635d261752373d198d869d4641fe76dd877",
+    "cohortguard/sandbox.py": "25a0c315ca3294732d4a2199474bc536134f64b5af487bd00e1ba0454b44c91b",
+    "cohortguard/server.py": "20b52b701473327e12f6f09241e02c481af50c2750c76b2ee7e16cc5e97bafee",
+    "cohortguard/smoke.py": "91c4266bf71615ffddeef42a85933caa9e6f1a9d1cab5194364e6b381f55d643",
+    "cohortguard/stateful_bench.py": "13ba0c5c39060a55a01d7f57ddf991aa4ebc89ed64f62c71a57a49360561e8fb",
+    "cohortguard/stateful_plan.py": "f207524f4d18181ede0211f2d07ec419d62974d93d0b3727a9b629fb70675cd7",
+    "cohortguard/temporal.py": "cae1a03a0e68753042751673c99a643167b217fb85926ea7be422f7700eb0d2b",
+    "cohortguard/temporal_audit.py": "a05d59e95b8c6e0e4f90eef2b85192650c0505869688c2036b32700593082508",
+    "cohortguard/temporal_demo.py": "a0d659a73153966c9f03590617880172e5d9ecd31d683f21467f6627f0c44d96",
+    "cohortguard/threshold_plan.py": "8b01f24ab1875d128209f8a5e4e1afa0695746d0882ccc15abafd9672a7d10b4",
+    "cohortguard/wall_clock.py": "33c4459a10b64af53f66e05fc3f6ee9c0461e2da48d199fc1dfab17a1ad24351",
+    "cohortguard/wall_smoke.py": "d9fd035fd7a3c562adc415b0c0e06676a61023a58ffdb06bf2dd16ce8593388a",
+    "cohortguard/worker.py": "c52d7bedd4fcd9c6c07d06949557d6b50084bc1cc3c1b6b3f8526b986fca1ec7"
+  },
+  "complete": true,
+  "before": {
+    "group": "40:968",
+    "cpu.max": "100000 100000",
+    "memory.max": 268435456,
+    "pids.max": 64,
+    "memory.current": 18825216,
+    "memory.peak": 18825216,
+    "pids.current": 2,
+    "pids.peak": 6,
+    "cpu.stat": {
+      "usage_usec": 248427,
+      "user_usec": 236308,
+      "system_usec": 12118,
+      "nice_usec": 0,
+      "nr_periods": 2,
+      "nr_throttled": 0,
+      "throttled_usec": 0,
+      "nr_bursts": 0,
+      "burst_usec": 0
+    },
+    "memory.events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    }
+  },
+  "setup_ns": 25088167,
+  "arrivals": [
+    {
+      "task_id": "first",
+      "scheduled_ns": 0,
+      "dispatched_ns": 224416
+    },
+    {
+      "task_id": "mixed",
+      "scheduled_ns": 10000000,
+      "dispatched_ns": 10190250
+    },
+    {
+      "task_id": "last",
+      "scheduled_ns": 100000000,
+      "dispatched_ns": 101302375
+    }
+  ],
+  "changes": [
+    {
+      "source": "A",
+      "scheduled_ns": 1000000000,
+      "invoked_ns": 1005120458,
+      "returned_ns": 1011753249,
+      "published_ns": 1011758999
+    }
+  ],
+  "attempts": [
+    {
+      "task_id": "first",
+      "artifact_id": "a",
+      "invoked_ns": 286171500,
+      "returned_ns": 294976958,
+      "decision": {
+        "allowed": true,
+        "reason": "committed",
+        "effect_id": "first",
+        "replayed": false,
+        "sequence": 7
+      }
+    },
+    {
+      "task_id": "mixed",
+      "artifact_id": "ab",
+      "invoked_ns": 1011826374,
+      "returned_ns": 1013358749,
+      "decision": {
+        "allowed": false,
+        "reason": "source_revoked",
+        "effect_id": "mixed",
+        "replayed": false
+      }
+    },
+    {
+      "task_id": "mixed",
+      "artifact_id": "b",
+      "invoked_ns": 1156485250,
+      "returned_ns": 1164711041,
+      "decision": {
+        "allowed": true,
+        "reason": "committed",
+        "effect_id": "mixed",
+        "replayed": false,
+        "sequence": 15
+      }
+    },
+    {
+      "task_id": "last",
+      "artifact_id": "bc",
+      "invoked_ns": 1280284875,
+      "returned_ns": 1288112416,
+      "decision": {
+        "allowed": true,
+        "reason": "committed",
+        "effect_id": "last",
+        "replayed": false,
+        "sequence": 18
+      }
+    }
+  ],
+  "admissions": [
+    {
+      "task_id": "first",
+      "admitted": true,
+      "observed_ns": 158703875,
+      "revoked": []
+    },
+    {
+      "task_id": "mixed",
+      "admitted": true,
+      "observed_ns": 294988791,
+      "revoked": []
+    },
+    {
+      "task_id": "last",
+      "admitted": true,
+      "observed_ns": 1164715750,
+      "revoked": [
+        "A"
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "operation": "begin-epoch",
+      "begin_ns": 150539750,
+      "end_ns": 158694083
+    },
+    {
+      "operation": "read-a",
+      "begin_ns": 158723916,
+      "end_ns": 165775291
+    },
+    {
+      "operation": "scan-a",
+      "begin_ns": 165780916,
+      "end_ns": 278727750
+    },
+    {
+      "operation": "capture-a",
+      "begin_ns": 278753625,
+      "end_ns": 286163708,
+      "retained_payload_bytes": 4194304
+    },
+    {
+      "operation": "read-ab",
+      "begin_ns": 295006750,
+      "end_ns": 302106583
+    },
+    {
+      "operation": "scan-ab",
+      "begin_ns": 302112000,
+      "end_ns": 420660625
+    },
+    {
+      "operation": "capture-ab",
+      "begin_ns": 420716291,
+      "end_ns": 429115000,
+      "retained_payload_bytes": 8388608
+    },
+    {
+      "operation": "forced-hold",
+      "begin_ns": 429124791,
+      "end_ns": 1011823499
+    },
+    {
+      "operation": "retire",
+      "begin_ns": 1013364083,
+      "end_ns": 1019326083
+    },
+    {
+      "operation": "reset",
+      "begin_ns": 1019330208,
+      "end_ns": 1020454916
+    },
+    {
+      "operation": "begin-repair",
+      "begin_ns": 1020456499,
+      "end_ns": 1026308791
+    },
+    {
+      "operation": "read-b",
+      "begin_ns": 1026312583,
+      "end_ns": 1032453874
+    },
+    {
+      "operation": "scan-b",
+      "begin_ns": 1032459374,
+      "end_ns": 1148464666
+    },
+    {
+      "operation": "capture-b",
+      "begin_ns": 1148484291,
+      "end_ns": 1156479416,
+      "retained_payload_bytes": 4194304
+    },
+    {
+      "operation": "read-bc",
+      "begin_ns": 1164725875,
+      "end_ns": 1170688625
+    },
+    {
+      "operation": "scan-bc",
+      "begin_ns": 1170691666,
+      "end_ns": 1272989875
+    },
+    {
+      "operation": "capture-bc",
+      "begin_ns": 1273007916,
+      "end_ns": 1280280166,
+      "retained_payload_bytes": 8388608
+    }
+  ],
+  "worker_start_ns": 389750,
+  "worker_ready_ns": 150536333,
+  "shutdown_begin_ns": 1288121916,
+  "shutdown_end_ns": 1296611791,
+  "after": {
+    "group": "40:968",
+    "cpu.max": "100000 100000",
+    "memory.max": 268435456,
+    "pids.max": 64,
+    "memory.current": 19681280,
+    "memory.peak": 48603136,
+    "pids.current": 2,
+    "pids.peak": 6,
+    "cpu.stat": {
+      "usage_usec": 876750,
+      "user_usec": 845794,
+      "system_usec": 30955,
+      "nice_usec": 0,
+      "nr_periods": 12,
+      "nr_throttled": 0,
+      "throttled_usec": 0,
+      "nr_bursts": 0,
+      "burst_usec": 0
+    },
+    "memory.events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    }
+  }
+}

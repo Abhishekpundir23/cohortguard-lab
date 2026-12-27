@@ -1,0 +1,57 @@
+{
+  "source_commit": "f5b2dd79fd56bfd85f0ec0fa36276ae6964d4cc4",
+  "run_date_utc": "2026-12-27",
+  "python": "3.12.15",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.12.76-linuxkit-aarch64-with-glibc2.41",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "invocation_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands_in_separate_containers": [
+    "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "python -B -m cohortguard.wall_smoke --output /out/run-001"
+  ],
+  "notes": "Use absolute paths for REPO and FRESH_OUTPUT. Sequential unit suite and one separate forced-repair control in fresh containers. No comparative cases executed. The control archive includes the frozen matrix, raw observations, synthetic probes, empty process log, SQLite ledger and results. The three JSON files outside are exact copies for reading. The environment probe used the same container template.",
+  "source_hashes_in": "observations.json:source_sha256",
+  "test_sha256": {
+    "tests/test_bench.py": "64908db055acc5a4c4b1185fe6ea0a8ea9777ddcef44147d1ecf7ab92a9c8806",
+    "tests/test_core.py": "e0264dcfb2679449a8266e6099f7b53d41ef508bc4e72edc499ae4dee5780144",
+    "tests/test_deadline_demo.py": "6c454e54bb630d688bdc0eb94cbb390b1c6d1a5cc40e4e062f5b5d272f66c7f9",
+    "tests/test_deadline_matrix.py": "e73ddb79cf037c282d99b095fa8d6e28a3eca6b51256ca4745556fc71a9e579d",
+    "tests/test_escrow.py": "f45761be3ec1b22d9e54c1d839faf21ab9b9c711275c197c5577cd276d7b01e2",
+    "tests/test_heldout_bench.py": "4eb6c73f194fea9f207518e949323fe82bc04b6a72610ab63e981c901102428d",
+    "tests/test_process_runner.py": "0a26b733d421a8d0d0289bdc5633bed24ec23b736c6841c37119bcf1028811c3",
+    "tests/test_protocol.py": "8f3dc201f569748880d29c360505b038962f98e4385da1720be4f4bfa7023586",
+    "tests/test_recovery.py": "72c5eb5e65fddd11e8e09e36952bd7646501ca97d35f29f317a457f0c9e00edc",
+    "tests/test_recovery_evidence.py": "b33fa6149da27dec7f59a3a55cc27e7ab4e8add328b3e51d7b9754b2f32d9996",
+    "tests/test_recovery_oracle.py": "6f44b4201551bd72b4c25aec149a9dda2fda4d7f04ce54ee32fd08fe423e804f",
+    "tests/test_report_fixture.py": "1f0ec7640c0f38f5c7ca5f8e17ad14f14d0da78c9fdcfca37f889a3b1aa28a45",
+    "tests/test_resources.py": "550af48dd87dfccb3c3d4567a179950a0c66ccb5287d13697d96c3fe9e986fd6",
+    "tests/test_server.py": "a3a08c754a14f3a6c757b48b52a8bebcc792f7eabb5ca8f43341ecadaaf56d45",
+    "tests/test_stateful_plan.py": "be39a3cf95702d5acecdb2112a8e6cf4eaf9785309645097b3d4c28e0da2da71",
+    "tests/test_temporal_audit.py": "208a11c88e008eef81caefd439c5c846e1ae8cc50a179807a959223c3eecef2d",
+    "tests/test_temporal_demo.py": "2072ee9fed226015ea21be682bb3b68248ffd54479d19eb1bbd397e76e260cd3",
+    "tests/test_temporal_transactions.py": "f8c39290058138c139a8f2146929f39afd25e25cf2a88071272dde786a42375e",
+    "tests/test_threshold_plan.py": "827f61a9f361e77be0eb4725a24ba56a38e7386e64c78f1725e7629959348bb7",
+    "tests/test_wall_clock.py": "bc382fe5346b9c1260279f036ad5c930ffe43f5bc3daae837fe1f41e52ca540b",
+    "tests/test_wall_smoke.py": "ab85605dfc51c30215c1ea99114ce10823fd690b340b7f3a69748ee5fafa8e5a"
+  },
+  "research_sha256": {
+    "research/wall-clock-plan.md": "94d7c75a89aa3b094304710349da98a4d940281e8a524118ae1f3dd9d14650e7",
+    "research/wall-clock-prior-art.md": "15b219b5ac3be721790fd28be1bc43500d232afb4683fe76cbc7abd35b667914"
+  },
+  "archive_content_sha256": {
+    "run-001/ledger.sqlite": "a79e1e129a048c0ffb9e8b13f9b1747112706219d07f23656202bd6bd4261e46",
+    "run-001/matrix.json": "e29fb313dc0463496318b2ecd1501b5a7745ace30ccbcf9d04c9eb714a552361",
+    "run-001/observations.json": "01ee56091669234e9d390fd555da26766415c5acd102493b389abd6e6c1313a7",
+    "run-001/probes.json": "5ffec7387429a447616c1222d60fdf8c44f3d006296e113e31e4706fcc73a9a5",
+    "run-001/process/process.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run-001/results.json": "a86ba2bd972ad16e6ccbb3dbfa8454b9a1b88ba1a6bd1bb2f51b703ab5885373"
+  },
+  "artifact_sha256": {
+    "control.zip": "59b2fae2978ce5fd357c82527bd46ab88d5f657c197de82067311b94b5ca06f4",
+    "linux-tests.log": "048e16d1e017f081445b88899ec57b1e101cce55c187305e45a7bf538f39f75e",
+    "observations.json": "01ee56091669234e9d390fd555da26766415c5acd102493b389abd6e6c1313a7",
+    "probes.json": "5ffec7387429a447616c1222d60fdf8c44f3d006296e113e31e4706fcc73a9a5",
+    "results.json": "a86ba2bd972ad16e6ccbb3dbfa8454b9a1b88ba1a6bd1bb2f51b703ab5885373"
+  }
+}
