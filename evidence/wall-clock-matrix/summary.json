@@ -1,0 +1,1874 @@
+{
+  "mode": "matrix",
+  "planned": 108,
+  "cases": [
+    {
+      "case": "matrix-000",
+      "offered": 8,
+      "credited": 5,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 5,
+      "repairs": 0,
+      "timing": {
+        "on_time": 5,
+        "late": 3
+      }
+    },
+    {
+      "case": "matrix-001",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "late": 5
+      }
+    },
+    {
+      "case": "matrix-002",
+      "offered": 8,
+      "credited": 5,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 5,
+      "repairs": 0,
+      "timing": {
+        "on_time": 5,
+        "late": 3
+      }
+    },
+    {
+      "case": "matrix-003",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 7,
+      "confirmed": 2,
+      "repairs": 1,
+      "timing": {
+        "on_time": 2,
+        "late": 5,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-004",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 7,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "late": 4,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-005",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 5,
+      "repairs": 0,
+      "timing": {
+        "on_time": 5,
+        "canceled": 1,
+        "late": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-006",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 5,
+      "confirmed": 2,
+      "repairs": 1,
+      "timing": {
+        "on_time": 2,
+        "late": 3,
+        "missed": 1,
+        "withdrawn_before_arrival": 1,
+        "canceled": 1
+      }
+    },
+    {
+      "case": "matrix-007",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "late": 3,
+        "withdrawn_before_arrival": 1,
+        "canceled": 1
+      }
+    },
+    {
+      "case": "matrix-008",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 5,
+      "confirmed": 4,
+      "repairs": 0,
+      "timing": {
+        "on_time": 4,
+        "canceled": 2,
+        "late": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-009",
+      "offered": 8,
+      "credited": 5,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 5,
+      "repairs": 0,
+      "timing": {
+        "on_time": 5,
+        "late": 3
+      }
+    },
+    {
+      "case": "matrix-010",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 6
+      }
+    },
+    {
+      "case": "matrix-011",
+      "offered": 8,
+      "credited": 6,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 6,
+      "repairs": 0,
+      "timing": {
+        "on_time": 6,
+        "late": 2
+      }
+    },
+    {
+      "case": "matrix-012",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 2,
+      "repairs": 1,
+      "timing": {
+        "on_time": 2,
+        "late": 4,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-013",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 4,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-014",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 7,
+      "confirmed": 3,
+      "repairs": 1,
+      "timing": {
+        "on_time": 3,
+        "late": 4,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-015",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 4,
+      "confirmed": 2,
+      "repairs": 1,
+      "timing": {
+        "on_time": 2,
+        "late": 2,
+        "canceled": 3,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-016",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 4,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 2,
+        "canceled": 3,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-017",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 4,
+      "confirmed": 3,
+      "repairs": 1,
+      "timing": {
+        "on_time": 3,
+        "canceled": 3,
+        "late": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-018",
+      "offered": 8,
+      "credited": 7,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 7,
+      "repairs": 0,
+      "timing": {
+        "on_time": 7,
+        "late": 1
+      }
+    },
+    {
+      "case": "matrix-019",
+      "offered": 8,
+      "credited": 5,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 5,
+      "repairs": 0,
+      "timing": {
+        "on_time": 5,
+        "late": 3
+      }
+    },
+    {
+      "case": "matrix-020",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 4,
+      "repairs": 0,
+      "timing": {
+        "on_time": 4,
+        "late": 4
+      }
+    },
+    {
+      "case": "matrix-021",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 7,
+      "confirmed": 3,
+      "repairs": 1,
+      "timing": {
+        "on_time": 3,
+        "late": 4,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-022",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 7,
+      "confirmed": 4,
+      "repairs": 0,
+      "timing": {
+        "on_time": 4,
+        "late": 3,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-023",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 4,
+      "repairs": 0,
+      "timing": {
+        "on_time": 4,
+        "canceled": 1,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-024",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 3,
+      "repairs": 2,
+      "timing": {
+        "on_time": 3,
+        "late": 3,
+        "withdrawn_before_arrival": 1,
+        "canceled": 1
+      }
+    },
+    {
+      "case": "matrix-025",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 4,
+      "repairs": 0,
+      "timing": {
+        "on_time": 4,
+        "late": 2,
+        "withdrawn_before_arrival": 1,
+        "canceled": 1
+      }
+    },
+    {
+      "case": "matrix-026",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 5,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "canceled": 2,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-027",
+      "offered": 8,
+      "credited": 7,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 7,
+      "repairs": 0,
+      "timing": {
+        "on_time": 7,
+        "late": 1
+      }
+    },
+    {
+      "case": "matrix-028",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "late": 5
+      }
+    },
+    {
+      "case": "matrix-029",
+      "offered": 8,
+      "credited": 5,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 5,
+      "repairs": 0,
+      "timing": {
+        "on_time": 5,
+        "late": 3
+      }
+    },
+    {
+      "case": "matrix-030",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 2,
+      "repairs": 1,
+      "timing": {
+        "on_time": 2,
+        "late": 4,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-031",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "late": 3,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-032",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 7,
+      "confirmed": 4,
+      "repairs": 1,
+      "timing": {
+        "on_time": 4,
+        "late": 3,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-033",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 5,
+      "confirmed": 3,
+      "repairs": 2,
+      "timing": {
+        "on_time": 3,
+        "late": 2,
+        "canceled": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-034",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 5,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "late": 2,
+        "canceled": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-035",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 5,
+      "confirmed": 4,
+      "repairs": 2,
+      "timing": {
+        "on_time": 4,
+        "canceled": 2,
+        "late": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-036",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "late": 5
+      }
+    },
+    {
+      "case": "matrix-037",
+      "offered": 8,
+      "credited": 8,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 8,
+      "repairs": 0,
+      "timing": {
+        "on_time": 8
+      }
+    },
+    {
+      "case": "matrix-038",
+      "offered": 8,
+      "credited": 5,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 5,
+      "repairs": 0,
+      "timing": {
+        "on_time": 5,
+        "late": 3
+      }
+    },
+    {
+      "case": "matrix-039",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 7,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "late": 4,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-040",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 4,
+      "repairs": 0,
+      "timing": {
+        "on_time": 4,
+        "canceled": 1,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-041",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 7,
+      "confirmed": 2,
+      "repairs": 1,
+      "timing": {
+        "on_time": 2,
+        "late": 5,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-042",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "late": 3,
+        "withdrawn_before_arrival": 1,
+        "canceled": 1
+      }
+    },
+    {
+      "case": "matrix-043",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 5,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "canceled": 2,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-044",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 5,
+      "confirmed": 2,
+      "repairs": 1,
+      "timing": {
+        "on_time": 2,
+        "late": 3,
+        "missed": 1,
+        "withdrawn_before_arrival": 1,
+        "canceled": 1
+      }
+    },
+    {
+      "case": "matrix-045",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 6
+      }
+    },
+    {
+      "case": "matrix-046",
+      "offered": 8,
+      "credited": 8,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 8,
+      "repairs": 0,
+      "timing": {
+        "on_time": 8
+      }
+    },
+    {
+      "case": "matrix-047",
+      "offered": 8,
+      "credited": 6,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 6,
+      "repairs": 0,
+      "timing": {
+        "on_time": 6,
+        "late": 2
+      }
+    },
+    {
+      "case": "matrix-048",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "late": 3,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-049",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "canceled": 1,
+        "late": 3,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-050",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 4,
+      "repairs": 1,
+      "timing": {
+        "on_time": 4,
+        "late": 2,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-051",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 4,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 2,
+        "canceled": 3,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-052",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 4,
+      "confirmed": 3,
+      "repairs": 1,
+      "timing": {
+        "on_time": 3,
+        "canceled": 3,
+        "late": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-053",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 4,
+      "confirmed": 2,
+      "repairs": 1,
+      "timing": {
+        "on_time": 2,
+        "late": 2,
+        "canceled": 3,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-054",
+      "offered": 8,
+      "credited": 5,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 5,
+      "repairs": 0,
+      "timing": {
+        "on_time": 5,
+        "late": 3
+      }
+    },
+    {
+      "case": "matrix-055",
+      "offered": 8,
+      "credited": 8,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 8,
+      "repairs": 0,
+      "timing": {
+        "on_time": 8
+      }
+    },
+    {
+      "case": "matrix-056",
+      "offered": 8,
+      "credited": 6,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 6,
+      "repairs": 0,
+      "timing": {
+        "on_time": 6,
+        "late": 2
+      }
+    },
+    {
+      "case": "matrix-057",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 7,
+      "confirmed": 4,
+      "repairs": 0,
+      "timing": {
+        "on_time": 4,
+        "late": 3,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-058",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 4,
+      "repairs": 0,
+      "timing": {
+        "on_time": 4,
+        "canceled": 1,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-059",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 7,
+      "confirmed": 4,
+      "repairs": 1,
+      "timing": {
+        "on_time": 4,
+        "late": 3,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-060",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 4,
+      "repairs": 0,
+      "timing": {
+        "on_time": 4,
+        "late": 2,
+        "withdrawn_before_arrival": 1,
+        "canceled": 1
+      }
+    },
+    {
+      "case": "matrix-061",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 5,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "canceled": 2,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-062",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 3,
+      "repairs": 2,
+      "timing": {
+        "on_time": 3,
+        "late": 3,
+        "withdrawn_before_arrival": 1,
+        "canceled": 1
+      }
+    },
+    {
+      "case": "matrix-063",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "late": 5
+      }
+    },
+    {
+      "case": "matrix-064",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 1,
+      "repairs": 0,
+      "timing": {
+        "on_time": 1,
+        "late": 7
+      }
+    },
+    {
+      "case": "matrix-065",
+      "offered": 8,
+      "credited": 0,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 0,
+      "repairs": 0,
+      "timing": {
+        "late": 8
+      }
+    },
+    {
+      "case": "matrix-066",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 4,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-067",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 1,
+      "repairs": 1,
+      "timing": {
+        "on_time": 1,
+        "late": 5,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-068",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 1,
+      "repairs": 1,
+      "timing": {
+        "on_time": 1,
+        "late": 5,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-069",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 4,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 2,
+        "canceled": 3,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-070",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 3,
+      "confirmed": 1,
+      "repairs": 1,
+      "timing": {
+        "on_time": 1,
+        "canceled": 4,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-071",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 3,
+      "confirmed": 1,
+      "repairs": 1,
+      "timing": {
+        "on_time": 1,
+        "canceled": 4,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-072",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 4,
+      "repairs": 0,
+      "timing": {
+        "on_time": 4,
+        "late": 4
+      }
+    },
+    {
+      "case": "matrix-073",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 6
+      }
+    },
+    {
+      "case": "matrix-074",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 6
+      }
+    },
+    {
+      "case": "matrix-075",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 1,
+      "repairs": 1,
+      "timing": {
+        "on_time": 1,
+        "canceled": 1,
+        "late": 5,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-076",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 1,
+      "repairs": 0,
+      "timing": {
+        "on_time": 1,
+        "canceled": 1,
+        "late": 5,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-077",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 1,
+      "repairs": 0,
+      "timing": {
+        "on_time": 1,
+        "canceled": 1,
+        "late": 5,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-078",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 4,
+      "confirmed": 1,
+      "repairs": 2,
+      "timing": {
+        "on_time": 1,
+        "canceled": 2,
+        "late": 3,
+        "missed": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-079",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 4,
+      "confirmed": 1,
+      "repairs": 0,
+      "timing": {
+        "on_time": 1,
+        "canceled": 2,
+        "late": 3,
+        "missed": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-080",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 3,
+      "confirmed": 1,
+      "repairs": 0,
+      "timing": {
+        "on_time": 1,
+        "canceled": 2,
+        "missed": 2,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-081",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "late": 5
+      }
+    },
+    {
+      "case": "matrix-082",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 6
+      }
+    },
+    {
+      "case": "matrix-083",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 6
+      }
+    },
+    {
+      "case": "matrix-084",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 4,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-085",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 1,
+      "repairs": 1,
+      "timing": {
+        "on_time": 1,
+        "late": 5,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-086",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 4,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-087",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 3,
+      "confirmed": 1,
+      "repairs": 1,
+      "timing": {
+        "on_time": 1,
+        "canceled": 4,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-088",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 3,
+      "confirmed": 1,
+      "repairs": 1,
+      "timing": {
+        "on_time": 1,
+        "canceled": 4,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-089",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 4,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 2,
+        "canceled": 3,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-090",
+      "offered": 8,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "late": 5
+      }
+    },
+    {
+      "case": "matrix-091",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 6
+      }
+    },
+    {
+      "case": "matrix-092",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 6
+      }
+    },
+    {
+      "case": "matrix-093",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 3,
+      "repairs": 1,
+      "timing": {
+        "on_time": 3,
+        "canceled": 1,
+        "late": 3,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-094",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 1,
+      "repairs": 0,
+      "timing": {
+        "on_time": 1,
+        "canceled": 1,
+        "late": 5,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-095",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 1,
+      "repairs": 0,
+      "timing": {
+        "on_time": 1,
+        "canceled": 1,
+        "late": 5,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-096",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 4,
+      "confirmed": 1,
+      "repairs": 1,
+      "timing": {
+        "on_time": 1,
+        "canceled": 2,
+        "late": 3,
+        "missed": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-097",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 3,
+      "confirmed": 1,
+      "repairs": 0,
+      "timing": {
+        "on_time": 1,
+        "canceled": 2,
+        "missed": 2,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-098",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 3,
+      "confirmed": 1,
+      "repairs": 0,
+      "timing": {
+        "on_time": 1,
+        "canceled": 2,
+        "missed": 2,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-099",
+      "offered": 8,
+      "credited": 4,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 4,
+      "repairs": 0,
+      "timing": {
+        "on_time": 4,
+        "late": 4
+      }
+    },
+    {
+      "case": "matrix-100",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 6
+      }
+    },
+    {
+      "case": "matrix-101",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 8,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 6
+      }
+    },
+    {
+      "case": "matrix-102",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 1,
+      "repairs": 1,
+      "timing": {
+        "on_time": 1,
+        "late": 5,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-103",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 1,
+      "repairs": 1,
+      "timing": {
+        "on_time": 1,
+        "late": 5,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-104",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 6,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 4,
+        "canceled": 1,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-105",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 3,
+      "confirmed": 1,
+      "repairs": 1,
+      "timing": {
+        "on_time": 1,
+        "canceled": 4,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-106",
+      "offered": 8,
+      "credited": 1,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 3,
+      "confirmed": 1,
+      "repairs": 1,
+      "timing": {
+        "on_time": 1,
+        "canceled": 4,
+        "late": 2,
+        "withdrawn_before_arrival": 1
+      }
+    },
+    {
+      "case": "matrix-107",
+      "offered": 8,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 8,
+      "stored": 4,
+      "confirmed": 2,
+      "repairs": 0,
+      "timing": {
+        "on_time": 2,
+        "late": 2,
+        "canceled": 3,
+        "withdrawn_before_arrival": 1
+      }
+    }
+  ],
+  "complete": true,
+  "failed": 0
+}

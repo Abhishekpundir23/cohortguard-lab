@@ -2,7 +2,7 @@
 
 27 December 2026. **Four reports were regenerated after a collateral revocation. Two met their deadlines and two finished late.** The distinction matters for the next comparison. A count of successful releases alone would have credited all four equally.
 
-The [implementation](https://github.com/Abhishekpundir23/cohortguard-lab/commit/267a4cc9ff06305438d70868f6e412c77a24f3e1) passed [198 Linux tests](evidence/baseline-runner/linux-tests.log). All six separate verification cases completed in fresh containers. An independent replay of the [archived observations and ledgers](evidence/baseline-runner/checks.zip) reproduced the saved summary byte for byte. **The 108 preregistered cases remain unmeasured.**
+The [implementation](https://github.com/Abhishekpundir23/cohortguard-lab/commit/267a4cc9ff06305438d70868f6e412c77a24f3e1) passed [198 Linux tests](evidence/baseline-runner/linux-tests.log). All six separate verification cases completed in fresh containers. An independent replay of the [archived observations and ledgers](evidence/baseline-runner/checks.zip) reproduced the saved summary byte for byte. The [108-case comparison](BASELINE_RESULTS.md) followed this verification.
 
 ## What ran
 
@@ -59,4 +59,4 @@ python3 -B -m scripts.baseline_batch --checks work/new-checks
 python3 -B -m scripts.baseline_batch --verify work/new-checks
 ```
 
-The next experiment uses the archived 108-case matrix with the original deadlines and rotation. Keep these verification fixtures out of its timing population.
+The subsequent experiment used the archived 108-case matrix with the original deadlines and rotation. It excluded these verification fixtures.

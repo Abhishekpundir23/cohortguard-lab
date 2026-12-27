@@ -4,7 +4,9 @@ A running prototype for one server workload: exporting synthetic customer report
 
 **Status:** experimental enforcement and comparison apparatus. The first release rule is equivalent to conventional conservative information-flow control; it is not a demonstrated new firewall. The invention goal remains open. See [research findings](RESEARCH.md) and [measured results](RESULTS.md).
 
-The [baseline runner](BASELINE_RUNNER_RESULTS.md) passed 198 Linux tests and six separate verification fixtures. Four mixed-source reports needed clean regeneration. Two reached the store and were acknowledged on time, and two finished late. The [108-case comparison](research/wall-clock-plan.md) remains unmeasured. The archived checks replay independently of Docker.
+The [108-case comparison](BASELINE_RESULTS.md) recorded 670 authorized releases from 864 offers. Only four of 39 clean retries earned deadline credit. Earliest deadline first earned 118 credits, reactive recovery 95 and source affinity 92. With permission changes alone, earliest deadline first and affinity were nearly tied at 59 and 58. These are synthetic baseline measurements. The [206 Linux tests](evidence/wall-clock-matrix/linux-tests.log) passed. The [archived traces](BASELINE_RESULTS.md#replay-without-docker) replay without Docker.
+
+The [baseline runner verification](BASELINE_RUNNER_RESULTS.md) used six separate five-offer fixtures. It exercised clean recovery and independent replay before the comparison.
 
 The [wall-clock instrumentation check](WALL_CLOCK_RESULTS.md) measured independent arrivals, permission changes and whole-container resources. A real Linux worker regenerated a still-authorized report after the store refused its mixed copy. All 170 tests in that version passed.
 

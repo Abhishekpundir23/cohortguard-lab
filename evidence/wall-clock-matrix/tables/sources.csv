@@ -1,0 +1,10 @@
+policy,source,offered,admitted,stored,confirmed,credited,repairs,repairs_stored,repairs_confirmed,repairs_credited,on_time,late,unknown,missed,canceled,withdrawn_before_arrival,uncertain,failed,missing,unresolved_at_trigger,started_at_or_after_trigger
+reactive,A,108,108,68,59,59,0,0,0,0,59,9,0,0,16,24,0,0,0,0,0
+reactive,B,108,108,83,29,29,15,12,1,1,29,54,0,5,20,0,0,0,0,0,1
+reactive,C,72,72,72,7,7,8,8,0,0,7,65,0,0,0,0,0,0,0,0,0
+affinity,A,108,108,68,54,54,0,0,0,0,54,14,0,0,16,24,0,0,0,0,0
+affinity,B,108,108,87,33,32,0,0,0,0,33,54,0,4,17,0,0,0,0,1,0
+affinity,C,72,72,72,6,6,0,0,0,0,6,66,0,0,0,0,0,0,0,0,0
+edf,A,108,108,65,53,53,0,0,0,0,53,12,0,0,19,24,0,0,0,0,0
+edf,B,108,108,83,46,43,9,7,3,3,46,37,0,2,23,0,0,0,0,2,1
+edf,C,72,72,72,23,22,7,7,0,0,23,49,0,0,0,0,0,0,0,0,1

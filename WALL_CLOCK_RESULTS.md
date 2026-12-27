@@ -2,7 +2,7 @@
 
 27 December 2026. A real Linux worker produced three synthetic reports. The store refused one mixed copy after a revocation. The driver regenerated it using only the still-authorized input. All three original successful acknowledgments met the control deadlines. The [170 Linux tests](evidence/wall-clock/linux-tests.log) passed, and replaying the archived SQLite ledger and timing observations reproduced the recorded classifications.
 
-**The 108-case comparison is preregistered and has not run.** The [instrumentation control](cohortguard/wall_smoke.py) deliberately waited for a revocation before releasing the mixed copy. Its times cannot be used to rank policies. This run evaluated the measurement path.
+The [108-case comparison](BASELINE_RESULTS.md) ran separately. The [instrumentation control](cohortguard/wall_smoke.py) deliberately waited for a revocation before releasing the mixed copy. Its times cannot be used to rank policies. This run evaluated the measurement path.
 
 ## What the clocks showed
 
@@ -48,4 +48,4 @@ python -B -m unittest discover -s tests -v
 python -B -m cohortguard.wall_smoke --output /out/run-001
 ```
 
-The smoke command requires the recorded finite cgroup limits and a fresh output directory. It retains the partial trace and reports failure if the required control cannot be exercised. Real wakeup delays vary. The next milestone is to implement and check the three baseline policies against the [frozen plan](research/wall-clock-plan.md) before measuring the matrix.
+The smoke command requires the recorded finite cgroup limits and a fresh output directory. It retains the partial trace and reports failure if the required control cannot be exercised. Real wakeup delays vary. The [runner verification](BASELINE_RUNNER_RESULTS.md) checked the three baseline policies against the [frozen plan](research/wall-clock-plan.md) before measurement.
