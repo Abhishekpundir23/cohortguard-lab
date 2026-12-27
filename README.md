@@ -4,7 +4,9 @@ A running prototype for one server workload: exporting synthetic customer report
 
 **Status:** experimental enforcement and comparison apparatus. The first release rule is equivalent to conventional conservative information-flow control; it is not a demonstrated new firewall. The invention goal remains open. See [research findings](RESEARCH.md) and [measured results](RESULTS.md).
 
-The [wall-clock instrumentation check](WALL_CLOCK_RESULTS.md) measured independent arrivals, permission changes and whole-container resources. A real Linux worker regenerated a still-authorized report after the store refused its mixed copy. All 170 Linux tests passed. The [108-case comparison](research/wall-clock-plan.md) is preregistered and remains unmeasured.
+The [baseline runner](BASELINE_RUNNER_RESULTS.md) passed 198 Linux tests and six separate verification fixtures. Four mixed-source reports needed clean regeneration. Two reached the store and were acknowledged on time, and two finished late. The [108-case comparison](research/wall-clock-plan.md) remains unmeasured. The archived checks replay independently of Docker.
+
+The [wall-clock instrumentation check](WALL_CLOCK_RESULTS.md) measured independent arrivals, permission changes and whole-container resources. A real Linux worker regenerated a still-authorized report after the store refused its mixed copy. All 170 tests in that version passed.
 
 The [deadline experiment](DEADLINE_RESULTS.md) distinguishes a canceled report from a missed deadline, an unconfirmed reply and a disputed origin. Both Linux engines recovered a report from its still-authorized source after a mixed copy was denied. All 150 Linux tests passed. The experiment uses real workers and SQLite effects with scripted timing. Replay the archived results with `python3 -B evidence/deadline/replay.py`.
 

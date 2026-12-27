@@ -1,0 +1,110 @@
+{
+  "mode": "checks",
+  "planned": 6,
+  "cases": [
+    {
+      "case": "check-exec-reactive",
+      "offered": 5,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 5,
+      "stored": 4,
+      "confirmed": 3,
+      "repairs": 1,
+      "timing": {
+        "on_time": 3,
+        "canceled": 1,
+        "late": 1
+      }
+    },
+    {
+      "case": "check-exec-affinity",
+      "offered": 5,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 5,
+      "stored": 4,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "canceled": 1,
+        "late": 1
+      }
+    },
+    {
+      "case": "check-exec-edf",
+      "offered": 5,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 5,
+      "stored": 4,
+      "confirmed": 3,
+      "repairs": 1,
+      "timing": {
+        "canceled": 1,
+        "on_time": 3,
+        "late": 1
+      }
+    },
+    {
+      "case": "check-fork-reactive",
+      "offered": 5,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 5,
+      "stored": 4,
+      "confirmed": 3,
+      "repairs": 1,
+      "timing": {
+        "on_time": 3,
+        "canceled": 1,
+        "late": 1
+      }
+    },
+    {
+      "case": "check-fork-affinity",
+      "offered": 5,
+      "credited": 2,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 5,
+      "stored": 4,
+      "confirmed": 3,
+      "repairs": 0,
+      "timing": {
+        "on_time": 3,
+        "canceled": 1,
+        "late": 1
+      }
+    },
+    {
+      "case": "check-fork-edf",
+      "offered": 5,
+      "credited": 3,
+      "status": "ok",
+      "unscored": [],
+      "stop": false,
+      "admitted": 5,
+      "stored": 4,
+      "confirmed": 3,
+      "repairs": 1,
+      "timing": {
+        "canceled": 1,
+        "on_time": 3,
+        "late": 1
+      }
+    }
+  ],
+  "complete": true,
+  "failed": 0
+}

@@ -1,0 +1,343 @@
+{
+  "mode": "checks",
+  "names": [
+    "check-exec-reactive",
+    "check-exec-affinity",
+    "check-exec-edf",
+    "check-fork-reactive",
+    "check-fork-affinity",
+    "check-fork-edf"
+  ],
+  "cases": [
+    {
+      "engine": "exec",
+      "policy": "reactive",
+      "repeat": null,
+      "plan": {
+        "offers": [
+          {
+            "task_id": "v0",
+            "source": "A",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 850000000,
+            "input_version": "report-v1/A/4096KiB"
+          },
+          {
+            "task_id": "v1",
+            "source": "B",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 900000000,
+            "input_version": "report-v1/B/4096KiB"
+          },
+          {
+            "task_id": "v2",
+            "source": "A",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 600000000,
+            "input_version": "report-v1/A/4096KiB"
+          },
+          {
+            "task_id": "v3",
+            "source": "C",
+            "work": 1,
+            "arrival": 20000000,
+            "deadline": 350000000,
+            "input_version": "report-v1/C/4096KiB"
+          },
+          {
+            "task_id": "v4",
+            "source": "B",
+            "work": 1,
+            "arrival": 25000000,
+            "deadline": 950000000,
+            "input_version": "report-v1/B/4096KiB"
+          }
+        ],
+        "changes": [
+          {
+            "source": "A",
+            "scheduled_ns": 250000000
+          }
+        ]
+      }
+    },
+    {
+      "engine": "exec",
+      "policy": "affinity",
+      "repeat": null,
+      "plan": {
+        "offers": [
+          {
+            "task_id": "v0",
+            "source": "A",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 850000000,
+            "input_version": "report-v1/A/4096KiB"
+          },
+          {
+            "task_id": "v1",
+            "source": "B",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 900000000,
+            "input_version": "report-v1/B/4096KiB"
+          },
+          {
+            "task_id": "v2",
+            "source": "A",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 600000000,
+            "input_version": "report-v1/A/4096KiB"
+          },
+          {
+            "task_id": "v3",
+            "source": "C",
+            "work": 1,
+            "arrival": 20000000,
+            "deadline": 350000000,
+            "input_version": "report-v1/C/4096KiB"
+          },
+          {
+            "task_id": "v4",
+            "source": "B",
+            "work": 1,
+            "arrival": 25000000,
+            "deadline": 950000000,
+            "input_version": "report-v1/B/4096KiB"
+          }
+        ],
+        "changes": [
+          {
+            "source": "A",
+            "scheduled_ns": 250000000
+          }
+        ]
+      }
+    },
+    {
+      "engine": "exec",
+      "policy": "edf",
+      "repeat": null,
+      "plan": {
+        "offers": [
+          {
+            "task_id": "v0",
+            "source": "A",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 850000000,
+            "input_version": "report-v1/A/4096KiB"
+          },
+          {
+            "task_id": "v1",
+            "source": "B",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 900000000,
+            "input_version": "report-v1/B/4096KiB"
+          },
+          {
+            "task_id": "v2",
+            "source": "A",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 600000000,
+            "input_version": "report-v1/A/4096KiB"
+          },
+          {
+            "task_id": "v3",
+            "source": "C",
+            "work": 1,
+            "arrival": 20000000,
+            "deadline": 350000000,
+            "input_version": "report-v1/C/4096KiB"
+          },
+          {
+            "task_id": "v4",
+            "source": "B",
+            "work": 1,
+            "arrival": 25000000,
+            "deadline": 950000000,
+            "input_version": "report-v1/B/4096KiB"
+          }
+        ],
+        "changes": [
+          {
+            "source": "A",
+            "scheduled_ns": 250000000
+          }
+        ]
+      }
+    },
+    {
+      "engine": "fork",
+      "policy": "reactive",
+      "repeat": null,
+      "plan": {
+        "offers": [
+          {
+            "task_id": "v0",
+            "source": "A",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 850000000,
+            "input_version": "report-v1/A/4096KiB"
+          },
+          {
+            "task_id": "v1",
+            "source": "B",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 900000000,
+            "input_version": "report-v1/B/4096KiB"
+          },
+          {
+            "task_id": "v2",
+            "source": "A",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 600000000,
+            "input_version": "report-v1/A/4096KiB"
+          },
+          {
+            "task_id": "v3",
+            "source": "C",
+            "work": 1,
+            "arrival": 20000000,
+            "deadline": 350000000,
+            "input_version": "report-v1/C/4096KiB"
+          },
+          {
+            "task_id": "v4",
+            "source": "B",
+            "work": 1,
+            "arrival": 25000000,
+            "deadline": 950000000,
+            "input_version": "report-v1/B/4096KiB"
+          }
+        ],
+        "changes": [
+          {
+            "source": "A",
+            "scheduled_ns": 250000000
+          }
+        ]
+      }
+    },
+    {
+      "engine": "fork",
+      "policy": "affinity",
+      "repeat": null,
+      "plan": {
+        "offers": [
+          {
+            "task_id": "v0",
+            "source": "A",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 850000000,
+            "input_version": "report-v1/A/4096KiB"
+          },
+          {
+            "task_id": "v1",
+            "source": "B",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 900000000,
+            "input_version": "report-v1/B/4096KiB"
+          },
+          {
+            "task_id": "v2",
+            "source": "A",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 600000000,
+            "input_version": "report-v1/A/4096KiB"
+          },
+          {
+            "task_id": "v3",
+            "source": "C",
+            "work": 1,
+            "arrival": 20000000,
+            "deadline": 350000000,
+            "input_version": "report-v1/C/4096KiB"
+          },
+          {
+            "task_id": "v4",
+            "source": "B",
+            "work": 1,
+            "arrival": 25000000,
+            "deadline": 950000000,
+            "input_version": "report-v1/B/4096KiB"
+          }
+        ],
+        "changes": [
+          {
+            "source": "A",
+            "scheduled_ns": 250000000
+          }
+        ]
+      }
+    },
+    {
+      "engine": "fork",
+      "policy": "edf",
+      "repeat": null,
+      "plan": {
+        "offers": [
+          {
+            "task_id": "v0",
+            "source": "A",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 850000000,
+            "input_version": "report-v1/A/4096KiB"
+          },
+          {
+            "task_id": "v1",
+            "source": "B",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 900000000,
+            "input_version": "report-v1/B/4096KiB"
+          },
+          {
+            "task_id": "v2",
+            "source": "A",
+            "work": 1,
+            "arrival": 0,
+            "deadline": 600000000,
+            "input_version": "report-v1/A/4096KiB"
+          },
+          {
+            "task_id": "v3",
+            "source": "C",
+            "work": 1,
+            "arrival": 20000000,
+            "deadline": 350000000,
+            "input_version": "report-v1/C/4096KiB"
+          },
+          {
+            "task_id": "v4",
+            "source": "B",
+            "work": 1,
+            "arrival": 25000000,
+            "deadline": 950000000,
+            "input_version": "report-v1/B/4096KiB"
+          }
+        ],
+        "changes": [
+          {
+            "source": "A",
+            "scheduled_ns": 250000000
+          }
+        ]
+      }
+    }
+  ]
+}
