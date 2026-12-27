@@ -18,7 +18,6 @@ from typing import Callable, Iterator
 
 _MAX_SQLITE_INTEGER = (1 << 63) - 1
 _MODES = frozenset({"unrestricted", "job_scope", "cohort", "taint_baseline"})
-_SCHEMA_VERSION = 1
 _REQUIRED_TABLES = frozenset({
     "controller_metadata", "jobs", "workers", "exposures", "effects"
 })
@@ -70,6 +69,9 @@ class ReleaseController:
     mechanism. Baseline comparisons must use separate ledgers.
     """
 
+    _schema_version = 1
+    _allow_direct_release = True
+
     def __init__(
         self,
         db_path: str | os.PathLike[str],
@@ -105,10 +107,13 @@ class ReleaseController:
                 ).fetchall()
                 if len(metadata) != 1 or metadata[0]["singleton"] != 1:
                     raise ValueError("invalid ledger metadata")
-                if metadata[0]["schema_version"] != _SCHEMA_VERSION:
+                if metadata[0]["schema_version"] != self._schema_version:
                     raise ValueError("unsupported ledger schema version")
+                if self._schema_version == 1 and existing_tables & {"history_metadata", "authority_events"}:
+                    raise ValueError("history requires a dedicated temporal ledger")
                 if metadata[0]["policy_mode"] != mode:
                     raise ValueError("ledger policy mode does not match requested mode")
+                self._initialize_extensions(connection, existing_tables)
                 return
             statements = (
                 """CREATE TABLE controller_metadata (
@@ -155,8 +160,16 @@ class ReleaseController:
             connection.execute(
                 """INSERT INTO controller_metadata(singleton, schema_version, policy_mode)
                    VALUES (1, ?, ?)""",
-                (_SCHEMA_VERSION, mode),
+                (self._schema_version, mode),
             )
+            self._initialize_extensions(connection, existing_tables)
+
+    def _initialize_extensions(self, connection: sqlite3.Connection, tables: set[str]) -> None:
+        """Create or verify extensions in the same transaction as core metadata."""
+
+    def _record(self, connection: sqlite3.Connection, kind: str, **data) -> int | None:
+        """The version 1 controller keeps no ordered history."""
+        return None
 
     @property
     def mode(self) -> str:
@@ -227,6 +240,9 @@ class ReleaseController:
                    VALUES (?, ?, ?, ?, ?, ?)""",
                 (job_id, tenant, destination, byte_budget, max_releases, expires_at),
             )
+            self._record(connection, "register", job_id=job_id, tenant=tenant,
+                         destination=destination, byte_budget=byte_budget,
+                         max_releases=max_releases, expires_at=expires_at)
 
     def start_worker(self, worker_id: str) -> int:
         worker_id = _identifier(worker_id, "worker_id")
@@ -243,6 +259,7 @@ class ReleaseController:
                    SET epoch=excluded.epoch, active=1, unknown=0""",
                 (worker_id, epoch),
             )
+            self._record(connection, "start", worker_id=worker_id, epoch=epoch)
             return epoch
 
     def observe_read(self, worker_id: str, epoch: int, job_id: str) -> dict:
@@ -268,6 +285,8 @@ class ReleaseController:
                    VALUES (?, ?, ?)""",
                 (worker_id, epoch, job_id),
             )
+            self._record(connection, "read", worker_id=worker_id, epoch=epoch,
+                         job_id=job_id, checked_at=now)
             return self._decision(True, "read_recorded")
 
     def mark_unknown(self, worker_id: str, epoch: int) -> dict:
@@ -291,15 +310,20 @@ class ReleaseController:
             connection.execute(
                 "UPDATE workers SET active=0 WHERE worker_id=?", (worker_id,)
             )
+            self._record(connection, "retire", worker_id=worker_id, epoch=epoch)
             return self._decision(True, "worker_retired")
 
     def revoke_job(self, job_id: str) -> dict:
         job_id = _identifier(job_id, "job_id")
         with self._transaction() as connection:
             result = connection.execute(
-                "UPDATE jobs SET revoked=1 WHERE job_id=?", (job_id,)
+                "UPDATE jobs SET revoked=1 WHERE job_id=? AND revoked=0", (job_id,)
             )
-            if result.rowcount == 0:
+            if result.rowcount:
+                self._record(connection, "revoke", job_id=job_id)
+            elif connection.execute(
+                "SELECT 1 FROM jobs WHERE job_id=?", (job_id,)
+            ).fetchone() is None:
                 return self._decision(False, "unknown_job")
             return self._decision(True, "job_revoked")
 
@@ -382,6 +406,8 @@ class ReleaseController:
         payload: bytes,
         effect_id: str,
     ) -> dict:
+        if not self._allow_direct_release:
+            raise ValueError("direct release disabled on history ledgers, use commit_artifact")
         worker_id = _identifier(worker_id, "worker_id")
         epoch = _integer(epoch, "epoch", 1)
         job_id = _identifier(job_id, "job_id")

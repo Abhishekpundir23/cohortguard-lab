@@ -55,56 +55,52 @@ class EscrowController(ReleaseController):
         if mode != "cohort":
             raise ValueError("escrow requires cohort policy mode")
         super().__init__(db_path, mode=mode, clock=clock)
-        with self._transaction() as connection:
-            tables = {
-                row[0] for row in connection.execute(
-                    "SELECT name FROM sqlite_master WHERE type='table'"
-                )
-            }
-            existing = tables & _ESCROW_TABLES
-            if existing:
-                if existing != _ESCROW_TABLES:
-                    raise ValueError("incomplete or unversioned escrow schema")
-                rows = connection.execute(
-                    "SELECT singleton, schema_version FROM escrow_metadata"
-                ).fetchall()
-                if (len(rows) != 1 or rows[0]["singleton"] != 1
-                        or rows[0]["schema_version"] != _ESCROW_VERSION):
-                    raise ValueError("unsupported or invalid escrow schema version")
-                return
-            for statement in (
-                """CREATE TABLE escrow_metadata (
-                    singleton INTEGER PRIMARY KEY CHECK(singleton = 1),
-                    schema_version INTEGER NOT NULL
-                )""",
-                """CREATE TABLE escrow_artifacts (
-                    artifact_id TEXT PRIMARY KEY,
-                    worker_id TEXT NOT NULL,
-                    epoch INTEGER NOT NULL CHECK(epoch > 0),
-                    job_id TEXT NOT NULL REFERENCES jobs(job_id),
-                    payload BLOB NOT NULL CHECK(length(payload) <= 65536),
-                    source_count INTEGER NOT NULL CHECK(source_count > 0),
-                    captured_at REAL NOT NULL
-                )""",
-                """CREATE TABLE escrow_sources (
-                    artifact_id TEXT NOT NULL REFERENCES escrow_artifacts(artifact_id),
-                    source_job_id TEXT NOT NULL REFERENCES jobs(job_id),
-                    PRIMARY KEY(artifact_id, source_job_id)
-                )""",
-                """CREATE TABLE escrow_effects (
-                    effect_id TEXT PRIMARY KEY REFERENCES effects(effect_id),
-                    artifact_id TEXT NOT NULL REFERENCES escrow_artifacts(artifact_id)
-                )""",
-                """CREATE TABLE escrow_epoch_faults (
-                    worker_id TEXT NOT NULL,
-                    epoch INTEGER NOT NULL,
-                    PRIMARY KEY(worker_id, epoch)
-                )""",
-            ):
-                connection.execute(statement)
-            connection.execute(
-                "INSERT INTO escrow_metadata VALUES (1, ?)", (_ESCROW_VERSION,)
-            )
+
+    def _initialize_extensions(self, connection: sqlite3.Connection, tables: set[str]) -> None:
+        existing = tables & _ESCROW_TABLES
+        if existing:
+            if existing != _ESCROW_TABLES:
+                raise ValueError("incomplete or unversioned escrow schema")
+            rows = connection.execute(
+                "SELECT singleton, schema_version FROM escrow_metadata"
+            ).fetchall()
+            if (len(rows) != 1 or rows[0]["singleton"] != 1
+                    or rows[0]["schema_version"] != _ESCROW_VERSION):
+                raise ValueError("unsupported or invalid escrow schema version")
+            return
+        for statement in (
+            """CREATE TABLE escrow_metadata (
+                singleton INTEGER PRIMARY KEY CHECK(singleton = 1),
+                schema_version INTEGER NOT NULL
+            )""",
+            """CREATE TABLE escrow_artifacts (
+                artifact_id TEXT PRIMARY KEY,
+                worker_id TEXT NOT NULL,
+                epoch INTEGER NOT NULL CHECK(epoch > 0),
+                job_id TEXT NOT NULL REFERENCES jobs(job_id),
+                payload BLOB NOT NULL CHECK(length(payload) <= 65536),
+                source_count INTEGER NOT NULL CHECK(source_count > 0),
+                captured_at REAL NOT NULL
+            )""",
+            """CREATE TABLE escrow_sources (
+                artifact_id TEXT NOT NULL REFERENCES escrow_artifacts(artifact_id),
+                source_job_id TEXT NOT NULL REFERENCES jobs(job_id),
+                PRIMARY KEY(artifact_id, source_job_id)
+            )""",
+            """CREATE TABLE escrow_effects (
+                effect_id TEXT PRIMARY KEY REFERENCES effects(effect_id),
+                artifact_id TEXT NOT NULL REFERENCES escrow_artifacts(artifact_id)
+            )""",
+            """CREATE TABLE escrow_epoch_faults (
+                worker_id TEXT NOT NULL,
+                epoch INTEGER NOT NULL,
+                PRIMARY KEY(worker_id, epoch)
+            )""",
+        ):
+            connection.execute(statement)
+        connection.execute(
+            "INSERT INTO escrow_metadata VALUES (1, ?)", (_ESCROW_VERSION,)
+        )
 
     def mark_unknown(self, worker_id: str, epoch: int) -> dict:
         """Persist a provenance fault for all pending captures from this epoch.
@@ -131,9 +127,11 @@ class EscrowController(ReleaseController):
             connection.execute(
                 "UPDATE workers SET unknown=1 WHERE worker_id=? AND epoch=?", (worker_id, epoch)
             )
-            connection.execute(
+            fault = connection.execute(
                 "INSERT OR IGNORE INTO escrow_epoch_faults VALUES (?, ?)", (worker_id, epoch)
             )
+            if fault.rowcount:
+                self._record(connection, "fault", worker_id=worker_id, epoch=epoch)
             return self._decision(True, "unknown_recorded")
 
     def capture_artifact(
@@ -189,16 +187,19 @@ class EscrowController(ReleaseController):
             ]
             if job_id not in sources:
                 return result(False, "claimed_job_not_observed")
+            captured_at = self._now()
             connection.execute(
                 """INSERT INTO escrow_artifacts
                    (artifact_id, worker_id, epoch, job_id, payload, source_count, captured_at)
                    VALUES (?, ?, ?, ?, ?, ?, ?)""",
-                (artifact_id, worker_id, epoch, job_id, payload, len(sources), self._now()),
+                (artifact_id, worker_id, epoch, job_id, payload, len(sources), captured_at),
             )
             connection.executemany(
                 "INSERT INTO escrow_sources VALUES (?, ?)",
                 ((artifact_id, source) for source in sources),
             )
+            self._record(connection, "capture", artifact_id=artifact_id, worker_id=worker_id,
+                         epoch=epoch, job_id=job_id, payload=payload, captured_at=captured_at)
             return result(True, "captured")
 
     @staticmethod
@@ -275,6 +276,10 @@ class EscrowController(ReleaseController):
             )
             return artifact
 
+    def _original_sequence(self, connection: sqlite3.Connection, effect: sqlite3.Row) -> int | None:
+        """Version 1 has no sequence identifiers."""
+        return None
+
     def commit_artifact(self, artifact_id: str, destination: str, effect_id: str) -> dict:
         """Revalidate captured origins and atomically commit the actual report.
 
@@ -287,9 +292,13 @@ class EscrowController(ReleaseController):
         destination = _identifier(destination, "destination", 2048)
         effect_id = _identifier(effect_id, "effect_id")
 
-        def result(allowed: bool, reason: str, replayed: bool = False) -> dict:
-            return {"allowed": allowed, "reason": reason,
-                    "effect_id": effect_id, "replayed": replayed}
+        def result(allowed: bool, reason: str, replayed: bool = False,
+                   sequence: int | None = None) -> dict:
+            decision = {"allowed": allowed, "reason": reason,
+                        "effect_id": effect_id, "replayed": replayed}
+            if sequence is not None:
+                decision["sequence"] = sequence
+            return decision
 
         with self._transaction() as connection:
             artifact = connection.execute(
@@ -309,7 +318,8 @@ class EscrowController(ReleaseController):
                 ))
                 if binding != old_binding:
                     return result(False, "idempotency_conflict")
-                return result(True, "already_committed", replayed=True)
+                return result(True, "already_committed", replayed=True,
+                              sequence=self._original_sequence(connection, previous))
             now = self._now()
             sources, error = self._artifact_authority(connection, artifact, destination, now)
             if error:
@@ -331,4 +341,6 @@ class EscrowController(ReleaseController):
                  destination, artifact["payload"], now, self.mode),
             )
             connection.execute("INSERT INTO escrow_effects VALUES (?, ?)", (effect_id, artifact_id))
-            return result(True, "committed")
+            sequence = self._record(connection, "commit", artifact_id=artifact_id,
+                                    effect_id=effect_id, destination=destination, checked_at=now)
+            return result(True, "committed", sequence=sequence)
