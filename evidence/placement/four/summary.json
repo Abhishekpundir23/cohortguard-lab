@@ -1,0 +1,510 @@
+{
+  "choices": {
+    "mix0": 4620,
+    "mix1": 4620
+  },
+  "comparisons": {
+    "after": {
+      "affinity": {
+        "credits": 104772,
+        "losses": 15,
+        "ties": 5633,
+        "wins": 22072
+      },
+      "affinity_recent": {
+        "credits": 104772,
+        "losses": 15,
+        "ties": 5633,
+        "wins": 22072
+      },
+      "both": {
+        "credits": 144480,
+        "ties": 27720
+      },
+      "most_jobs": {
+        "credits": 143576,
+        "losses": 136,
+        "ties": 26544,
+        "wins": 1040
+      },
+      "most_work": {
+        "credits": 143576,
+        "losses": 136,
+        "ties": 26544,
+        "wins": 1040
+      },
+      "next_use": {
+        "credits": 144616,
+        "losses": 136,
+        "ties": 27584
+      },
+      "no_collateral": {
+        "credits": 144616,
+        "losses": 136,
+        "ties": 27584
+      },
+      "recent": {
+        "credits": 139610,
+        "losses": 68,
+        "ties": 23974,
+        "wins": 3678
+      },
+      "reload_first": {
+        "credits": 144616,
+        "losses": 136,
+        "ties": 27584
+      },
+      "reload_only": {
+        "credits": 144616,
+        "losses": 136,
+        "ties": 27584
+      },
+      "retry_first": {
+        "credits": 137468,
+        "ties": 23072,
+        "wins": 4648
+      },
+      "retry_only": {
+        "credits": 137468,
+        "ties": 23072,
+        "wins": 4648
+      },
+      "slack": {
+        "credits": 142688,
+        "losses": 132,
+        "ties": 26000,
+        "wins": 1588
+      },
+      "tightest": {
+        "credits": 144616,
+        "losses": 136,
+        "ties": 27584
+      }
+    },
+    "during": {
+      "affinity": {
+        "credits": 100152,
+        "losses": 6079,
+        "ties": 7895,
+        "wins": 13746
+      },
+      "affinity_recent": {
+        "credits": 100152,
+        "losses": 6079,
+        "ties": 7895,
+        "wins": 13746
+      },
+      "both": {
+        "credits": 112964,
+        "ties": 27720
+      },
+      "most_jobs": {
+        "credits": 109840,
+        "losses": 2224,
+        "ties": 22368,
+        "wins": 3128
+      },
+      "most_work": {
+        "credits": 109840,
+        "losses": 2224,
+        "ties": 22368,
+        "wins": 3128
+      },
+      "next_use": {
+        "credits": 111712,
+        "losses": 1016,
+        "ties": 25824,
+        "wins": 880
+      },
+      "no_collateral": {
+        "credits": 111712,
+        "losses": 1016,
+        "ties": 25824,
+        "wins": 880
+      },
+      "recent": {
+        "credits": 110482,
+        "losses": 4688,
+        "ties": 14734,
+        "wins": 8298
+      },
+      "reload_first": {
+        "credits": 112692,
+        "losses": 272,
+        "ties": 27312,
+        "wins": 136
+      },
+      "reload_only": {
+        "credits": 111712,
+        "losses": 1016,
+        "ties": 25824,
+        "wins": 880
+      },
+      "retry_first": {
+        "credits": 113600,
+        "losses": 4648,
+        "ties": 13776,
+        "wins": 9296
+      },
+      "retry_only": {
+        "credits": 113600,
+        "losses": 4648,
+        "ties": 13776,
+        "wins": 9296
+      },
+      "slack": {
+        "credits": 109668,
+        "losses": 3044,
+        "ties": 20176,
+        "wins": 4500
+      },
+      "tightest": {
+        "credits": 111712,
+        "losses": 1016,
+        "ties": 25824,
+        "wins": 880
+      }
+    },
+    "modeled": {
+      "affinity": {
+        "credits": 240594,
+        "losses": 6094,
+        "ties": 13911,
+        "wins": 44675
+      },
+      "affinity_recent": {
+        "credits": 240594,
+        "losses": 6094,
+        "ties": 13911,
+        "wins": 44675
+      },
+      "both": {
+        "credits": 319884,
+        "ties": 64680
+      },
+      "most_jobs": {
+        "credits": 315856,
+        "losses": 2360,
+        "ties": 58152,
+        "wins": 4168
+      },
+      "most_work": {
+        "credits": 315856,
+        "losses": 2360,
+        "ties": 58152,
+        "wins": 4168
+      },
+      "next_use": {
+        "credits": 318768,
+        "losses": 1152,
+        "ties": 62648,
+        "wins": 880
+      },
+      "no_collateral": {
+        "credits": 318768,
+        "losses": 1152,
+        "ties": 62648,
+        "wins": 880
+      },
+      "recent": {
+        "credits": 312532,
+        "losses": 4756,
+        "ties": 47948,
+        "wins": 11976
+      },
+      "reload_first": {
+        "credits": 319748,
+        "losses": 408,
+        "ties": 64136,
+        "wins": 136
+      },
+      "reload_only": {
+        "credits": 318768,
+        "losses": 1152,
+        "ties": 62648,
+        "wins": 880
+      },
+      "retry_first": {
+        "credits": 313508,
+        "losses": 4648,
+        "ties": 46088,
+        "wins": 13944
+      },
+      "retry_only": {
+        "credits": 313508,
+        "losses": 4648,
+        "ties": 46088,
+        "wins": 13944
+      },
+      "slack": {
+        "credits": 314796,
+        "losses": 3176,
+        "ties": 55416,
+        "wins": 6088
+      },
+      "tightest": {
+        "credits": 318768,
+        "losses": 1152,
+        "ties": 62648,
+        "wins": 880
+      }
+    },
+    "shifted": {
+      "affinity": {
+        "credits": 102654,
+        "losses": 104,
+        "ties": 2896,
+        "wins": 24720
+      },
+      "affinity_recent": {
+        "credits": 102654,
+        "losses": 104,
+        "ties": 2896,
+        "wins": 24720
+      },
+      "both": {
+        "credits": 149176,
+        "ties": 27720
+      },
+      "most_jobs": {
+        "credits": 151904,
+        "losses": 1520,
+        "ties": 25904,
+        "wins": 296
+      },
+      "most_work": {
+        "credits": 151904,
+        "losses": 1520,
+        "ties": 25904,
+        "wins": 296
+      },
+      "next_use": {
+        "credits": 149372,
+        "losses": 408,
+        "ties": 26980,
+        "wins": 332
+      },
+      "no_collateral": {
+        "credits": 149372,
+        "losses": 408,
+        "ties": 26980,
+        "wins": 332
+      },
+      "recent": {
+        "credits": 150638,
+        "losses": 2250,
+        "ties": 23870,
+        "wins": 1600
+      },
+      "reload_first": {
+        "credits": 149364,
+        "losses": 112,
+        "ties": 27584,
+        "wins": 24
+      },
+      "reload_only": {
+        "credits": 149372,
+        "losses": 408,
+        "ties": 26980,
+        "wins": 332
+      },
+      "retry_first": {
+        "credits": 146984,
+        "losses": 1396,
+        "ties": 23756,
+        "wins": 2568
+      },
+      "retry_only": {
+        "credits": 146984,
+        "losses": 1396,
+        "ties": 23756,
+        "wins": 2568
+      },
+      "slack": {
+        "credits": 151164,
+        "losses": 1664,
+        "ties": 25312,
+        "wins": 744
+      },
+      "tightest": {
+        "credits": 149372,
+        "losses": 408,
+        "ties": 26980,
+        "wins": 332
+      }
+    },
+    "unchanged": {
+      "affinity": {
+        "credits": 35670,
+        "ties": 383,
+        "wins": 8857
+      },
+      "affinity_recent": {
+        "credits": 35670,
+        "ties": 383,
+        "wins": 8857
+      },
+      "both": {
+        "credits": 62440,
+        "ties": 9240
+      },
+      "most_jobs": {
+        "credits": 62440,
+        "ties": 9240
+      },
+      "most_work": {
+        "credits": 62440,
+        "ties": 9240
+      },
+      "next_use": {
+        "credits": 62440,
+        "ties": 9240
+      },
+      "no_collateral": {
+        "credits": 62440,
+        "ties": 9240
+      },
+      "recent": {
+        "credits": 62440,
+        "ties": 9240
+      },
+      "reload_first": {
+        "credits": 62440,
+        "ties": 9240
+      },
+      "reload_only": {
+        "credits": 62440,
+        "ties": 9240
+      },
+      "retry_first": {
+        "credits": 62440,
+        "ties": 9240
+      },
+      "retry_only": {
+        "credits": 62440,
+        "ties": 9240
+      },
+      "slack": {
+        "credits": 62440,
+        "ties": 9240
+      },
+      "tightest": {
+        "credits": 62440,
+        "ties": 9240
+      }
+    }
+  },
+  "different_actions": {
+    "affinity": 9240,
+    "affinity_recent": 9240,
+    "both": 0,
+    "most_jobs": 2088,
+    "most_work": 2088,
+    "next_use": 880,
+    "no_collateral": 880,
+    "recent": 4620,
+    "reload_first": 136,
+    "reload_only": 880,
+    "retry_first": 4648,
+    "retry_only": 4648,
+    "slack": 2912,
+    "tightest": 880
+  },
+  "first_examples": {
+    "after_loss": {
+      "both": "mix0",
+      "deadlines": "14 18 19 19",
+      "focus": 11,
+      "index": 6,
+      "next_use": "mix1",
+      "order": "AAAB",
+      "scores": [
+        5,
+        6
+      ],
+      "work": "1111"
+    },
+    "during_loss": {
+      "both": "mix0",
+      "deadlines": "14 18 19 19",
+      "focus": 11,
+      "index": 1,
+      "next_use": "mix1",
+      "order": "AAAB",
+      "scores": [
+        3,
+        4
+      ],
+      "work": "1111"
+    },
+    "during_win": {
+      "both": "mix0",
+      "deadlines": "14 18 19 19",
+      "focus": 11,
+      "index": 2,
+      "next_use": "mix1",
+      "order": "AAAB",
+      "scores": [
+        6,
+        2
+      ],
+      "work": "1111"
+    },
+    "modeled_loss": {
+      "both": "mix0",
+      "deadlines": "14 18 19 19",
+      "focus": 11,
+      "index": 1,
+      "next_use": "mix1",
+      "order": "AAAB",
+      "scores": [
+        3,
+        4
+      ],
+      "work": "1111"
+    },
+    "modeled_win": {
+      "both": "mix0",
+      "deadlines": "14 18 19 19",
+      "focus": 11,
+      "index": 2,
+      "next_use": "mix1",
+      "order": "AAAB",
+      "scores": [
+        6,
+        2
+      ],
+      "work": "1111"
+    },
+    "shifted_loss": {
+      "both": "mix0",
+      "deadlines": "14 18 19 19",
+      "focus": 11,
+      "index": 9,
+      "next_use": "mix1",
+      "order": "AAAB",
+      "scores": [
+        4,
+        6
+      ],
+      "work": "1111"
+    },
+    "shifted_win": {
+      "both": "mix0",
+      "deadlines": "14 18 18 18",
+      "focus": 11,
+      "index": 9,
+      "next_use": "mix1",
+      "order": "ABAA",
+      "scores": [
+        5,
+        4
+      ],
+      "work": "1111"
+    }
+  },
+  "labelings": 6,
+  "queues": 9240,
+  "tail_length": 4,
+  "tied_modeled_shares": 1704
+}

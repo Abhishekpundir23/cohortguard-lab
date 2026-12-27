@@ -1,0 +1,52 @@
+{
+  "cases": 80,
+  "credited": 311,
+  "families": {
+    "four": {
+      "cases": 40,
+      "credited": 161,
+      "offered": 280,
+      "repair_credited": 0,
+      "repair_stored": 3,
+      "repairs": 3,
+      "stored": 230,
+      "timing": {
+        "late": 69,
+        "on_time": 161,
+        "read_revoked": 1,
+        "required_revoked": 7,
+        "withdrawn": 42
+      }
+    },
+    "three": {
+      "cases": 40,
+      "credited": 150,
+      "offered": 240,
+      "repair_credited": 0,
+      "repair_stored": 3,
+      "repairs": 3,
+      "stored": 202,
+      "timing": {
+        "late": 52,
+        "on_time": 150,
+        "read_revoked": 1,
+        "required_revoked": 7,
+        "withdrawn": 30
+      }
+    }
+  },
+  "offered": 520,
+  "repair_credited": 0,
+  "repair_stored": 6,
+  "repairs": 6,
+  "state_kib": 4096,
+  "status": "ok",
+  "stored": 432,
+  "timing": {
+    "late": 121,
+    "on_time": 311,
+    "read_revoked": 2,
+    "required_revoked": 14,
+    "withdrawn": 72
+  }
+}

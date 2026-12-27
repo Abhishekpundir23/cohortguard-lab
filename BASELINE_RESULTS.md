@@ -105,4 +105,4 @@ cmp "$out/check.json" "$d/cross_check.json"
 python3 -B -m unittest discover -s tests -v
 ```
 
-This experiment measured three baselines, with real processes and synthetic reports. It tested no new candidate, production containment or AI attack resistance. [Groundhog's integration remains unresolved](PRESERVATION_RESULTS.md#groundhog-reproduction). There is no comparative Groundhog timing. The [next experiment](NEXT_WORK.md#active-milestone) asks whether an online placement decision can preserve timely work beyond simple scheduling controls.
+This experiment measured three baselines, with real processes and synthetic reports. It tested no new candidate, production containment or AI attack resistance. [Groundhog's integration remains unresolved](PRESERVATION_RESULTS.md#groundhog-reproduction). There is no comparative Groundhog timing. The [subsequent worker-placement study](PLACEMENT_RESULTS.md) tested an online decision with a separate logical clock.

@@ -1,0 +1,151 @@
+{
+  "date_utc": "2026-12-27",
+  "base_commit": "0088c4e266b2b8b953713d2eb7d9d41b58079645",
+  "initial_implementation": "757b05bf6f9c234f05587ccaf6190eac9c641eae",
+  "revised_implementation": "618d9c4795a9d261a6d00d0e33e33bab94b2a50a",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "image_source": "Same pinned local linux/arm64 image as evidence/wall-clock-matrix/environment.json",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "initial_screen": "python3 -B -m scripts.placement_screen FRESH_OUTPUT/screen-001",
+    "extended_screen": "python3 -B -m scripts.placement_screen --length 4 FRESH_OUTPUT/four",
+    "original_screen_recheck": "python3 -B -m scripts.placement_screen --length 3 FRESH_OUTPUT/three",
+    "recount": "python3 -B evidence/placement/check_rows.py",
+    "fixture_in_container": "sh -c 'python -B -m scripts.placement_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "replay": "python3 -B -m scripts.placement_replay EXTRACTED/corrected/run-001"
+  },
+  "runs": {
+    "original": "First implementation. All 80 completed.",
+    "interrupted": "Intermediate revision of the fixture had end_tick=service.clock instead of end_tick=service.timer.tick on trace serialization. Exit 1 after creating case-000 ledger. No completed traces. See interrupted/fixture.log.",
+    "corrected": "Revised implementation. 80/80 complete. All 80 traces and all 80 ledgers match the original byte for byte. Only one set counts toward the results."
+  },
+  "conventions": [
+    "Run from a checkout containing the specified sources. Replace placeholders with absolute paths and use a separate fresh output mount for each container.",
+    "Append one in-container command to the template. Container totals describe a whole batch with two logical slots in one process. Scheduling and event times are simulated.",
+    "The three-job screen preceded the exploratory four-job screen. Decompressed three-job CSV identical before and after the extension. Results from all six label permutations agreed and are counted once.",
+    "Each action is executed once per scenario and shared by rules choosing that action. Both diagnostic queues were selected after inspecting scheduling outcomes."
+  ],
+  "original_sha256": {
+    "scripts/placement_fixture.py": "961301824d9f27a829674e4239cf51e3e7e87794bea4e8f856f65c15e843ceee",
+    "scripts/placement_oracle.py": "b3077502075a663fa4547ec167d0d22888fc2daadba23d31dbe8dc1c6e022624",
+    "scripts/placement_policy.py": "6caffa6d654de279a5a4828a5831e7feac4b9b981f0b1629e4538d6c887a0469",
+    "scripts/placement_screen.py": "2162ac6f9a06461d0effedf4815de39f3d07fc695cea0172786c8adc8684d6d8"
+  },
+  "interrupted_fixture_sha256": "14b89f374d3f91cb031c6d1768f3c606062a298965f0e5d6b70ef73a4740373d",
+  "revised_sha256": {
+    "scripts/placement_fixture.py": "f11bb95a69430734a40fe6b75b72bb3846f465718cdd862aeb7f308aeceb4705",
+    "scripts/placement_oracle.py": "b3077502075a663fa4547ec167d0d22888fc2daadba23d31dbe8dc1c6e022624",
+    "scripts/placement_policy.py": "6caffa6d654de279a5a4828a5831e7feac4b9b981f0b1629e4538d6c887a0469",
+    "scripts/placement_replay.py": "5b469f3f2756459240a08c357ef9bab56daa0d5c812e3b369d898331d79c6080",
+    "scripts/placement_screen.py": "1e45f8c05c89d4b9190cc22075fc8e4f297f3f3db9d1146ea4668c3468dcf54f",
+    "tests/test_placement.py": "1a9cc852a55193f1f272cd2aeacd6ee11f9ea88875df8ee71d5db1b44507a718"
+  },
+  "resources": {
+    "original": {
+      "cpu_delta_usec": 30430314,
+      "cpu_stat_delta": {
+        "burst_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 407,
+        "nr_throttled": 0,
+        "system_usec": 560495,
+        "throttled_usec": 0,
+        "usage_usec": 30430314,
+        "user_usec": 29869819
+      },
+      "cpu_total_usec": 30555910,
+      "limits": {
+        "cpu.max": "100000 100000",
+        "memory.max": 268435456,
+        "pids.max": 64
+      },
+      "memory_events_delta": {
+        "high": 0,
+        "low": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_group_kill": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 177926144,
+      "pids_peak": 6
+    },
+    "interrupted": {
+      "cpu_delta_usec": 423291,
+      "cpu_stat_delta": {
+        "burst_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 5,
+        "nr_throttled": 0,
+        "system_usec": 7410,
+        "throttled_usec": 0,
+        "usage_usec": 423291,
+        "user_usec": 415880
+      },
+      "cpu_total_usec": 546227,
+      "limits": {
+        "cpu.max": "100000 100000",
+        "memory.max": 268435456,
+        "pids.max": 64
+      },
+      "memory_events_delta": {
+        "high": 0,
+        "low": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_group_kill": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 34156544,
+      "pids_peak": 6
+    },
+    "corrected": {
+      "cpu_delta_usec": 38179731,
+      "cpu_stat_delta": {
+        "burst_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 530,
+        "nr_throttled": 1,
+        "system_usec": 962177,
+        "throttled_usec": 2374,
+        "usage_usec": 38179731,
+        "user_usec": 37217555
+      },
+      "cpu_total_usec": 38292596,
+      "limits": {
+        "cpu.max": "100000 100000",
+        "memory.max": 268435456,
+        "pids.max": 64
+      },
+      "memory_events_delta": {
+        "high": 0,
+        "low": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_group_kill": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 34975744,
+      "pids_peak": 6
+    }
+  },
+  "artifact_sha256": {
+    "check_rows.py": "8943288641fe55a1e70125975e72a98c2b93eee0965d11b4b97ae396a2d6880d",
+    "four/rows.csv.gz": "99f5f01ede4eafa0f69af3b0518424984607e0894022992d6c2be22237efd014",
+    "four/summary.json": "2d940201f41a782dfe66e3322877f22413e5c0a12b98d55ec4149424a770abf9",
+    "linux-tests.log": "67b31d5599f303a2fdbf5310a7f8322207be7fc61634099c7a2392b80f214b35",
+    "raw.zip": "553e3d2e34b555d6cb39a0ef3725b60d76f50432f10cadd84645a257f770003d",
+    "recount.json": "a2d1d81d19902cf54bb495b49ee68920c66e0bbc18b0f61c96108eddfdc12e98",
+    "replay.json": "54381d314bde2f6ee8d6b613c74764b486c541adbb8a77bedd97648a13e4de9a",
+    "three/rows.csv.gz": "60c01f97b0dcc8fc4a2f1ad0e5c29e9719bd89a9a393e8b6866890564898e0f0",
+    "three/summary.json": "c598faf2c18e2d63ed5d3461e1078ca2f209a6af18b250c7ffd09f15469b5d35"
+  }
+}

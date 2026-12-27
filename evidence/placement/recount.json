@@ -1,0 +1,44 @@
+{
+  "four": {
+    "credits_all_ten": {
+      "affinity": 343248,
+      "affinity_recent": 343248,
+      "both": 469060,
+      "most_jobs": 467760,
+      "most_work": 467760,
+      "next_use": 468140,
+      "no_collateral": 468140,
+      "recent": 463170,
+      "reload_first": 469112,
+      "reload_only": 468140,
+      "retry_first": 460492,
+      "retry_only": 460492,
+      "slack": 465960,
+      "tightest": 468140
+    },
+    "modeled_mix_ties": 1704,
+    "queues": 9240,
+    "queues_where_reset_beats_sharing": 756
+  },
+  "three": {
+    "credits_all_ten": {
+      "affinity": 375076,
+      "affinity_recent": 375076,
+      "both": 496216,
+      "most_jobs": 490444,
+      "most_work": 491740,
+      "next_use": 495852,
+      "no_collateral": 495852,
+      "recent": 487180,
+      "reload_first": 496216,
+      "reload_only": 495852,
+      "retry_first": 485564,
+      "retry_only": 485564,
+      "slack": 490112,
+      "tightest": 495772
+    },
+    "modeled_mix_ties": 2584,
+    "queues": 11520,
+    "queues_where_reset_beats_sharing": 1054
+  }
+}
