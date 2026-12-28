@@ -1,0 +1,61 @@
+{
+  "groups": {
+    "double": {
+      "anchor": 7797,
+      "cases": 2048,
+      "gained_other": 9,
+      "gained_protected": 89,
+      "lost": 108,
+      "missed": 89,
+      "moore": 7807,
+      "net": -10,
+      "same_count_swap": 52
+    },
+    "single": {
+      "anchor": 19061,
+      "cases": 4096,
+      "gained_other": 23,
+      "gained_protected": 226,
+      "lost": 258,
+      "missed": 226,
+      "moore": 19070,
+      "net": -9,
+      "same_count_swap": 154
+    },
+    "target": {
+      "anchor": 50168,
+      "cases": 12288,
+      "gained_other": 24,
+      "gained_protected": 558,
+      "lost": 541,
+      "missed": 558,
+      "moore": 50127,
+      "net": 41,
+      "same_count_swap": 330
+    },
+    "unchanged": {
+      "anchor": 5918,
+      "cases": 1024,
+      "gained_other": 2,
+      "gained_protected": 97,
+      "lost": 105,
+      "missed": 97,
+      "moore": 5924,
+      "net": -6,
+      "same_count_swap": 91
+    }
+  },
+  "totals": {
+    "anchor": 82944,
+    "cases": 19456,
+    "gained_other": 58,
+    "gained_protected": 970,
+    "lost": 1012,
+    "matched_immediate_edf": 19456,
+    "matched_traces": 80,
+    "missed": 970,
+    "moore": 82928,
+    "net": 16,
+    "same_count_swap": 627
+  }
+}

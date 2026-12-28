@@ -1,0 +1,35 @@
+{
+  "date_utc": "2026-12-28",
+  "base_commit": "1c2755d16bb6eea9867b1b10ac499ec176f87165",
+  "plan_commit": "65bd6d7732f1580e58252fbc5d89a2e64e1abf29",
+  "implementation": "2ad17ea06ff014547545b2b2d15efb589ff915ed",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "image_source": "Pinned local linux/arm64 image used for the preceding budget study",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "inputs": "python3 -B -m scripts.drain_inputs > FRESH_OUTPUT/bursts.jsonl",
+    "screen": "python3 -B -m scripts.drain_screen FRESH_OUTPUT/grid",
+    "fixture_in_container": "sh -c 'python -B -m scripts.drain_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "second_screen_in_container": "sh -c 'set -e; python -B -c \"import sys, sqlite3; print(sys.version, sqlite3.sqlite_version)\"; python -B -m scripts.drain_inputs > /out/bursts.jsonl; python -B -m scripts.drain_screen /out/grid'",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "smoke": "python3 -B -c \"from pathlib import Path; from scripts.drain_fixture import batch; from scripts.drain_replay import verify; p=Path('FRESH_OUTPUT/small'); batch(p,1); print(verify(p,1))\"",
+    "lint": "ruff check --no-cache evidence/drain/*.py scripts/drain*.py tests/test_drain.py",
+    "replay": "python3 -B -m scripts.drain_replay EXTRACTED/run-001",
+    "recount": "python3 -B evidence/drain/check_rows.py",
+    "compare": "python3 -B evidence/drain/compare.py"
+  },
+  "runs": [
+    "All host commands start at checkout root. Replace REPO and FRESH_OUTPUT by absolute paths. Append one container command to the template for each separate fresh output mount. EXTRACTED holds the contents of raw.zip.",
+    "Local plan commit freezes all inputs. The scheduler screen uses indices 0 through 1023 only. No held-out scores or timing runs. Each rule uses the same service costs, source grants and retry. Logical timestamps start after preparation.",
+    "The first host screen stopped on burst 0 history 1 after writing one unchanged row. Once all optional jobs were removed the loop still tested the deadline of an empty prefix. Error: ValueError: infeasible deadline commitment. See initial-rows.jsonl.gz. The implementation now stops on an empty prefix, with a regression test. The protocol and inputs were unchanged. The complete host rerun and Linux repeat match byte-for-byte on inputs, summaries and decompressed rows.",
+    "The 1 KiB host smoke checked all 80 selected cases. A single Linux batch then ran the same cases with 4 MiB per input. No replacements or failed cases. One process held eight distinct source payloads. The SQLite broker records ordering but no separate event for denials. Synthetic elapsed ticks differ from the whole-container CPU counters.",
+    "Host tests completed with 18 platform skips out of 273. All 273 passed under Linux. The separate compare.py analysis links all archived traces to the grid and breaks down gains after scoring."
+  ],
+  "bursts_sha256": "54991ee368c21d293c1c0be54c38e8b10a5cf9d9d2125469eb5e798c6ba54e92",
+  "decompressed_rows_sha256": "01a6d080fcdcf7308f73ce49d06aeed2256455783038c5e63fec8b2d1f9c1644"
+}
