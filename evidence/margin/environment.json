@@ -1,0 +1,34 @@
+{
+  "date_utc": "2026-12-28",
+  "base_commit": "ef65b6869cff4c2f4ada2f4e3789ff2f5de69bb7",
+  "plan_commit": "faedb806bcf606e7635f547d19af4e338d31050c",
+  "implementation": "f1f6b86cb627b19a081d5e06d9327474bd270b32",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_source": "Pinned local linux/arm64 image used for the preceding drain experiment",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "screen": "python3 -B -m scripts.margin_screen --workers 3 FRESH_OUTPUT/grid",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "fixture_in_container": "sh -c 'python -B -m scripts.margin_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "repeat_in_container": "sh -c 'set -e; python -B -c \"import sys,sqlite3;print(sys.version,sqlite3.sqlite_version)\"; python -B -m scripts.margin_screen /out/grid'",
+    "host_smoke": "python3 -B -c \"from pathlib import Path; from scripts.margin_fixture import batch; from scripts.margin_replay import verify; p=Path('FRESH_OUTPUT/small'); batch(p,1); print(verify(p,1))\"",
+    "lint": "ruff check --no-cache evidence/margin/*.py tests/test_margin.py scripts/margin*.py",
+    "recount": "python3 -B evidence/margin/check_rows.py",
+    "replay": "python3 -B -m scripts.margin_replay EXTRACTED/run-001",
+    "compare": "python3 -B evidence/margin/compare.py"
+  },
+  "runs": [
+    "Run from the repository root. For each Docker run, replace REPO and FRESH_OUTPUT in the container template with absolute paths. Use a fresh empty output mount for each run. Append the corresponding in-container command. EXTRACTED holds the contents of raw.zip.",
+    "Plan and profiles committed locally before scoring. The screen uses the earlier 1024 bursts. The last 128 remain reserved. The host grid used three parallel processes across bursts. The independent Linux repeat used one. Rows and summaries match exactly after decompression.",
+    "Each row stores an index, permission history index, service profile, promise and solo-impossible bit masks in A through F order (A is the low bit), minimum joint miss count and one action sequence per rule. Uppercase A through F are original attempts and lowercase are retries. The event and charged cost model determines all dispatch and outcome times.",
+    "One 1 KiB development smoke run and one Linux diagnostic batch with 4096 KiB per source. All 64 Linux cases completed on the first attempt. The store used one process, a 32 MiB input pool and one SQLite ledger per case. Batch counters include setup. Dispatch and service costs are modeled, not wall time. Control and diagnostic containers could overlap on the host.",
+    "The independent check_rows.py recount verifies the joint minimum with cardinality-indexed dynamic programming. The post-hoc compare.py analysis pairs the cost-aware and margin rules, verifies diagnostic choices against the full grid, and checks prior uncharged orders. The 285-test host suite included 18 platform skips. All 285 passed under Linux."
+  ],
+  "bursts_sha256": "54991ee368c21d293c1c0be54c38e8b10a5cf9d9d2125469eb5e798c6ba54e92",
+  "decompressed_rows_sha256": "a10a3b38d0ff394a00342518adc21bda9d4c7f9180d0ebb3557bebbeb9d4b732"
+}

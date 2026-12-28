@@ -1,0 +1,80 @@
+{
+  "checks": {
+    "ledger_orders": 64,
+    "previous_orders": 77824
+  },
+  "examples": {
+    "retry_gain": {
+      "event": 3,
+      "gained": [
+        1
+      ],
+      "index": 6,
+      "lost": [],
+      "margin": "AFBECcDd",
+      "priced": "AFDdECcB",
+      "profile": "r3"
+    },
+    "store_gain": {
+      "event": 3,
+      "gained": [
+        1
+      ],
+      "index": 6,
+      "lost": [],
+      "margin": "AFBECcDd",
+      "priced": "AFDdBECc",
+      "profile": "s1"
+    }
+  },
+  "groups": {
+    "exact": {
+      "added": 215,
+      "better": 0,
+      "cases": 19456,
+      "different_orders": 876,
+      "displaced": 0,
+      "feasible": 19456,
+      "lost": 695,
+      "misses_when_feasible": 0,
+      "recovered": 0,
+      "worse": 0
+    },
+    "plan": {
+      "added": 149,
+      "better": 0,
+      "cases": 19456,
+      "different_orders": 685,
+      "displaced": 0,
+      "feasible": 17992,
+      "lost": 581,
+      "misses_when_feasible": 595,
+      "recovered": 0,
+      "worse": 0
+    },
+    "retry": {
+      "added": 1436,
+      "better": 530,
+      "cases": 116736,
+      "different_orders": 4087,
+      "displaced": 0,
+      "feasible": 107952,
+      "lost": 3377,
+      "misses_when_feasible": 3570,
+      "recovered": 530,
+      "worse": 0
+    },
+    "store": {
+      "added": 1519,
+      "better": 836,
+      "cases": 116736,
+      "different_orders": 2682,
+      "displaced": 0,
+      "feasible": 104522,
+      "lost": 1900,
+      "misses_when_feasible": 4670,
+      "recovered": 899,
+      "worse": 0
+    }
+  }
+}
