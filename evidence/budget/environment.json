@@ -1,0 +1,41 @@
+{
+  "date_utc": "2026-12-28",
+  "base_commit": "674b542930523c64cdecccfed3ec2932b377a5e7",
+  "plan_commit": "c84c429c25a82c1f8ef0c8bfa7f7409223c7fad0",
+  "implementation": "23a2e9085dd9b937e39d98a0d04f994f205dc727",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "image_source": "Same pinned local linux/arm64 image as evidence/cover/environment.json",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "generate_queues": "python3 -B -m scripts.budget_queues > FRESH_OUTPUT/queues.jsonl",
+    "freeze": "python3 -B -m scripts.budget_screen freeze FRESH_OUTPUT/grid",
+    "verify_decisions": "shasum -a 256 FRESH_OUTPUT/grid/decisions.jsonl",
+    "score": "python3 -B -m scripts.budget_screen score FRESH_OUTPUT/grid",
+    "fixture_in_container": "sh -c 'python -B -m scripts.budget_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "repeat_in_container": "sh -c 'set -e; python -B -c \"import sys, sqlite3; print(sys.version, sqlite3.sqlite_version)\"; python -B -m scripts.budget_queues > /out/queues.jsonl; python -B -m scripts.budget_screen freeze /out/grid; python -B -m scripts.budget_screen score /out/grid; python -B -m scripts.budget_shortcut /out/grid/rows.jsonl.gz > /out/shortcut.json; python -B -m scripts.budget_pairs /out/grid/decisions.jsonl /out/pairs'",
+    "replay": "python3 -B -m scripts.budget_replay EXTRACTED/run-001",
+    "recount": "python3 -B evidence/budget/check_rows.py",
+    "pairs": "python3 -B -m scripts.budget_pairs FRESH_OUTPUT/grid/decisions.jsonl FRESH_OUTPUT/pairs",
+    "shortcut": "python3 -B -m scripts.budget_shortcut FRESH_OUTPUT/grid/rows.jsonl.gz",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "lint": "ruff check --no-cache scripts/budget*.py tests/test_budget.py evidence/budget/check_rows.py"
+  },
+  "runs": [
+    "Run host commands from the repository root, reusing the same empty output location for generation, freeze and subsequent scoring. For each container command, replace REPO and FRESH_OUTPUT in the template by absolute paths using a new empty output directory. Append the command to the template. For replay, EXTRACTED contains the contents of raw.zip.",
+    "Local plan commit recorded inputs before inspection. The host wrote and hashed the choices before scoring. The two declared outside profiles produced no qualifying loss. The third diagnostic used the declared fallback. No choices were retuned.",
+    "One process, three logical caches, one Linux batch with 4096 KiB payloads and one database per case. All 144 cases completed with no replacements. Deadlines are logical. Container resource counters combine all cases.",
+    "Host development used 1 KiB payloads. The host suite had 18 platform skips out of 261. All 261 passed on Linux. A fresh Linux run matched host queue bytes, decisions, summaries, shortcut results and uncompressed score and pair rows.",
+    "The shortcut and all 21 two-pass combinations are post-hoc checks. The final pair implementation also compares the direct simulator with analytical forecasts. This did not change the rows."
+  ],
+  "queues_sha256": "ef1be4b3e7d2e1d8deb28770b9295bf35916b86dee90b1e2f3c8056fdecf3e13",
+  "decisions_before_score_sha256": "4f7e4f16a5bd7f5de57178dee2c7c6564253a4f5b4f4ec2c4eef2a58def9e8a2",
+  "uncompressed_sha256": {
+    "grid/rows.jsonl.gz": "e5323ec890a346db6dd0be0b6dca6789a59080108e038634f4aeb82a3913f6f9",
+    "pairs/pairs.jsonl.gz": "d3f8737bfa2f47591918e6e06e70c90db5daf2ffd1c19c80a74e00cb68b4d88b"
+  }
+}

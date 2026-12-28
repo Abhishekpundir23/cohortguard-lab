@@ -1,0 +1,789 @@
+{
+  "selected": {
+    "gain": {
+      "change": [
+        "C",
+        34
+      ],
+      "fallback": false,
+      "history": 0,
+      "index": 42,
+      "profile": "q0"
+    },
+    "outside": {
+      "change": [
+        "B",
+        34
+      ],
+      "fallback": true,
+      "history": 0,
+      "index": 0,
+      "profile": "ends"
+    },
+    "rescue": {
+      "change": [
+        "C",
+        36
+      ],
+      "fallback": false,
+      "history": 0,
+      "index": 27,
+      "profile": "q3"
+    }
+  },
+  "totals": {
+    "ends": {
+      "budget": {
+        "added": 48,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1170323,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16634
+      },
+      "common": {
+        "added": 6,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1170281,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16634
+      },
+      "counts": {
+        "added": 48,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1170323,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16634
+      },
+      "cover": {
+        "added": 165,
+        "equal_count_swaps": 0,
+        "loss_events": 21,
+        "lost": 38,
+        "timely": 1170402,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16634
+      },
+      "most_work": {
+        "added": 13452,
+        "equal_count_swaps": 0,
+        "loss_events": 7897,
+        "lost": 15346,
+        "timely": 1168381,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16634
+      },
+      "next_use": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1170275,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16634
+      },
+      "slack": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1170275,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16634
+      },
+      "total": {
+        "added": 12614,
+        "equal_count_swaps": 1,
+        "loss_events": 5285,
+        "lost": 9150,
+        "timely": 1173739,
+        "unchanged_added": 0,
+        "unchanged_lost": 1,
+        "unchanged_timely": 16633
+      }
+    },
+    "middle": {
+      "budget": {
+        "added": 43,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1208806,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17096
+      },
+      "common": {
+        "added": 6,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1208769,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17096
+      },
+      "counts": {
+        "added": 43,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1208806,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17096
+      },
+      "cover": {
+        "added": 173,
+        "equal_count_swaps": 0,
+        "loss_events": 32,
+        "lost": 63,
+        "timely": 1208873,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17096
+      },
+      "most_work": {
+        "added": 14978,
+        "equal_count_swaps": 0,
+        "loss_events": 7309,
+        "lost": 13885,
+        "timely": 1209856,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17096
+      },
+      "next_use": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1208763,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17096
+      },
+      "slack": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1208763,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17096
+      },
+      "total": {
+        "added": 13357,
+        "equal_count_swaps": 1,
+        "loss_events": 5103,
+        "lost": 8534,
+        "timely": 1213586,
+        "unchanged_added": 0,
+        "unchanged_lost": 1,
+        "unchanged_timely": 17095
+      }
+    },
+    "nominal": {
+      "budget": {
+        "added": 66,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1309246,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18392
+      },
+      "common": {
+        "added": 6,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1309186,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18392
+      },
+      "counts": {
+        "added": 66,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1309246,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18392
+      },
+      "cover": {
+        "added": 181,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1309361,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18392
+      },
+      "most_work": {
+        "added": 14021,
+        "equal_count_swaps": 0,
+        "loss_events": 7180,
+        "lost": 14571,
+        "timely": 1308630,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18392
+      },
+      "next_use": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1309180,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18392
+      },
+      "slack": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1309180,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18392
+      },
+      "total": {
+        "added": 12985,
+        "equal_count_swaps": 1,
+        "loss_events": 4697,
+        "lost": 8368,
+        "timely": 1313797,
+        "unchanged_added": 0,
+        "unchanged_lost": 3,
+        "unchanged_timely": 18389
+      }
+    },
+    "q0": {
+      "budget": {
+        "added": 52,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1187883,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16882
+      },
+      "common": {
+        "added": 6,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1187837,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16882
+      },
+      "counts": {
+        "added": 52,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1187883,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16882
+      },
+      "cover": {
+        "added": 163,
+        "equal_count_swaps": 0,
+        "loss_events": 14,
+        "lost": 31,
+        "timely": 1187963,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16882
+      },
+      "most_work": {
+        "added": 13513,
+        "equal_count_swaps": 0,
+        "loss_events": 7887,
+        "lost": 15506,
+        "timely": 1185838,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16882
+      },
+      "next_use": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1187831,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16882
+      },
+      "slack": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1187831,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16882
+      },
+      "total": {
+        "added": 12963,
+        "equal_count_swaps": 1,
+        "loss_events": 5137,
+        "lost": 9068,
+        "timely": 1191726,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 16882
+      }
+    },
+    "q1": {
+      "budget": {
+        "added": 48,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1217611,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17264
+      },
+      "common": {
+        "added": 3,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1217566,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17264
+      },
+      "counts": {
+        "added": 48,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1217611,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17264
+      },
+      "cover": {
+        "added": 156,
+        "equal_count_swaps": 0,
+        "loss_events": 31,
+        "lost": 52,
+        "timely": 1217667,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17264
+      },
+      "most_work": {
+        "added": 13922,
+        "equal_count_swaps": 0,
+        "loss_events": 7750,
+        "lost": 14986,
+        "timely": 1216499,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17264
+      },
+      "next_use": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1217563,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17264
+      },
+      "slack": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1217563,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17264
+      },
+      "total": {
+        "added": 13292,
+        "equal_count_swaps": 1,
+        "loss_events": 5080,
+        "lost": 8991,
+        "timely": 1221864,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17264
+      }
+    },
+    "q2": {
+      "budget": {
+        "added": 51,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1239477,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17552
+      },
+      "common": {
+        "added": 6,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1239432,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17552
+      },
+      "counts": {
+        "added": 51,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1239477,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17552
+      },
+      "cover": {
+        "added": 168,
+        "equal_count_swaps": 0,
+        "loss_events": 21,
+        "lost": 37,
+        "timely": 1239557,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17552
+      },
+      "most_work": {
+        "added": 14981,
+        "equal_count_swaps": 0,
+        "loss_events": 7472,
+        "lost": 14649,
+        "timely": 1239758,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17552
+      },
+      "next_use": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1239426,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17552
+      },
+      "slack": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1239426,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17552
+      },
+      "total": {
+        "added": 14038,
+        "equal_count_swaps": 1,
+        "loss_events": 4901,
+        "lost": 8512,
+        "timely": 1244952,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17552
+      }
+    },
+    "q3": {
+      "budget": {
+        "added": 54,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1258605,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17804
+      },
+      "common": {
+        "added": 6,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1258557,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17804
+      },
+      "counts": {
+        "added": 54,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1258605,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17804
+      },
+      "cover": {
+        "added": 183,
+        "equal_count_swaps": 0,
+        "loss_events": 26,
+        "lost": 48,
+        "timely": 1258686,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17804
+      },
+      "most_work": {
+        "added": 15076,
+        "equal_count_swaps": 0,
+        "loss_events": 7256,
+        "lost": 14577,
+        "timely": 1259050,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17804
+      },
+      "next_use": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1258551,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17804
+      },
+      "slack": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1258551,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17804
+      },
+      "total": {
+        "added": 14118,
+        "equal_count_swaps": 1,
+        "loss_events": 4759,
+        "lost": 8293,
+        "timely": 1264376,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17804
+      }
+    },
+    "q4": {
+      "budget": {
+        "added": 48,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1275059,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18004
+      },
+      "common": {
+        "added": 6,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1275017,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18004
+      },
+      "counts": {
+        "added": 48,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1275059,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18004
+      },
+      "cover": {
+        "added": 174,
+        "equal_count_swaps": 0,
+        "loss_events": 20,
+        "lost": 29,
+        "timely": 1275156,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18004
+      },
+      "most_work": {
+        "added": 14854,
+        "equal_count_swaps": 0,
+        "loss_events": 7205,
+        "lost": 14477,
+        "timely": 1275388,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18004
+      },
+      "next_use": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1275011,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18004
+      },
+      "slack": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1275011,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18004
+      },
+      "total": {
+        "added": 13810,
+        "equal_count_swaps": 1,
+        "loss_events": 4762,
+        "lost": 8263,
+        "timely": 1280558,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18004
+      }
+    },
+    "q5": {
+      "budget": {
+        "added": 68,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1291662,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18210
+      },
+      "common": {
+        "added": 6,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1291600,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18210
+      },
+      "counts": {
+        "added": 68,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1291662,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18210
+      },
+      "cover": {
+        "added": 190,
+        "equal_count_swaps": 0,
+        "loss_events": 14,
+        "lost": 14,
+        "timely": 1291770,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18210
+      },
+      "most_work": {
+        "added": 14622,
+        "equal_count_swaps": 0,
+        "loss_events": 7235,
+        "lost": 14578,
+        "timely": 1291638,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18210
+      },
+      "next_use": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1291594,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18210
+      },
+      "slack": {
+        "added": 0,
+        "equal_count_swaps": 0,
+        "loss_events": 0,
+        "lost": 0,
+        "timely": 1291594,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18210
+      },
+      "total": {
+        "added": 13498,
+        "equal_count_swaps": 3,
+        "loss_events": 4775,
+        "lost": 8363,
+        "timely": 1296729,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18210
+      }
+    }
+  },
+  "work": {
+    "branch_checks": 43777,
+    "changed": 9,
+    "changed_from_cover": 12,
+    "decisions": 2048,
+    "different_count_choice": 0,
+    "different_slack_choice": 9,
+    "forecasts": 12569,
+    "rejected_nominal": 10204,
+    "rejected_q0": 8,
+    "rejected_q1": 4,
+    "rejected_q3": 2,
+    "stopped_after_nominal": 2018,
+    "windows": 111550
+  }
+}

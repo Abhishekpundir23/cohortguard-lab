@@ -1,0 +1,119 @@
+{
+  "cases": 144,
+  "credited": 898,
+  "families": {
+    "gain": {
+      "cases": 48,
+      "credited": 216,
+      "offered": 480,
+      "repair_credited": 0,
+      "repair_stored": 4,
+      "repairs": 4,
+      "stored": 480,
+      "timing": {
+        "late": 264,
+        "on_time": 216
+      }
+    },
+    "outside": {
+      "cases": 48,
+      "credited": 240,
+      "offered": 480,
+      "repair_credited": 0,
+      "repair_stored": 10,
+      "repairs": 10,
+      "stored": 456,
+      "timing": {
+        "late": 216,
+        "on_time": 240,
+        "withdrawn": 24
+      }
+    },
+    "rescue": {
+      "cases": 48,
+      "credited": 442,
+      "offered": 480,
+      "repair_credited": 2,
+      "repair_stored": 4,
+      "repairs": 4,
+      "stored": 480,
+      "timing": {
+        "late": 38,
+        "on_time": 442
+      }
+    }
+  },
+  "matched_prefix": {
+    "slots": [
+      {
+        "age": 23.0,
+        "cache": [
+          "A"
+        ],
+        "origins": 2,
+        "other_pending": 1,
+        "reads": 3
+      },
+      {
+        "age": 16.0,
+        "cache": [
+          "B"
+        ],
+        "origins": 2,
+        "other_pending": 1,
+        "reads": 3
+      },
+      {
+        "age": 9.0,
+        "cache": [
+          "E"
+        ],
+        "origins": 2,
+        "other_pending": 1,
+        "reads": 3
+      }
+    ],
+    "sources": {
+      "A": {
+        "bytes_used": 284,
+        "last_read": 21.0,
+        "reads": 3,
+        "releases_used": 1,
+        "workers": 2
+      },
+      "B": {
+        "bytes_used": 284,
+        "last_read": 22.0,
+        "reads": 3,
+        "releases_used": 1,
+        "workers": 2
+      },
+      "C": {
+        "bytes_used": 0,
+        "last_read": null,
+        "reads": 0,
+        "releases_used": 0,
+        "workers": 0
+      },
+      "E": {
+        "bytes_used": 284,
+        "last_read": 23.0,
+        "reads": 3,
+        "releases_used": 1,
+        "workers": 2
+      }
+    },
+    "tick": 24
+  },
+  "offered": 1440,
+  "repair_credited": 2,
+  "repair_stored": 18,
+  "repairs": 18,
+  "status": "ok",
+  "stored": 1416,
+  "timing": {
+    "late": 518,
+    "on_time": 898,
+    "withdrawn": 24
+  }
+}
