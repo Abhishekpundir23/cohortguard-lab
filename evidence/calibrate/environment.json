@@ -1,0 +1,32 @@
+{
+  "date_utc": "2026-12-28",
+  "base_commit": "6e655ad0a479797599de2a37de44dfd70feb4085",
+  "plan_commit": "dc347e74d698c1ce27c7881db43faec5d5cf615b",
+  "implementation": "2addf62637e8dc199d0e61a604a9b76ee07fa43f",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_source": "Same pinned local linux/arm64 image as evidence/margin/environment.json",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "registry": "python3 -B -m scripts.calibrate_inputs > FRESH_OUTPUT/cases.jsonl",
+    "fixture_in_container": "sh -c 'python -B -m scripts.calibrate_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "host_smoke": "python3 -B - <<'PY'\nfrom contextlib import redirect_stdout\nfrom pathlib import Path\nfrom tempfile import TemporaryDirectory\nfrom scripts.calibrate_fixture import batch\nfrom scripts.calibrate_stats import summarize\nwith TemporaryDirectory() as d:\n p=Path(d)\n with open(p/'log','w') as log, redirect_stdout(log): batch(p/'small',1)\n result=summarize(p/'small',1)\n print({k: v['cases'] for k,v in result['policies'].items()})\nPY",
+    "lint": "ruff check --no-cache scripts/calibrate*.py tests/test_calibrate.py evidence/calibrate/check.py",
+    "replay": "python3 -B -m scripts.calibrate_replay EXTRACTED/run-001",
+    "stats": "python3 -B -m scripts.calibrate_stats EXTRACTED/run-001",
+    "recount": "python3 -B evidence/calibrate/check.py"
+  },
+  "runs": [
+    "Start at the repository root. Replace REPO and FRESH_OUTPUT in the container template with absolute paths, using a separate empty output directory for each command. Append the corresponding in-container command. EXTRACTED holds the contents of raw.zip. Fresh timings will differ.",
+    "Protocol and case order committed locally before measurement. The fixture and replay source hashes checked before and after the pilot match the implementation commit. The standalone recount and tests were added after measurement.",
+    "Development checks used small 1 KiB inputs, including a complete smoke batch before tightening checks of the failure list and settings. One measured Linux batch with 4096 KiB per input on a shared arm64 host, with no parallel test suite or other pilot. Output used a Docker bind mount on the external workspace volume. Five warmups and 100 measured cases completed without replacement.",
+    "Each case used a new SQLite ledger and eight retained sources. Changes and deadlines used the prior plan profile on a logical clock. Relative times are integer nanoseconds from the service origin, with preparation reported separately. settings.json records a separate transaction after the first warmup. resources.json includes preparation and warmups.",
+    "The independent recount compares all orders with the earlier margin screen and checks the pilot statistics. Its exploratory fit was designed after the timing result. It uses realized actions and outcomes. All 301 tests passed under Linux. The host run had 18 platform skips among 301 tests."
+  ],
+  "cases_sha256": "4510ba1255ca5db5ff361d6c38d938cd9362997f2f58cdd455b6a132e1af31ac"
+}

@@ -1,0 +1,32 @@
+{
+  "measured": {
+    "cases": 100,
+    "denied": 195,
+    "late": 165,
+    "missed_protected": 15,
+    "offered": 600,
+    "protected": 375,
+    "protected_timely": 360,
+    "retries": 175,
+    "stored": 580,
+    "timely": 415,
+    "timely_retries": 45,
+    "withdrawn": 20
+  },
+  "state_kib": 4096,
+  "status": "ok",
+  "warmup": {
+    "cases": 5,
+    "denied": 10,
+    "late": 10,
+    "missed_protected": 0,
+    "offered": 30,
+    "protected": 20,
+    "protected_timely": 20,
+    "retries": 10,
+    "stored": 30,
+    "timely": 20,
+    "timely_retries": 0,
+    "withdrawn": 0
+  }
+}

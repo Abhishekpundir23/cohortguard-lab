@@ -1,0 +1,567 @@
+{
+  "margin_minus_control": {
+    "anchor": {
+      "delta_ns": {
+        "count": 20,
+        "max": 13269083,
+        "median": 447792.0,
+        "min": -26960375,
+        "p90": 3338959
+      },
+      "faster": 8,
+      "slower": 12,
+      "tie": 0
+    },
+    "first": {
+      "delta_ns": {
+        "count": 20,
+        "max": 12846124,
+        "median": 655083.0,
+        "min": -21097666,
+        "p90": 3507958
+      },
+      "faster": 9,
+      "slower": 11,
+      "tie": 0
+    },
+    "moore": {
+      "delta_ns": {
+        "count": 20,
+        "max": 18138083,
+        "median": -679437.5,
+        "min": -14290750,
+        "p90": 6418042
+      },
+      "faster": 11,
+      "slower": 9,
+      "tie": 0
+    },
+    "priced": {
+      "delta_ns": {
+        "count": 20,
+        "max": 5583333,
+        "median": -331854.0,
+        "min": -69499416,
+        "p90": 5085375
+      },
+      "faster": 11,
+      "slower": 9,
+      "tie": 0
+    }
+  },
+  "operations_ns": {
+    "choose": {
+      "count": 775,
+      "max": 29000,
+      "median": 5000,
+      "min": 1459,
+      "p90": 8375
+    },
+    "commit": {
+      "count": 580,
+      "max": 21105542,
+      "median": 6568333.5,
+      "min": 5678334,
+      "p90": 7128750
+    },
+    "elapsed": {
+      "count": 100,
+      "max": 609824125,
+      "median": 376338438.0,
+      "min": 36879541,
+      "p90": 566491167
+    },
+    "init": {
+      "count": 100,
+      "max": 50583,
+      "median": 7916.5,
+      "min": 6791,
+      "p90": 10209
+    },
+    "prepare": {
+      "count": 100,
+      "max": 1358424751,
+      "median": 1225132729.5,
+      "min": 1197371501,
+      "p90": 1294927084
+    },
+    "publish": {
+      "count": 125,
+      "max": 17002875,
+      "median": 4019333,
+      "min": 3824000,
+      "p90": 4249625
+    },
+    "read": {
+      "count": 175,
+      "max": 231809500,
+      "median": 135372584,
+      "min": 68226292,
+      "p90": 201293209
+    },
+    "record": {
+      "count": 195,
+      "max": 833,
+      "median": 458,
+      "min": 291,
+      "p90": 625
+    },
+    "refusal": {
+      "count": 195,
+      "max": 750542,
+      "median": 378750,
+      "min": 301917,
+      "p90": 471875
+    },
+    "regenerate": {
+      "count": 175,
+      "max": 252263375,
+      "median": 151111584,
+      "min": 83473125,
+      "p90": 216957125
+    },
+    "validate": {
+      "count": 775,
+      "max": 335458,
+      "median": 96709,
+      "min": 72333,
+      "p90": 136417
+    }
+  },
+  "original_commit_ns_by_cost": {
+    "groups": {
+      "1": {
+        "count": 75,
+        "max": 9062084,
+        "median": 6639250,
+        "min": 5913084,
+        "p90": 6848750
+      },
+      "2": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "p90": null
+      },
+      "3": {
+        "count": 180,
+        "max": 21105542,
+        "median": 6507083.0,
+        "min": 5766417,
+        "p90": 6882084
+      },
+      "4": {
+        "count": 150,
+        "max": 7332208,
+        "median": 6217083.5,
+        "min": 5678334,
+        "p90": 6733500
+      }
+    },
+    "missing": [
+      2
+    ],
+    "strictly_increasing": null
+  },
+  "policies": {
+    "anchor": {
+      "cases": 20,
+      "choose_ns": {
+        "count": 155,
+        "max": 13167,
+        "median": 5125,
+        "min": 2333,
+        "p90": 7625
+      },
+      "denied": 40,
+      "elapsed_ns": {
+        "count": 20,
+        "max": 593639667,
+        "median": 379072604.0,
+        "min": 38121666,
+        "p90": 567232125
+      },
+      "logical_timely": 85,
+      "planner_ns": {
+        "count": 20,
+        "max": 75334,
+        "median": 52021.0,
+        "min": 31041,
+        "p90": 64750
+      },
+      "retries": 35,
+      "stored": 115
+    },
+    "first": {
+      "cases": 20,
+      "choose_ns": {
+        "count": 155,
+        "max": 18958,
+        "median": 3083,
+        "min": 1459,
+        "p90": 6250
+      },
+      "denied": 40,
+      "elapsed_ns": {
+        "count": 20,
+        "max": 568479709,
+        "median": 374177604.5,
+        "min": 36879541,
+        "p90": 563729001
+      },
+      "logical_timely": 80,
+      "planner_ns": {
+        "count": 20,
+        "max": 92833,
+        "median": 39000.5,
+        "min": 21666,
+        "p90": 54084
+      },
+      "retries": 35,
+      "stored": 115
+    },
+    "margin": {
+      "cases": 20,
+      "choose_ns": {
+        "count": 155,
+        "max": 29000,
+        "median": 5916,
+        "min": 2083,
+        "p90": 9667
+      },
+      "denied": 40,
+      "elapsed_ns": {
+        "count": 20,
+        "max": 576575125,
+        "median": 373611292.5,
+        "min": 38346208,
+        "p90": 566679292
+      },
+      "logical_timely": 75,
+      "planner_ns": {
+        "count": 20,
+        "max": 82793,
+        "median": 56103.5,
+        "min": 41539,
+        "p90": 68958
+      },
+      "retries": 35,
+      "stored": 115
+    },
+    "moore": {
+      "cases": 20,
+      "choose_ns": {
+        "count": 155,
+        "max": 17500,
+        "median": 4875,
+        "min": 1958,
+        "p90": 7708
+      },
+      "denied": 35,
+      "elapsed_ns": {
+        "count": 20,
+        "max": 566491167,
+        "median": 374596584.0,
+        "min": 37736375,
+        "p90": 560583959
+      },
+      "logical_timely": 90,
+      "planner_ns": {
+        "count": 20,
+        "max": 62710,
+        "median": 50312.5,
+        "min": 32416,
+        "p90": 61250
+      },
+      "retries": 35,
+      "stored": 120
+    },
+    "priced": {
+      "cases": 20,
+      "choose_ns": {
+        "count": 155,
+        "max": 16792,
+        "median": 5584,
+        "min": 2000,
+        "p90": 9083
+      },
+      "denied": 40,
+      "elapsed_ns": {
+        "count": 20,
+        "max": 609824125,
+        "median": 375408146.0,
+        "min": 38173875,
+        "p90": 583463167
+      },
+      "logical_timely": 85,
+      "planner_ns": {
+        "count": 20,
+        "max": 89918,
+        "median": 52603.5,
+        "min": 37541,
+        "p90": 68041
+      },
+      "retries": 35,
+      "stored": 115
+    }
+  },
+  "regenerate_ns_by_passes": {
+    "groups": {
+      "1": {
+        "count": 25,
+        "max": 89204750,
+        "median": 85026667,
+        "min": 83473125,
+        "p90": 86972709
+      },
+      "2": {
+        "count": 75,
+        "max": 160203791,
+        "median": 149408167,
+        "min": 146763708,
+        "p90": 151667333
+      },
+      "3": {
+        "count": 75,
+        "max": 252263375,
+        "median": 214803500,
+        "min": 209399167,
+        "p90": 224521875
+      }
+    },
+    "missing": [],
+    "strictly_increasing": true
+  },
+  "repeat_noise": {
+    "absolute_relative_deviation": {
+      "count": 100,
+      "max": 0.17754547861044767,
+      "median": 0.005095786355595024,
+      "min": 0.0,
+      "p90": 0.029237758951681656
+    },
+    "groups": {
+      "auxiliary": {
+        "anchor": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 413578542,
+            "median": 408754208,
+            "min": 405391916,
+            "p90": 413578542
+          },
+          "spread": 0.020028236626740734
+        },
+        "first": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 431259291,
+            "median": 409740458,
+            "min": 405450792,
+            "p90": 431259291
+          },
+          "spread": 0.06298743142421147
+        },
+        "margin": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 411778791,
+            "median": 408814209,
+            "min": 402770251,
+            "p90": 411778791
+          },
+          "spread": 0.02203578007240937
+        },
+        "moore": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 424452375,
+            "median": 406867041,
+            "min": 399923584,
+            "p90": 424452375
+          },
+          "spread": 0.0602869943451625
+        },
+        "priced": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 478313625,
+            "median": 406195458,
+            "min": 404391167,
+            "p90": 478313625
+          },
+          "spread": 0.18198740666371507
+        }
+      },
+      "double": {
+        "anchor": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 593639667,
+            "median": 567232125,
+            "min": 558347542,
+            "p90": 593639667
+          },
+          "spread": 0.062218135124134585
+        },
+        "first": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 568479709,
+            "median": 563729001,
+            "min": 557205001,
+            "p90": 568479709
+          },
+          "spread": 0.02000022702397743
+        },
+        "margin": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 576575125,
+            "median": 566679292,
+            "min": 560928792,
+            "p90": 576575125
+          },
+          "spread": 0.02761056071906012
+        },
+        "moore": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 566491167,
+            "median": 560583959,
+            "min": 556641084,
+            "p90": 566491167
+          },
+          "spread": 0.017571111056354716
+        },
+        "priced": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 609824125,
+            "median": 583463167,
+            "min": 558234000,
+            "p90": 609824125
+          },
+          "spread": 0.08842053435054281
+        }
+      },
+      "target": {
+        "anchor": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 352753292,
+            "median": 341682834,
+            "min": 337779375,
+            "p90": 352753292
+          },
+          "spread": 0.04382402482648572
+        },
+        "first": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 342904417,
+            "median": 340711333,
+            "min": 337598417,
+            "p90": 342904417
+          },
+          "spread": 0.015573300580523983
+        },
+        "margin": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 344452334,
+            "median": 342909125,
+            "min": 337407000,
+            "p90": 344452334
+          },
+          "spread": 0.02054577579409705
+        },
+        "moore": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 349269584,
+            "median": 347773458,
+            "min": 345398709,
+            "p90": 349269584
+          },
+          "spread": 0.01113044975387397
+        },
+        "priced": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 346425125,
+            "median": 339635167,
+            "min": 338546542,
+            "p90": 346425125
+          },
+          "spread": 0.023197194417738255
+        }
+      },
+      "unchanged": {
+        "anchor": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 38988584,
+            "median": 38169542,
+            "min": 38121666,
+            "p90": 38988584
+          },
+          "spread": 0.022712297674412754
+        },
+        "first": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 39302208,
+            "median": 37990292,
+            "min": 36879541,
+            "p90": 39302208
+          },
+          "spread": 0.063770686469059
+        },
+        "margin": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 41395416,
+            "median": 39140167,
+            "min": 38346208,
+            "p90": 41395416
+          },
+          "spread": 0.0779048285614111
+        },
+        "moore": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 39565500,
+            "median": 38659625,
+            "min": 37736375,
+            "p90": 39565500
+          },
+          "spread": 0.047313573269269944
+        },
+        "priced": {
+          "elapsed_ns": {
+            "count": 5,
+            "max": 39460833,
+            "median": 38778333,
+            "min": 38173875,
+            "p90": 39460833
+          },
+          "spread": 0.033187553472192835
+        }
+      }
+    }
+  },
+  "tick": {
+    "eligible_for_further_testing": false,
+    "estimates_ns": {
+      "choose": 20000,
+      "original_commit": 2052458.3333333333,
+      "regenerate": 30222316.8
+    },
+    "within_factor_two": {
+      "choose": false,
+      "regenerate": false
+    }
+  }
+}
