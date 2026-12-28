@@ -1,0 +1,397 @@
+{
+  "actions": {
+    "clean0": {
+      "clean0": 47520
+    },
+    "clean1": {
+      "clean1": 47520
+    },
+    "clean2": {
+      "clean2": 47520
+    },
+    "informed": {
+      "clean0": 1978,
+      "clean1": 1978,
+      "clean2": 1978,
+      "mix0": 13862,
+      "mix1": 13862,
+      "mix2": 13862
+    },
+    "local": {
+      "clean0": 3378,
+      "clean1": 3378,
+      "clean2": 3378,
+      "mix0": 12462,
+      "mix1": 12462,
+      "mix2": 12462
+    },
+    "mix_only": {
+      "mix0": 15840,
+      "mix1": 15840,
+      "mix2": 15840
+    },
+    "most_work": {
+      "mix0": 15840,
+      "mix1": 15840,
+      "mix2": 15840
+    },
+    "next_use": {
+      "mix0": 15840,
+      "mix1": 15840,
+      "mix2": 15840
+    },
+    "partner_deadline": {
+      "mix0": 15840,
+      "mix1": 15840,
+      "mix2": 15840
+    },
+    "partner_work": {
+      "mix0": 15840,
+      "mix1": 15840,
+      "mix2": 15840
+    },
+    "restricted": {
+      "clean0": 2016,
+      "clean1": 2016,
+      "clean2": 2016,
+      "mix0": 13824,
+      "mix1": 13824,
+      "mix2": 13824
+    }
+  },
+  "pairs": {
+    "disjoint": 4476,
+    "gain": 5292,
+    "informed_shifted_max": 1199832,
+    "informed_shifted_min": 1185060,
+    "informed_ties": 9690,
+    "joint_ties": 3774,
+    "local_matches": 15030,
+    "queues": 23760,
+    "restricted_shifted_max": 1199790,
+    "restricted_shifted_min": 1190226,
+    "unique_switch": 3600
+  },
+  "versus_restricted": {
+    "after": {
+      "clean0": {
+        "credits": 876720,
+        "losses": 150544,
+        "ties": 36344,
+        "wins": 3192
+      },
+      "clean1": {
+        "credits": 876720,
+        "losses": 150544,
+        "ties": 36344,
+        "wins": 3192
+      },
+      "clean2": {
+        "credits": 876720,
+        "losses": 150544,
+        "ties": 36344,
+        "wins": 3192
+      },
+      "informed": {
+        "credits": 1155504,
+        "losses": 1944,
+        "ties": 186096,
+        "wins": 2040
+      },
+      "local": {
+        "credits": 1139862,
+        "losses": 11640,
+        "ties": 177600,
+        "wins": 840
+      },
+      "mix_only": {
+        "credits": 1163448,
+        "ties": 182838,
+        "wins": 7242
+      },
+      "most_work": {
+        "credits": 1159152,
+        "losses": 4272,
+        "ties": 178590,
+        "wins": 7218
+      },
+      "next_use": {
+        "credits": 1163448,
+        "ties": 182838,
+        "wins": 7242
+      },
+      "partner_deadline": {
+        "credits": 1119372,
+        "losses": 27594,
+        "ties": 155454,
+        "wins": 7032
+      },
+      "partner_work": {
+        "credits": 1149600,
+        "losses": 11064,
+        "ties": 171918,
+        "wins": 7098
+      },
+      "restricted": {
+        "credits": 1154430,
+        "ties": 190080
+      }
+    },
+    "during": {
+      "clean0": {
+        "credits": 852960,
+        "losses": 76692,
+        "ties": 51016,
+        "wins": 62372
+      },
+      "clean1": {
+        "credits": 852960,
+        "losses": 76692,
+        "ties": 51016,
+        "wins": 62372
+      },
+      "clean2": {
+        "credits": 852960,
+        "losses": 76692,
+        "ties": 51016,
+        "wins": 62372
+      },
+      "informed": {
+        "credits": 893196,
+        "losses": 8058,
+        "ties": 174174,
+        "wins": 7848
+      },
+      "local": {
+        "credits": 897894,
+        "losses": 14970,
+        "ties": 158820,
+        "wins": 16290
+      },
+      "mix_only": {
+        "credits": 868728,
+        "losses": 16746,
+        "ties": 163608,
+        "wins": 9726
+      },
+      "most_work": {
+        "credits": 854856,
+        "losses": 26268,
+        "ties": 148164,
+        "wins": 15648
+      },
+      "next_use": {
+        "credits": 862896,
+        "losses": 15456,
+        "ties": 165618,
+        "wins": 9006
+      },
+      "partner_deadline": {
+        "credits": 834468,
+        "losses": 73872,
+        "ties": 80220,
+        "wins": 35988
+      },
+      "partner_work": {
+        "credits": 840852,
+        "losses": 40908,
+        "ties": 127896,
+        "wins": 21276
+      },
+      "restricted": {
+        "credits": 888690,
+        "ties": 190080
+      }
+    },
+    "modeled": {
+      "clean0": {
+        "credits": 1971568,
+        "losses": 271232,
+        "ties": 90884,
+        "wins": 65564
+      },
+      "clean1": {
+        "credits": 1971568,
+        "losses": 271232,
+        "ties": 90884,
+        "wins": 65564
+      },
+      "clean2": {
+        "credits": 1971568,
+        "losses": 271232,
+        "ties": 90884,
+        "wins": 65564
+      },
+      "informed": {
+        "credits": 2414520,
+        "losses": 10812,
+        "ties": 406440,
+        "wins": 10428
+      },
+      "local": {
+        "credits": 2400102,
+        "losses": 30924,
+        "ties": 378978,
+        "wins": 17778
+      },
+      "mix_only": {
+        "credits": 2400816,
+        "losses": 16746,
+        "ties": 391890,
+        "wins": 19044
+      },
+      "most_work": {
+        "credits": 2382648,
+        "losses": 30540,
+        "ties": 372198,
+        "wins": 24942
+      },
+      "next_use": {
+        "credits": 2394984,
+        "losses": 15456,
+        "ties": 393900,
+        "wins": 18324
+      },
+      "partner_deadline": {
+        "credits": 2322480,
+        "losses": 101466,
+        "ties": 281118,
+        "wins": 45096
+      },
+      "partner_work": {
+        "credits": 2359092,
+        "losses": 51972,
+        "ties": 345258,
+        "wins": 30450
+      },
+      "restricted": {
+        "credits": 2409228,
+        "ties": 427680
+      }
+    },
+    "shifted": {
+      "clean0": {
+        "credits": 851820,
+        "losses": 165050,
+        "ties": 21588,
+        "wins": 3442
+      },
+      "clean1": {
+        "credits": 851820,
+        "losses": 165050,
+        "ties": 21588,
+        "wins": 3442
+      },
+      "clean2": {
+        "credits": 851820,
+        "losses": 165050,
+        "ties": 21588,
+        "wins": 3442
+      },
+      "informed": {
+        "credits": 1198548,
+        "losses": 4020,
+        "ties": 182928,
+        "wins": 3132
+      },
+      "local": {
+        "credits": 1177848,
+        "losses": 14820,
+        "ties": 172890,
+        "wins": 2370
+      },
+      "mix_only": {
+        "credits": 1218768,
+        "losses": 1410,
+        "ties": 175602,
+        "wins": 13068
+      },
+      "most_work": {
+        "credits": 1211880,
+        "losses": 6504,
+        "ties": 170382,
+        "wins": 13194
+      },
+      "next_use": {
+        "credits": 1220904,
+        "losses": 72,
+        "ties": 176790,
+        "wins": 13218
+      },
+      "partner_deadline": {
+        "credits": 1194324,
+        "losses": 20496,
+        "ties": 152142,
+        "wins": 17442
+      },
+      "partner_work": {
+        "credits": 1197600,
+        "losses": 14544,
+        "ties": 162810,
+        "wins": 12726
+      },
+      "restricted": {
+        "credits": 1199034,
+        "ties": 190080
+      }
+    },
+    "unchanged": {
+      "clean0": {
+        "credits": 241888,
+        "losses": 43996,
+        "ties": 3524
+      },
+      "clean1": {
+        "credits": 241888,
+        "losses": 43996,
+        "ties": 3524
+      },
+      "clean2": {
+        "credits": 241888,
+        "losses": 43996,
+        "ties": 3524
+      },
+      "informed": {
+        "credits": 365820,
+        "losses": 810,
+        "ties": 46170,
+        "wins": 540
+      },
+      "local": {
+        "credits": 362346,
+        "losses": 4314,
+        "ties": 42558,
+        "wins": 648
+      },
+      "mix_only": {
+        "credits": 368640,
+        "ties": 45444,
+        "wins": 2076
+      },
+      "most_work": {
+        "credits": 368640,
+        "ties": 45444,
+        "wins": 2076
+      },
+      "next_use": {
+        "credits": 368640,
+        "ties": 45444,
+        "wins": 2076
+      },
+      "partner_deadline": {
+        "credits": 368640,
+        "ties": 45444,
+        "wins": 2076
+      },
+      "partner_work": {
+        "credits": 368640,
+        "ties": 45444,
+        "wins": 2076
+      },
+      "restricted": {
+        "credits": 366108,
+        "ties": 47520
+      }
+    }
+  }
+}

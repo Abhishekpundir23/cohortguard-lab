@@ -1,0 +1,34 @@
+{
+  "date_utc": "2026-12-28",
+  "base_commit": "9e165f6dc62eea0d4aa063f710f24c388e2118f0",
+  "plan_commit": "8795bb286d3a16f80c86f4f6fe36e8b616a48953",
+  "implementation": "ce30817661c216dafc505f6ae78a3cf5f9097cfc",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "image_source": "Same pinned local linux/arm64 image as evidence/eviction/environment.json",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "screen": "python3 -B -m scripts.ring_screen FRESH_OUTPUT/grid",
+    "fixture_in_container": "sh -c 'python -B -m scripts.ring_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "second_screen_in_container": "sh -c 'python -B -c \"import sys, sqlite3; print(sys.version, sqlite3.sqlite_version)\" && python -B -m scripts.ring_screen /out/grid'",
+    "replay": "python3 -B -m scripts.ring_replay EXTRACTED/run-001",
+    "recount": "python3 -B evidence/ring/check_rows.py",
+    "sensitivity": "python3 -B evidence/ring/sensitivity.py",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "lint": "ruff check --no-cache scripts/ring*.py tests/test_ring.py evidence/ring/*.py"
+  },
+  "runs": [
+    "Replace REPO and FRESH_OUTPUT by absolute paths. Append one container command to the template per fresh output mount. Host commands run at checkout root.",
+    "The plan was committed locally before inspecting scores. A host grid selected the single diagnostic. Its static recipe is in scripts/ring_fixture.py. check_rows.py verifies that selection from the raw scores.",
+    "One Linux 4 MiB batch. All 156 cases completed with no replacements. Each case uses three logical caches and a separate SQLite database in one CPython process. The cgroup observations cover only that batch. All deadlines and withdrawals use a logical clock.",
+    "Host development used 1 KiB payloads. Host suite of 238 tests included 18 platform skips. The full Linux suite passed all 238. The Linux grid repeated the host results and has no additional weight.",
+    "All measured code matches SHA256SUMS except for a comment correction in scripts/ring_policy.py after the first grid and 4 MiB batch. To reconstruct the original, replace 'A hypothetical extra slot with no home' by 'A third, hypothetical home-free slot'. The Linux repeat used the corrected comment. Both length summaries and uncompressed grid rows matched exactly.",
+    "The sensitivity analysis is exploratory. All queues receive equal weight, so the length-four grid has more influence. Nothing was refit on later events."
+  ],
+  "initial_policy_sha256": "1469c062207badbcf46b30c38dfa4d469c91868e3cd0c061d02b534d5fc5e52f",
+  "uncompressed_rows_sha256": "e094dd5dd5398db963af64669e4374d23181c1a6c0da9cd2d51b93d1b94a9a19"
+}

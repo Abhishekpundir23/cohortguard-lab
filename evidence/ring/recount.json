@@ -1,0 +1,76 @@
+{
+  "by_length": {
+    "3": {
+      "both_strict_switch": 990,
+      "disjoint_optima": 1320,
+      "informed_shifted_max": 494346,
+      "informed_shifted_min": 486288,
+      "modeled": {
+        "informed": 1037532,
+        "losses": 3780,
+        "restricted": 1036038,
+        "ties": 199338,
+        "wins": 4242
+      },
+      "pairs": 11520,
+      "restricted_shifted_max": 493698,
+      "restricted_shifted_min": 490500,
+      "shifted": {
+        "informed": 493644,
+        "losses": 498,
+        "restricted": 493164,
+        "ties": 90876,
+        "wins": 786
+      }
+    },
+    "4": {
+      "both_strict_switch": 3600,
+      "disjoint_optima": 4476,
+      "informed_shifted_max": 1199832,
+      "informed_shifted_min": 1185060,
+      "modeled": {
+        "informed": 2414520,
+        "losses": 10812,
+        "restricted": 2409228,
+        "ties": 406440,
+        "wins": 10428
+      },
+      "pairs": 23760,
+      "restricted_shifted_max": 1199790,
+      "restricted_shifted_min": 1190226,
+      "shifted": {
+        "informed": 1198548,
+        "losses": 4020,
+        "restricted": 1199034,
+        "ties": 182928,
+        "wins": 3132
+      }
+    }
+  },
+  "diagnostics": {
+    "cases": 156,
+    "credited": 745
+  },
+  "selected": {
+    "focus_deadline": 30,
+    "gain": 2,
+    "jobs": [
+      [
+        "A",
+        1,
+        31
+      ],
+      [
+        "B",
+        2,
+        31
+      ],
+      [
+        "E",
+        1,
+        36
+      ]
+    ],
+    "strict": true
+  }
+}

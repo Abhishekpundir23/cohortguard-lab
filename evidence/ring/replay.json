@@ -1,0 +1,80 @@
+{
+  "cases": 156,
+  "credited": 745,
+  "matched_prefix": {
+    "slots": [
+      {
+        "age": 23.0,
+        "cache": [
+          "A"
+        ],
+        "origins": 2,
+        "other_pending": 1,
+        "reads": 3
+      },
+      {
+        "age": 16.0,
+        "cache": [
+          "B"
+        ],
+        "origins": 2,
+        "other_pending": 1,
+        "reads": 3
+      },
+      {
+        "age": 9.0,
+        "cache": [
+          "E"
+        ],
+        "origins": 2,
+        "other_pending": 1,
+        "reads": 3
+      }
+    ],
+    "sources": {
+      "A": {
+        "bytes_used": 284,
+        "last_read": 21.0,
+        "reads": 3,
+        "releases_used": 1,
+        "workers": 2
+      },
+      "B": {
+        "bytes_used": 284,
+        "last_read": 22.0,
+        "reads": 3,
+        "releases_used": 1,
+        "workers": 2
+      },
+      "C": {
+        "bytes_used": 0,
+        "last_read": null,
+        "reads": 0,
+        "releases_used": 0,
+        "workers": 0
+      },
+      "E": {
+        "bytes_used": 284,
+        "last_read": 23.0,
+        "reads": 3,
+        "releases_used": 1,
+        "workers": 2
+      }
+    },
+    "tick": 24
+  },
+  "offered": 1092,
+  "repair_credited": 0,
+  "repair_stored": 24,
+  "repairs": 24,
+  "state_kib": 4096,
+  "status": "ok",
+  "stored": 978,
+  "timing": {
+    "late": 233,
+    "on_time": 745,
+    "read_revoked": 2,
+    "required_revoked": 22,
+    "withdrawn": 90
+  }
+}
