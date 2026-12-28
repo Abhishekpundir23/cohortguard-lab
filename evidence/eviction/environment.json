@@ -1,0 +1,29 @@
+{
+  "date_utc": "2026-12-28",
+  "base_commit": "f23aecf73555f4bf8e18d8abe3fdf92d35a6f420",
+  "implementation": "7e39d11652f3b60817648e8ed97ccb90d7bae178",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "image_source": "Same pinned local linux/arm64 image as evidence/wall-clock-matrix/environment.json",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "screen": "python3 -B -m scripts.eviction_screen FRESH_OUTPUT/screen",
+    "fixture_in_container": "sh -c 'python -B -m scripts.eviction_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "second_screen_in_container": "sh -c 'python -B -c \"import sys, sqlite3; print(sys.version, sqlite3.sqlite_version)\" && python -B -m scripts.eviction_screen /out/screen'",
+    "replay": "python3 -B -m scripts.eviction_replay EXTRACTED/run-001",
+    "recount": "python3 -B evidence/eviction/check_rows.py",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "lint": "ruff check --no-cache scripts/eviction*.py tests/test_eviction.py evidence/eviction/check_rows.py"
+  },
+  "runs": [
+    "Use absolute paths for REPO and FRESH_OUTPUT. Append just one in-container command to the template per fresh mount. Run host commands at checkout root.",
+    "One 4 MiB batch, 208/208 completed on the first run. No replacements. All fixed actions in this batch are diagnostics, with two logical slots in one CPython process. The CPU and memory counters describe the entire batch.",
+    "Host development checks used 1 KiB ledgers. The full host suite ran 228 tests including 18 platform skips. The Linux suite passed all 228 tests.",
+    "The host and Linux grid results have identical summary.json and decompressed rows.jsonl.gz bytes. The repeat has no additional weight."
+  ],
+  "uncompressed_rows_sha256": "9b5a34f2b3b330ddf2b104b0b02cc1d46f6d3257eea3eaeee1d9b96eed4809fd"
+}

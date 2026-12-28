@@ -1,0 +1,52 @@
+{
+  "cases": 208,
+  "credited": 836,
+  "families": {
+    "reset": {
+      "cases": 104,
+      "credited": 496,
+      "offered": 624,
+      "repair_credited": 6,
+      "repair_stored": 16,
+      "repairs": 16,
+      "stored": 548,
+      "timing": {
+        "late": 52,
+        "on_time": 496,
+        "read_revoked": 2,
+        "required_revoked": 14,
+        "withdrawn": 60
+      }
+    },
+    "share": {
+      "cases": 104,
+      "credited": 340,
+      "offered": 520,
+      "repair_credited": 0,
+      "repair_stored": 16,
+      "repairs": 16,
+      "stored": 468,
+      "timing": {
+        "late": 128,
+        "on_time": 340,
+        "read_revoked": 2,
+        "required_revoked": 14,
+        "withdrawn": 36
+      }
+    }
+  },
+  "offered": 1144,
+  "repair_credited": 6,
+  "repair_stored": 32,
+  "repairs": 32,
+  "state_kib": 4096,
+  "status": "ok",
+  "stored": 1016,
+  "timing": {
+    "late": 180,
+    "on_time": 836,
+    "read_revoked": 4,
+    "required_revoked": 28,
+    "withdrawn": 96
+  }
+}

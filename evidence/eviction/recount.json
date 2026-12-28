@@ -1,0 +1,46 @@
+{
+  "by_length": {
+    "2": {
+      "both_strict_switch": 176,
+      "disjoint_optima": 176,
+      "modeled": {
+        "informed": 38554,
+        "losses": 254,
+        "restricted": 38324,
+        "ties": 9716,
+        "wins": 398
+      },
+      "pairs": 576,
+      "shifted": {
+        "informed": 18661,
+        "losses": 63,
+        "restricted": 18505,
+        "ties": 4369,
+        "wins": 176
+      }
+    },
+    "3": {
+      "both_strict_switch": 3350,
+      "disjoint_optima": 3556,
+      "modeled": {
+        "informed": 818018,
+        "losses": 6612,
+        "restricted": 812834,
+        "ties": 194804,
+        "wins": 5944
+      },
+      "pairs": 11520,
+      "shifted": {
+        "informed": 392297,
+        "losses": 1779,
+        "restricted": 391949,
+        "ties": 88197,
+        "wins": 2184
+      }
+    }
+  },
+  "diagnostics": {
+    "cases": 208,
+    "credited": 836
+  }
+}
