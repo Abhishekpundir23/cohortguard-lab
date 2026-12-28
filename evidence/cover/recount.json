@@ -1,0 +1,182 @@
+{
+  "diagnostics": {
+    "cases": 144,
+    "timely": 1130
+  },
+  "queues": 1024,
+  "selected": {
+    "drift": {
+      "change": [
+        "C",
+        34
+      ],
+      "fallback": false,
+      "history": 1,
+      "index": 80
+    },
+    "gain": {
+      "change": [
+        "B",
+        25
+      ],
+      "fallback": false,
+      "history": 0,
+      "index": 63
+    },
+    "swap": {
+      "change": [
+        "C",
+        31
+      ],
+      "fallback": true,
+      "history": 0,
+      "index": 0
+    }
+  },
+  "totals": {
+    "nominal": {
+      "common": {
+        "added": 36,
+        "changed_placements": 18,
+        "equal_count_swaps": 0,
+        "lost": 0,
+        "timely": 1332444,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18160
+      },
+      "counts": {
+        "added": 258,
+        "changed_placements": 44,
+        "equal_count_swaps": 0,
+        "lost": 0,
+        "timely": 1332666,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18160
+      },
+      "cover": {
+        "added": 258,
+        "changed_placements": 44,
+        "equal_count_swaps": 0,
+        "lost": 0,
+        "timely": 1332666,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18160
+      },
+      "most_work": {
+        "added": 9435,
+        "changed_placements": 826,
+        "equal_count_swaps": 0,
+        "lost": 10433,
+        "timely": 1331410,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18160
+      },
+      "next_use": {
+        "added": 0,
+        "changed_placements": 0,
+        "equal_count_swaps": 0,
+        "lost": 0,
+        "timely": 1332408,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18160
+      },
+      "ring": {
+        "added": 14294,
+        "changed_placements": 1029,
+        "equal_count_swaps": 163,
+        "lost": 23329,
+        "timely": 1323373,
+        "unchanged_added": 0,
+        "unchanged_lost": 133,
+        "unchanged_timely": 18027
+      },
+      "total": {
+        "added": 10243,
+        "changed_placements": 708,
+        "equal_count_swaps": 5,
+        "lost": 5874,
+        "timely": 1336777,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18160
+      }
+    },
+    "slower": {
+      "common": {
+        "added": 56,
+        "changed_placements": 18,
+        "equal_count_swaps": 0,
+        "lost": 46,
+        "timely": 1242558,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17196
+      },
+      "counts": {
+        "added": 301,
+        "changed_placements": 44,
+        "equal_count_swaps": 0,
+        "lost": 68,
+        "timely": 1242781,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17196
+      },
+      "cover": {
+        "added": 301,
+        "changed_placements": 44,
+        "equal_count_swaps": 0,
+        "lost": 68,
+        "timely": 1242781,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17196
+      },
+      "most_work": {
+        "added": 10048,
+        "changed_placements": 826,
+        "equal_count_swaps": 0,
+        "lost": 12365,
+        "timely": 1240231,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17196
+      },
+      "next_use": {
+        "added": 0,
+        "changed_placements": 0,
+        "equal_count_swaps": 0,
+        "lost": 0,
+        "timely": 1242548,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17196
+      },
+      "ring": {
+        "added": 14190,
+        "changed_placements": 1029,
+        "equal_count_swaps": 334,
+        "lost": 48390,
+        "timely": 1208348,
+        "unchanged_added": 0,
+        "unchanged_lost": 563,
+        "unchanged_timely": 16633
+      },
+      "total": {
+        "added": 9825,
+        "changed_placements": 708,
+        "equal_count_swaps": 31,
+        "lost": 9948,
+        "timely": 1242425,
+        "unchanged_added": 0,
+        "unchanged_lost": 41,
+        "unchanged_timely": 17155
+      }
+    }
+  }
+}

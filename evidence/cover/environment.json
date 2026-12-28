@@ -1,0 +1,33 @@
+{
+  "date_utc": "2026-12-28",
+  "base_commit": "d122323105c251502cd539314c64c8ca4bef1f8e",
+  "plan_commit": "918963e326083b325211b0c289031d8c2d986f6d",
+  "implementation": "82f20a4ecb2b73c502b9433e0c84f102448cc686",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "image_source": "Same pinned local linux/arm64 image as evidence/ring/environment.json",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "generate_queues": "python3 -B -m scripts.cover_queues > FRESH_OUTPUT/queues.jsonl",
+    "screen": "python3 -B -m scripts.cover_screen FRESH_OUTPUT/grid",
+    "fixture_in_container": "sh -c 'python -B -m scripts.cover_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "second_screen_in_container": "sh -c 'python -B -c \"import sys, sqlite3; print(sys.version, sqlite3.sqlite_version)\" && python -B -m scripts.cover_queues > /out/queues.jsonl && python -B -m scripts.cover_screen /out/grid'",
+    "replay": "python3 -B -m scripts.cover_replay EXTRACTED/run-001",
+    "recount": "python3 -B evidence/cover/check_rows.py",
+    "eligibility": "python3 -B evidence/cover/eligibility.py",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "lint": "ruff check --no-cache scripts/cover*.py tests/test_cover.py evidence/cover/*.py"
+  },
+  "runs": [
+    "Replace REPO and FRESH_OUTPUT by absolute paths. Append one in-container command to the template per fresh mount. Host commands run at checkout root.",
+    "Local plan commit includes exact queues before inspecting any new scores. Host grid selected the diagnostic using the frozen rules. No nominal count-only counterexample qualified. The registered fallback was used. check_rows.py binds every row to the queue file and independently verifies all choices and examples.",
+    "One Linux batch at 4096 KiB per payload. All 144 completed with no replacements. One process hosted three logical caches. Each case has a separate ledger. Event and deadline times are logical. Whole-batch cgroup counters do not measure per-action speed.",
+    "Host development used 1 KiB payloads. The 249-test host run had 18 platform skips. Linux passed all 249. The Linux screen repeated the host results with identical input queues, summary and uncompressed score rows. No extra weight for repeated checks.",
+    "eligibility.py is a post-hoc analysis of frozen actions, including alternatives rejected on other events. No decisions were retuned."
+  ],
+  "uncompressed_rows_sha256": "6538b4ff30149b7ca21dbfd977530c900c061d9c2d21f0bbe52775a6a90313eb"
+}

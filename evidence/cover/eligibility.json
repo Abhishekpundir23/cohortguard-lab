@@ -1,0 +1,13 @@
+{
+  "alternatives": 10240,
+  "any_equal_count_swap": 2109,
+  "changed_to_restart": 0,
+  "count_eligible": 102,
+  "decisions": 2048,
+  "different_count_choice": 0,
+  "different_eligibility": 0,
+  "extra_in_both_profiles": 210,
+  "id_eligible": 102,
+  "slower_losses_new_to_reference": 3,
+  "slower_losses_timely_for_both_nominally": 65
+}

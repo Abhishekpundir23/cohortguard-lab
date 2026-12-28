@@ -1,0 +1,250 @@
+{
+  "queues": 1024,
+  "selected": {
+    "drift": {
+      "change": [
+        "C",
+        34
+      ],
+      "fallback": false,
+      "history": 1,
+      "index": 80
+    },
+    "gain": {
+      "change": [
+        "B",
+        25
+      ],
+      "fallback": false,
+      "history": 0,
+      "index": 63
+    },
+    "swap": {
+      "change": [
+        "C",
+        31
+      ],
+      "fallback": true,
+      "history": 0,
+      "index": 0
+    }
+  },
+  "timelines": 12288,
+  "totals": {
+    "nominal": {
+      "common": {
+        "added": 36,
+        "added_events": 30,
+        "changed": 18,
+        "decisions": 2048,
+        "decisions_with_loss": 0,
+        "equal_count_swaps": 0,
+        "lost": 0,
+        "lost_events": 0,
+        "strict_opportunities": 10,
+        "timely": 1332444,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18160
+      },
+      "counts": {
+        "added": 258,
+        "added_events": 153,
+        "changed": 44,
+        "decisions": 2048,
+        "decisions_with_loss": 0,
+        "equal_count_swaps": 0,
+        "lost": 0,
+        "lost_events": 0,
+        "strict_opportunities": 44,
+        "timely": 1332666,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18160
+      },
+      "cover": {
+        "added": 258,
+        "added_events": 153,
+        "changed": 44,
+        "decisions": 2048,
+        "decisions_with_loss": 0,
+        "equal_count_swaps": 0,
+        "lost": 0,
+        "lost_events": 0,
+        "strict_opportunities": 44,
+        "timely": 1332666,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18160
+      },
+      "most_work": {
+        "added": 9435,
+        "added_events": 5093,
+        "changed": 826,
+        "decisions": 2048,
+        "decisions_with_loss": 799,
+        "equal_count_swaps": 0,
+        "lost": 10433,
+        "lost_events": 5746,
+        "strict_opportunities": 11,
+        "timely": 1331410,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18160
+      },
+      "next_use": {
+        "added": 0,
+        "added_events": 0,
+        "changed": 0,
+        "decisions": 2048,
+        "decisions_with_loss": 0,
+        "equal_count_swaps": 0,
+        "lost": 0,
+        "lost_events": 0,
+        "strict_opportunities": 0,
+        "timely": 1332408,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18160
+      },
+      "ring": {
+        "added": 14294,
+        "added_events": 7100,
+        "changed": 1029,
+        "decisions": 2048,
+        "decisions_with_loss": 999,
+        "equal_count_swaps": 163,
+        "lost": 23329,
+        "lost_events": 16933,
+        "strict_opportunities": 30,
+        "timely": 1323373,
+        "unchanged_added": 0,
+        "unchanged_lost": 133,
+        "unchanged_timely": 18027
+      },
+      "total": {
+        "added": 10243,
+        "added_events": 4621,
+        "changed": 708,
+        "decisions": 2048,
+        "decisions_with_loss": 665,
+        "equal_count_swaps": 5,
+        "lost": 5874,
+        "lost_events": 3831,
+        "strict_opportunities": 43,
+        "timely": 1336777,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 18160
+      }
+    },
+    "slower": {
+      "common": {
+        "added": 56,
+        "added_events": 37,
+        "changed": 18,
+        "decisions": 2048,
+        "decisions_with_loss": 10,
+        "equal_count_swaps": 0,
+        "lost": 46,
+        "lost_events": 35,
+        "strict_opportunities": 5,
+        "timely": 1242558,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17196
+      },
+      "counts": {
+        "added": 301,
+        "added_events": 164,
+        "changed": 44,
+        "decisions": 2048,
+        "decisions_with_loss": 18,
+        "equal_count_swaps": 0,
+        "lost": 68,
+        "lost_events": 51,
+        "strict_opportunities": 25,
+        "timely": 1242781,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17196
+      },
+      "cover": {
+        "added": 301,
+        "added_events": 164,
+        "changed": 44,
+        "decisions": 2048,
+        "decisions_with_loss": 18,
+        "equal_count_swaps": 0,
+        "lost": 68,
+        "lost_events": 51,
+        "strict_opportunities": 25,
+        "timely": 1242781,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17196
+      },
+      "most_work": {
+        "added": 10048,
+        "added_events": 5566,
+        "changed": 826,
+        "decisions": 2048,
+        "decisions_with_loss": 799,
+        "equal_count_swaps": 0,
+        "lost": 12365,
+        "lost_events": 6383,
+        "strict_opportunities": 14,
+        "timely": 1240231,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17196
+      },
+      "next_use": {
+        "added": 0,
+        "added_events": 0,
+        "changed": 0,
+        "decisions": 2048,
+        "decisions_with_loss": 0,
+        "equal_count_swaps": 0,
+        "lost": 0,
+        "lost_events": 0,
+        "strict_opportunities": 0,
+        "timely": 1242548,
+        "unchanged_added": 0,
+        "unchanged_lost": 0,
+        "unchanged_timely": 17196
+      },
+      "ring": {
+        "added": 14190,
+        "added_events": 7441,
+        "changed": 1029,
+        "decisions": 2048,
+        "decisions_with_loss": 1009,
+        "equal_count_swaps": 334,
+        "lost": 48390,
+        "lost_events": 29213,
+        "strict_opportunities": 20,
+        "timely": 1208348,
+        "unchanged_added": 0,
+        "unchanged_lost": 563,
+        "unchanged_timely": 16633
+      },
+      "total": {
+        "added": 9825,
+        "added_events": 4599,
+        "changed": 708,
+        "decisions": 2048,
+        "decisions_with_loss": 680,
+        "equal_count_swaps": 31,
+        "lost": 9948,
+        "lost_events": 6231,
+        "strict_opportunities": 27,
+        "timely": 1242425,
+        "unchanged_added": 0,
+        "unchanged_lost": 41,
+        "unchanged_timely": 17155
+      }
+    }
+  },
+  "windows": 103652
+}
