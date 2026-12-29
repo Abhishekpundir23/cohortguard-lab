@@ -1,0 +1,88 @@
+{
+  "exploratory_reserve_vs_priced": {
+    "changed_order": {
+      "displaced": 4,
+      "gained_strict": 1,
+      "lost_strict": 4,
+      "pairs": 2,
+      "rescued": 0,
+      "strict_set_changed": 2
+    },
+    "same_order": {
+      "displaced": 0,
+      "gained_strict": 0,
+      "lost_strict": 0,
+      "pairs": 38,
+      "rescued": 0,
+      "strict_set_changed": 0
+    }
+  },
+  "measured": 200,
+  "p90_relative_deviation": {
+    "changed": 0.7197719903825955,
+    "unchanged": 0.1252362615690942
+  },
+  "policies": {
+    "anchor": {
+      "denied": 17,
+      "missed_protected": 0,
+      "protected": 155,
+      "recovered": 17,
+      "stored": 239,
+      "strict": 172,
+      "strict_recoveries": 2,
+      "successes_straddling_trigger": 10,
+      "timely": 214,
+      "timely_excluded_by_trigger": 42
+    },
+    "first": {
+      "denied": 9,
+      "missed_protected": 3,
+      "protected": 155,
+      "recovered": 9,
+      "stored": 239,
+      "strict": 167,
+      "strict_recoveries": 1,
+      "successes_straddling_trigger": 11,
+      "timely": 216,
+      "timely_excluded_by_trigger": 49
+    },
+    "moore": {
+      "denied": 13,
+      "missed_protected": 0,
+      "protected": 155,
+      "recovered": 13,
+      "stored": 240,
+      "strict": 170,
+      "strict_recoveries": 0,
+      "successes_straddling_trigger": 10,
+      "timely": 216,
+      "timely_excluded_by_trigger": 46
+    },
+    "priced": {
+      "denied": 14,
+      "missed_protected": 0,
+      "protected": 155,
+      "recovered": 14,
+      "stored": 240,
+      "strict": 170,
+      "strict_recoveries": 0,
+      "successes_straddling_trigger": 10,
+      "timely": 216,
+      "timely_excluded_by_trigger": 46
+    },
+    "reserve": {
+      "denied": 15,
+      "missed_protected": 4,
+      "protected": 155,
+      "recovered": 15,
+      "stored": 239,
+      "strict": 167,
+      "strict_recoveries": 1,
+      "successes_straddling_trigger": 10,
+      "timely": 210,
+      "timely_excluded_by_trigger": 43
+    }
+  },
+  "verified": 205
+}

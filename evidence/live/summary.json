@@ -1,0 +1,3210 @@
+{
+  "by_burst": {
+    "0": {
+      "excluded": [],
+      "policies": {
+        "anchor": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 0,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 60861125,
+            "median": 40740333,
+            "min": 40104792,
+            "p90": 60861125
+          },
+          "label2": 10,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "promised": 30,
+          "protected": 30,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.5094787271375518,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "stored": 30,
+          "strict": 30,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        },
+        "first": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 0,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 46086459,
+            "median": 40766209,
+            "min": 39424125,
+            "p90": 46086459
+          },
+          "label2": 10,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "promised": 30,
+          "protected": 30,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.1634278527100717,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "stored": 30,
+          "strict": 30,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        },
+        "moore": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 0,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 46700583,
+            "median": 41275125,
+            "min": 40508917,
+            "p90": 46700583
+          },
+          "label2": 10,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "promised": 30,
+          "protected": 30,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.15000962444087088,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "stored": 30,
+          "strict": 30,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        },
+        "priced": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 0,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 46555375,
+            "median": 40901292,
+            "min": 39714000,
+            "p90": 46555375
+          },
+          "label2": 10,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "promised": 30,
+          "protected": 30,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.1672654986057653,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "stored": 30,
+          "strict": 30,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        },
+        "reserve": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 0,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 44212542,
+            "median": 41391375,
+            "min": 40197250,
+            "p90": 44212542
+          },
+          "label2": 10,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "promised": 30,
+          "protected": 30,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.0970079394559857,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "stored": 30,
+          "strict": 30,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        }
+      },
+      "promised": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reserve_minus_control": {
+        "anchor": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 2045333,
+            "median": 92458,
+            "min": -20462708,
+            "p90": 2045333
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "first": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 1386666,
+            "median": 296501,
+            "min": -1873917,
+            "p90": 1386666
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "moore": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 882458,
+            "median": -845667,
+            "min": -2488041,
+            "p90": 882458
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "priced": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 2438875,
+            "median": 452084,
+            "min": -4368542,
+            "p90": 2438875
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        }
+      }
+    },
+    "1": {
+      "excluded": [
+        2,
+        5
+      ],
+      "policies": {
+        "anchor": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 5,
+          "choices": 40,
+          "crossed": 0,
+          "denied": 10,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 357185333,
+            "median": 348089584,
+            "min": 347568459,
+            "p90": 357185333
+          },
+          "label2": 0,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 5,
+            "max": 5699917,
+            "median": 5490750,
+            "min": 4804917,
+            "p90": 5699917
+          },
+          "read_denied": 0,
+          "recovered": 10,
+          "relative_spread": 0.027627583363712484,
+          "retried": 10,
+          "return_lag_ns": {
+            "count": 5,
+            "max": 5698875,
+            "median": 5489541,
+            "min": 4803875,
+            "p90": 5698875
+          },
+          "stored": 30,
+          "strict": 20,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 20
+        },
+        "first": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 5,
+          "choices": 36,
+          "crossed": 0,
+          "denied": 6,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 358693167,
+            "median": 352530042,
+            "min": 52290916,
+            "p90": 358693167
+          },
+          "label2": 0,
+          "missed_protected": 2,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 5,
+            "max": 86750167,
+            "median": 6856167,
+            "min": 4651625,
+            "p90": 86750167
+          },
+          "read_denied": 0,
+          "recovered": 6,
+          "relative_spread": 0.8691521700156266,
+          "retried": 6,
+          "return_lag_ns": {
+            "count": 5,
+            "max": 86747833,
+            "median": 6854750,
+            "min": 4650208,
+            "p90": 86747833
+          },
+          "stored": 30,
+          "strict": 18,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 20
+        },
+        "moore": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 5,
+          "choices": 38,
+          "crossed": 0,
+          "denied": 8,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 372424959,
+            "median": 348610750,
+            "min": 51270833,
+            "p90": 372424959
+          },
+          "label2": 0,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 5,
+            "max": 39222250,
+            "median": 5654750,
+            "min": 4701333,
+            "p90": 39222250
+          },
+          "read_denied": 0,
+          "recovered": 8,
+          "relative_spread": 0.921239881443702,
+          "retried": 8,
+          "return_lag_ns": {
+            "count": 5,
+            "max": 39221291,
+            "median": 5652333,
+            "min": 4700208,
+            "p90": 39221291
+          },
+          "stored": 30,
+          "strict": 20,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 22
+        },
+        "priced": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 5,
+          "choices": 38,
+          "crossed": 0,
+          "denied": 8,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 462908542,
+            "median": 350670083,
+            "min": 51490042,
+            "p90": 462908542
+          },
+          "label2": 0,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 5,
+            "max": 39450042,
+            "median": 6209208,
+            "min": 5129459,
+            "p90": 39450042
+          },
+          "read_denied": 0,
+          "recovered": 8,
+          "relative_spread": 1.173235242882125,
+          "retried": 8,
+          "return_lag_ns": {
+            "count": 5,
+            "max": 39448334,
+            "median": 6207375,
+            "min": 5128292,
+            "p90": 39448334
+          },
+          "stored": 30,
+          "strict": 20,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 22
+        },
+        "reserve": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 5,
+          "choices": 38,
+          "crossed": 0,
+          "denied": 8,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 466622251,
+            "median": 349995042,
+            "min": 54966417,
+            "p90": 466622251
+          },
+          "label2": 0,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 5,
+            "max": 42912583,
+            "median": 5392917,
+            "min": 5088625,
+            "p90": 42912583
+          },
+          "read_denied": 0,
+          "recovered": 8,
+          "relative_spread": 1.1761761870901017,
+          "retried": 8,
+          "return_lag_ns": {
+            "count": 5,
+            "max": 42909333,
+            "median": 5391834,
+            "min": 5087625,
+            "p90": 42909333
+          },
+          "stored": 30,
+          "strict": 20,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 22
+        }
+      },
+      "promised": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "reserve_minus_control": {
+        "anchor": {
+          "changed_orders": 1,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 118532667,
+            "median": -504542,
+            "min": -302218916,
+            "p90": 118532667
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "first": {
+          "changed_orders": 1,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 367833459,
+            "median": -1023834,
+            "min": -11629250,
+            "p90": 367833459
+          },
+          "gained_strict": 2,
+          "lost_strict": 0,
+          "missed_protected_delta": -2,
+          "pairs": 5,
+          "rescued": 2,
+          "rescued_ids": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "strict_delta": 2
+        },
+        "moore": {
+          "changed_orders": 2,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 295793084,
+            "median": 3291208,
+            "min": -317458542,
+            "p90": 295793084
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "priced": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 4581875,
+            "median": 3476375,
+            "min": -6027084,
+            "p90": 4581875
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        }
+      }
+    },
+    "10": {
+      "excluded": [
+        1,
+        4
+      ],
+      "policies": {
+        "anchor": {
+          "canceled": 1,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 1,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 135290459,
+            "median": 68227333,
+            "min": 49105167,
+            "p90": 135290459
+          },
+          "label2": 5,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 6,
+          "promised": 25,
+          "protected": 15,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 86401209,
+            "median": 45304812.5,
+            "min": 7442709,
+            "p90": 63394541
+          },
+          "read_denied": 0,
+          "recovered": 1,
+          "relative_spread": 1.263207694194935,
+          "retried": 1,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 86399209,
+            "median": 45303770.5,
+            "min": 7441625,
+            "p90": 63393291
+          },
+          "stored": 29,
+          "strict": 16,
+          "strict_recoveries": 1,
+          "switches": 0,
+          "timely": 24
+        },
+        "first": {
+          "canceled": 1,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 1,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 136992458,
+            "median": 67554250,
+            "min": 66155083,
+            "p90": 136992458
+          },
+          "label2": 5,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 6,
+          "promised": 25,
+          "protected": 15,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 90593000,
+            "median": 59022645.5,
+            "min": 7551916,
+            "p90": 83695500
+          },
+          "read_denied": 0,
+          "recovered": 1,
+          "relative_spread": 1.048599829026301,
+          "retried": 1,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 90589875,
+            "median": 59021395.5,
+            "min": 7550833,
+            "p90": 83694125
+          },
+          "stored": 29,
+          "strict": 16,
+          "strict_recoveries": 1,
+          "switches": 0,
+          "timely": 24
+        },
+        "moore": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 100007625,
+            "median": 67181334,
+            "min": 49264666,
+            "p90": 100007625
+          },
+          "label2": 5,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 25,
+          "protected": 15,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 87116500,
+            "median": 52529104.5,
+            "min": 25223708,
+            "p90": 75962708
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.7553133583206312,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 87114625,
+            "median": 52527854.5,
+            "min": 25222666,
+            "p90": 75961000
+          },
+          "stored": 30,
+          "strict": 15,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 25
+        },
+        "priced": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 70872917,
+            "median": 67876625,
+            "min": 49015000,
+            "p90": 70872917
+          },
+          "label2": 5,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 25,
+          "protected": 15,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 63023709,
+            "median": 46603812.5,
+            "min": 24975084,
+            "p90": 62989375
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.3220242167314595,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 63022709,
+            "median": 46602937.5,
+            "min": 24974292,
+            "p90": 62985416
+          },
+          "stored": 30,
+          "strict": 15,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 25
+        },
+        "reserve": {
+          "canceled": 1,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 1,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 167427750,
+            "median": 67187417,
+            "min": 66425125,
+            "p90": 167427750
+          },
+          "label2": 5,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 6,
+          "promised": 25,
+          "protected": 15,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 60205292,
+            "median": 43406833.5,
+            "min": 9449375,
+            "p90": 59579084
+          },
+          "read_denied": 0,
+          "recovered": 1,
+          "relative_spread": 1.503296740816811,
+          "retried": 1,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 60204417,
+            "median": 43405958.5,
+            "min": 9447792,
+            "p90": 59577959
+          },
+          "stored": 29,
+          "strict": 16,
+          "strict_recoveries": 1,
+          "switches": 0,
+          "timely": 24
+        }
+      },
+      "promised": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        2,
+        3,
+        5
+      ],
+      "reserve_minus_control": {
+        "anchor": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 32137291,
+            "median": -268791,
+            "min": -3284374,
+            "p90": 32137291
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "first": {
+          "changed_orders": 2,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 60000541,
+            "median": 863751,
+            "min": -70202999,
+            "p90": 60000541
+          },
+          "gained_strict": 1,
+          "lost_strict": 1,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "moore": {
+          "changed_orders": 1,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 67420125,
+            "median": 6083,
+            "min": -2092792,
+            "p90": 67420125
+          },
+          "gained_strict": 1,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 1
+        },
+        "priced": {
+          "changed_orders": 1,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 99894750,
+            "median": -1087166,
+            "min": -4447792,
+            "p90": 99894750
+          },
+          "gained_strict": 1,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 1
+        }
+      }
+    },
+    "2": {
+      "excluded": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "policies": {
+        "anchor": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 31,
+          "crossed": 5,
+          "denied": 1,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 175221875,
+            "median": 68194500,
+            "min": 66614208,
+            "p90": 175221875
+          },
+          "label2": 15,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 6,
+          "promised": 30,
+          "protected": 10,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 69886833,
+            "median": 56287104.0,
+            "min": 42557208,
+            "p90": 63038083
+          },
+          "read_denied": 0,
+          "recovered": 1,
+          "relative_spread": 1.5926162227159082,
+          "retried": 1,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 69882708,
+            "median": 56285416.5,
+            "min": 42555875,
+            "p90": 63036833
+          },
+          "stored": 30,
+          "strict": 16,
+          "strict_recoveries": 1,
+          "switches": 0,
+          "timely": 30
+        },
+        "first": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 6,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 206647917,
+            "median": 68334001,
+            "min": 66804792,
+            "p90": 206647917
+          },
+          "label2": 15,
+          "missed_protected": 1,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 10,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 197804459,
+            "median": 59930375.5,
+            "min": 42762750,
+            "p90": 182568709
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 2.046464760639436,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 197798750,
+            "median": 59929125.5,
+            "min": 42761834,
+            "p90": 182562125
+          },
+          "stored": 30,
+          "strict": 13,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 29
+        },
+        "moore": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 5,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 109018709,
+            "median": 67830875,
+            "min": 49657250,
+            "p90": 109018709
+          },
+          "label2": 15,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 10,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 84969834,
+            "median": 52582583.5,
+            "min": 25614917,
+            "p90": 83224792
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.8751392194188856,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 84968459,
+            "median": 52581687.5,
+            "min": 25613875,
+            "p90": 83223250
+          },
+          "stored": 30,
+          "strict": 15,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        },
+        "priced": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 31,
+          "crossed": 5,
+          "denied": 1,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 614609334,
+            "median": 68322167,
+            "min": 49016750,
+            "p90": 614609334
+          },
+          "label2": 15,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 6,
+          "promised": 30,
+          "protected": 10,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 154400708,
+            "median": 45373021.0,
+            "min": 6877917,
+            "p90": 62944250
+          },
+          "read_denied": 0,
+          "recovered": 1,
+          "relative_spread": 8.278317401729954,
+          "retried": 1,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 154395583,
+            "median": 45371770.5,
+            "min": 6876417,
+            "p90": 62942417
+          },
+          "stored": 30,
+          "strict": 15,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 29
+        },
+        "reserve": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 31,
+          "crossed": 5,
+          "denied": 1,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 198607292,
+            "median": 68565917,
+            "min": 47917042,
+            "p90": 198607292
+          },
+          "label2": 15,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 6,
+          "promised": 30,
+          "protected": 10,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 140877792,
+            "median": 45206583.5,
+            "min": 6978417,
+            "p90": 62400041
+          },
+          "read_denied": 0,
+          "recovered": 1,
+          "relative_spread": 2.197742793989031,
+          "retried": 1,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 140876042,
+            "median": 45205458.0,
+            "min": 6977458,
+            "p90": 62398958
+          },
+          "stored": 30,
+          "strict": 15,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 29
+        }
+      },
+      "promised": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        2,
+        4
+      ],
+      "reserve_minus_control": {
+        "anchor": {
+          "changed_orders": 2,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 127957917,
+            "median": 1744626,
+            "min": -127304833,
+            "p90": 127957917
+          },
+          "gained_strict": 0,
+          "lost_strict": 1,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": -1
+        },
+        "first": {
+          "changed_orders": 1,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 1554042,
+            "median": 171624,
+            "min": -20155958,
+            "p90": 1554042
+          },
+          "gained_strict": 2,
+          "lost_strict": 0,
+          "missed_protected_delta": -1,
+          "pairs": 5,
+          "rescued": 1,
+          "rescued_ids": [
+            [
+              2,
+              4,
+              4
+            ]
+          ],
+          "strict_delta": 2
+        },
+        "moore": {
+          "changed_orders": 1,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 148950042,
+            "median": -2019875,
+            "min": -39075918,
+            "p90": 148950042
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "priced": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 1801876,
+            "median": -1099708,
+            "min": -416002042,
+            "p90": 1801876
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        }
+      }
+    },
+    "3": {
+      "excluded": [
+        1,
+        4
+      ],
+      "policies": {
+        "anchor": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 4,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 73043000,
+            "median": 68763751,
+            "min": 49213292,
+            "p90": 73043000
+          },
+          "label2": 10,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 63798208,
+            "median": 46843083.5,
+            "min": 25164834,
+            "p90": 61287125
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.34654462058068936,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 63792792,
+            "median": 46839458.5,
+            "min": 25164084,
+            "p90": 61286125
+          },
+          "stored": 30,
+          "strict": 20,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        },
+        "first": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 4,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 71651500,
+            "median": 66971292,
+            "min": 66807292,
+            "p90": 71651500
+          },
+          "label2": 10,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 62646125,
+            "median": 53218562.0,
+            "min": 42764750,
+            "p90": 59623042
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.07233260484208667,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 62612708,
+            "median": 53215020.5,
+            "min": 42763750,
+            "p90": 59621875
+          },
+          "stored": 30,
+          "strict": 20,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        },
+        "moore": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 4,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 176867001,
+            "median": 67512125,
+            "min": 66811750,
+            "p90": 176867001
+          },
+          "label2": 10,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 154120626,
+            "median": 59292395.5,
+            "min": 42761750,
+            "p90": 152794292
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 1.6301553387632222,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 154112876,
+            "median": 59291354.0,
+            "min": 42759791,
+            "p90": 152789292
+          },
+          "stored": 30,
+          "strict": 20,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 29
+        },
+        "priced": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 4,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 69642709,
+            "median": 67597500,
+            "min": 66863750,
+            "p90": 69642709
+          },
+          "label2": 10,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 60950042,
+            "median": 52509437.5,
+            "min": 42822375,
+            "p90": 60807000
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.04111038130108362,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 60942959,
+            "median": 52506521.0,
+            "min": 42821291,
+            "p90": 60805625
+          },
+          "stored": 30,
+          "strict": 20,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        },
+        "reserve": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 4,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 1166111793,
+            "median": 69321667,
+            "min": 67130583,
+            "p90": 1166111793
+          },
+          "label2": 10,
+          "missed_protected": 4,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 1153244876,
+            "median": 59889916.5,
+            "min": 43092833,
+            "p90": 1142011959
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 15.853358084998158,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 1153236668,
+            "median": 59888729.5,
+            "min": 43091667,
+            "p90": 1142004459
+          },
+          "stored": 30,
+          "strict": 16,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 25
+        }
+      },
+      "promised": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "reserve_minus_control": {
+        "anchor": {
+          "changed_orders": 1,
+          "displaced": 4,
+          "displaced_ids": [
+            [
+              3,
+              4,
+              0
+            ],
+            [
+              3,
+              4,
+              2
+            ],
+            [
+              3,
+              4,
+              3
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 1093068793,
+            "median": 777166,
+            "min": -966084,
+            "p90": 1093068793
+          },
+          "gained_strict": 0,
+          "lost_strict": 4,
+          "missed_protected_delta": 4,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": -4
+        },
+        "first": {
+          "changed_orders": 1,
+          "displaced": 4,
+          "displaced_ids": [
+            [
+              3,
+              4,
+              0
+            ],
+            [
+              3,
+              4,
+              2
+            ],
+            [
+              3,
+              4,
+              3
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 1094460293,
+            "median": 2156167,
+            "min": 159291,
+            "p90": 1094460293
+          },
+          "gained_strict": 0,
+          "lost_strict": 4,
+          "missed_protected_delta": 4,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": -4
+        },
+        "moore": {
+          "changed_orders": 1,
+          "displaced": 4,
+          "displaced_ids": [
+            [
+              3,
+              4,
+              0
+            ],
+            [
+              3,
+              4,
+              2
+            ],
+            [
+              3,
+              4,
+              3
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 989244792,
+            "median": 800083,
+            "min": -965084,
+            "p90": 989244792
+          },
+          "gained_strict": 0,
+          "lost_strict": 4,
+          "missed_protected_delta": 4,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": -4
+        },
+        "priced": {
+          "changed_orders": 1,
+          "displaced": 4,
+          "displaced_ids": [
+            [
+              3,
+              4,
+              0
+            ],
+            [
+              3,
+              4,
+              2
+            ],
+            [
+              3,
+              4,
+              3
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 1096469084,
+            "median": 1724167,
+            "min": -458542,
+            "p90": 1096469084
+          },
+          "gained_strict": 0,
+          "lost_strict": 4,
+          "missed_protected_delta": 4,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": -4
+        }
+      }
+    },
+    "4": {
+      "excluded": [],
+      "policies": {
+        "anchor": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 0,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 41604292,
+            "median": 40271958,
+            "min": 38355542,
+            "p90": 41604292
+          },
+          "label2": 0,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "promised": 30,
+          "protected": 30,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.08067027682140511,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "stored": 30,
+          "strict": 30,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        },
+        "first": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 0,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 41649791,
+            "median": 40504167,
+            "min": 38712166,
+            "p90": 41649791
+          },
+          "label2": 0,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "promised": 30,
+          "protected": 30,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.07252648844747257,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "stored": 30,
+          "strict": 30,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        },
+        "moore": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 0,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 44494458,
+            "median": 40005917,
+            "min": 38243958,
+            "p90": 44494458
+          },
+          "label2": 0,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "promised": 30,
+          "protected": 30,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.15623938828848744,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "stored": 30,
+          "strict": 30,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        },
+        "priced": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 0,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 61093959,
+            "median": 40407625,
+            "min": 39565958,
+            "p90": 61093959
+          },
+          "label2": 0,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "promised": 30,
+          "protected": 30,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.5327707579943142,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "stored": 30,
+          "strict": 30,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        },
+        "reserve": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 0,
+          "choices": 30,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 42589875,
+            "median": 40837084,
+            "min": 39018584,
+            "p90": 42589875
+          },
+          "label2": 0,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "promised": 30,
+          "protected": 30,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.08745215500695397,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "stored": 30,
+          "strict": 30,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30
+        }
+      },
+      "promised": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reserve_minus_control": {
+        "anchor": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 1190250,
+            "median": 663042,
+            "min": -767208,
+            "p90": 1190250
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "first": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 2085708,
+            "median": 440542,
+            "min": -812707,
+            "p90": 2085708
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "moore": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 1464834,
+            "median": -774125,
+            "min": -1904583,
+            "p90": 1464834
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "priced": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 1889751,
+            "median": -588916,
+            "min": -20256875,
+            "p90": 1889751
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        }
+      }
+    },
+    "5": {
+      "excluded": [
+        4,
+        5
+      ],
+      "policies": {
+        "anchor": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 5,
+          "choices": 35,
+          "crossed": 0,
+          "denied": 5,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 451518542,
+            "median": 263453792,
+            "min": 260269458,
+            "p90": 451518542
+          },
+          "label2": 5,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 5,
+            "max": 5515541,
+            "median": 5079833,
+            "min": 4560875,
+            "p90": 5515541
+          },
+          "read_denied": 0,
+          "recovered": 5,
+          "relative_spread": 0.725930276228478,
+          "retried": 5,
+          "return_lag_ns": {
+            "count": 5,
+            "max": 5511583,
+            "median": 5079000,
+            "min": 4559750,
+            "p90": 5511583
+          },
+          "stored": 30,
+          "strict": 25,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 25
+        },
+        "first": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 5,
+          "choices": 32,
+          "crossed": 0,
+          "denied": 2,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 262921042,
+            "median": 51691209,
+            "min": 50721042,
+            "p90": 262921042
+          },
+          "label2": 8,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 5,
+            "max": 39637959,
+            "median": 38671334,
+            "min": 5468167,
+            "p90": 39637959
+          },
+          "read_denied": 0,
+          "recovered": 2,
+          "relative_spread": 4.105146776505073,
+          "retried": 2,
+          "return_lag_ns": {
+            "count": 5,
+            "max": 39636959,
+            "median": 38670042,
+            "min": 5467125,
+            "p90": 39636959
+          },
+          "stored": 30,
+          "strict": 25,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 28
+        },
+        "moore": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 5,
+          "choices": 35,
+          "crossed": 0,
+          "denied": 5,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 279029458,
+            "median": 264566833,
+            "min": 260796542,
+            "p90": 279029458
+          },
+          "label2": 5,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 5,
+            "max": 5134458,
+            "median": 4960083,
+            "min": 4163833,
+            "p90": 5134458
+          },
+          "read_denied": 0,
+          "recovered": 5,
+          "relative_spread": 0.06891610635109352,
+          "retried": 5,
+          "return_lag_ns": {
+            "count": 5,
+            "max": 5133333,
+            "median": 4958917,
+            "min": 4162375,
+            "p90": 5133333
+          },
+          "stored": 30,
+          "strict": 25,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 25
+        },
+        "priced": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 5,
+          "choices": 35,
+          "crossed": 0,
+          "denied": 5,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 271360333,
+            "median": 264197875,
+            "min": 259829167,
+            "p90": 271360333
+          },
+          "label2": 5,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 5,
+            "max": 5475792,
+            "median": 5100500,
+            "min": 4051833,
+            "p90": 5475792
+          },
+          "read_denied": 0,
+          "recovered": 5,
+          "relative_spread": 0.04364594529762966,
+          "retried": 5,
+          "return_lag_ns": {
+            "count": 5,
+            "max": 5465167,
+            "median": 5099542,
+            "min": 4050458,
+            "p90": 5465167
+          },
+          "stored": 30,
+          "strict": 25,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 25
+        },
+        "reserve": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 5,
+          "choices": 35,
+          "crossed": 0,
+          "denied": 5,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 269970959,
+            "median": 263289458,
+            "min": 261884667,
+            "p90": 269970959
+          },
+          "label2": 5,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 30,
+          "protected": 20,
+          "publish_lag_ns": {
+            "count": 5,
+            "max": 5365209,
+            "median": 5058833,
+            "min": 4658709,
+            "p90": 5365209
+          },
+          "read_denied": 0,
+          "recovered": 5,
+          "relative_spread": 0.03071255515289184,
+          "retried": 5,
+          "return_lag_ns": {
+            "count": 5,
+            "max": 5364375,
+            "median": 5057750,
+            "min": 4657542,
+            "p90": 5364375
+          },
+          "stored": 30,
+          "strict": 25,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 25
+        }
+      },
+      "promised": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reserve_minus_control": {
+        "anchor": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 6517167,
+            "median": -67625,
+            "min": -185791292,
+            "p90": 6517167
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "first": {
+          "changed_orders": 3,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 218279750,
+            "median": 211190292,
+            "min": -150958,
+            "p90": 218279750
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "moore": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 1916166,
+            "median": -1590458,
+            "min": -13302208,
+            "p90": 1916166
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "priced": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 3460291,
+            "median": -1389374,
+            "min": -4938417,
+            "p90": 3460291
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        }
+      }
+    },
+    "9": {
+      "excluded": [
+        1,
+        4,
+        5
+      ],
+      "policies": {
+        "anchor": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 5,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 69864667,
+            "median": 67501667,
+            "min": 66509541,
+            "p90": 69864667
+          },
+          "label2": 15,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 25,
+          "protected": 10,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 62583167,
+            "median": 52366708.0,
+            "min": 42459250,
+            "p90": 60144500
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.049704342857191955,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 62581917,
+            "median": 52365479.0,
+            "min": 42458291,
+            "p90": 60143667
+          },
+          "stored": 30,
+          "strict": 15,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 25
+        },
+        "first": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 5,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 69915166,
+            "median": 67661541,
+            "min": 49520792,
+            "p90": 69915166
+          },
+          "label2": 15,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 25,
+          "protected": 10,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 62509416,
+            "median": 45824854.0,
+            "min": 25482583,
+            "p90": 62485625
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.3014175216612344,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 62508375,
+            "median": 45823916.5,
+            "min": 25481833,
+            "p90": 62483917
+          },
+          "stored": 30,
+          "strict": 15,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 25
+        },
+        "moore": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 5,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 67757417,
+            "median": 67126250,
+            "min": 66274458,
+            "p90": 67757417
+          },
+          "label2": 15,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 25,
+          "protected": 10,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 59994750,
+            "median": 51311146.0,
+            "min": 42218666,
+            "p90": 59857500
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.02209208767062066,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 59993917,
+            "median": 51309333.5,
+            "min": 42216416,
+            "p90": 59856333
+          },
+          "stored": 30,
+          "strict": 15,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 25
+        },
+        "priced": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 5,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 67693875,
+            "median": 66754000,
+            "min": 48747917,
+            "p90": 67693875
+          },
+          "label2": 15,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 25,
+          "protected": 10,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 60299416,
+            "median": 43635312.0,
+            "min": 24707958,
+            "p90": 60286750
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.2838175689846301,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 60298375,
+            "median": 43634374.5,
+            "min": 24706833,
+            "p90": 60285583
+          },
+          "stored": 30,
+          "strict": 15,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 25
+        },
+        "reserve": {
+          "canceled": 0,
+          "cases": 5,
+          "changes": 10,
+          "choices": 30,
+          "crossed": 5,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 5,
+            "max": 69941625,
+            "median": 67605500,
+            "min": 66912959,
+            "p90": 69941625
+          },
+          "label2": 15,
+          "missed_protected": 0,
+          "offered": 30,
+          "overlap_cases": 5,
+          "overlaps": 5,
+          "promised": 25,
+          "protected": 10,
+          "publish_lag_ns": {
+            "count": 10,
+            "max": 62347416,
+            "median": 52571104.0,
+            "min": 42857792,
+            "p90": 60411209
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.04479910658156511,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 10,
+            "max": 62345916,
+            "median": 52569833.5,
+            "min": 42856250,
+            "p90": 60409834
+          },
+          "stored": 30,
+          "strict": 15,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 25
+        }
+      },
+      "promised": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        2,
+        3
+      ],
+      "reserve_minus_control": {
+        "anchor": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 2439958,
+            "median": 669667,
+            "min": -2259167,
+            "p90": 2439958
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "first": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 18084708,
+            "median": 110125,
+            "min": -2735958,
+            "p90": 18084708
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "moore": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 2184208,
+            "median": 479250,
+            "min": 23499,
+            "p90": 2184208
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        },
+        "priced": {
+          "changed_orders": 0,
+          "displaced": 0,
+          "displaced_ids": [],
+          "elapsed_delta_ns": {
+            "count": 5,
+            "max": 18857583,
+            "median": 1260333,
+            "min": -755832,
+            "p90": 18857583
+          },
+          "gained_strict": 0,
+          "lost_strict": 0,
+          "missed_protected_delta": 0,
+          "pairs": 5,
+          "rescued": 0,
+          "rescued_ids": [],
+          "strict_delta": 0
+        }
+      }
+    }
+  },
+  "checks": {
+    "noise_within_limit": false,
+    "service_overlap": true,
+    "successful_label2_original": true
+  },
+  "fewer_misses_without_credit_loss": false,
+  "measured": {
+    "canceled": 3,
+    "cases": 200,
+    "changes": 250,
+    "choices": 1265,
+    "crossed": 71,
+    "denied": 68,
+    "elapsed_ns": {
+      "count": 200,
+      "max": 1166111793,
+      "median": 67506896.0,
+      "min": 38243958,
+      "p90": 347063917
+    },
+    "label2": 303,
+    "missed_protected": 7,
+    "offered": 1200,
+    "overlap_cases": 150,
+    "overlaps": 156,
+    "promised": 1150,
+    "protected": 775,
+    "publish_lag_ns": {
+      "count": 250,
+      "max": 1153244876,
+      "median": 44163729.0,
+      "min": 4051833,
+      "p90": 62725959
+    },
+    "read_denied": 0,
+    "recovered": 68,
+    "retried": 68,
+    "return_lag_ns": {
+      "count": 250,
+      "max": 1153236668,
+      "median": 44162520.5,
+      "min": 4050458,
+      "p90": 62724209
+    },
+    "stored": 1197,
+    "strict": 846,
+    "strict_recoveries": 4,
+    "switches": 0,
+    "timely": 1072
+  },
+  "noise": {
+    "changed": {
+      "count": 150,
+      "max": 15.821750593504914,
+      "median": 0.012557602870123957,
+      "min": 0.0,
+      "p90": 0.7197719903825955
+    },
+    "unchanged": {
+      "count": 50,
+      "max": 0.5119413477035585,
+      "median": 0.02471244080609568,
+      "min": 0.0,
+      "p90": 0.1252362615690942
+    }
+  },
+  "policies": {
+    "anchor": {
+      "canceled": 1,
+      "cases": 40,
+      "changes": 50,
+      "choices": 256,
+      "crossed": 14,
+      "denied": 17,
+      "elapsed_ns": {
+        "count": 40,
+        "max": 451518542,
+        "median": 67948083.5,
+        "min": 38355542,
+        "p90": 348068625
+      },
+      "label2": 60,
+      "missed_protected": 0,
+      "offered": 240,
+      "overlap_cases": 30,
+      "overlaps": 32,
+      "promised": 230,
+      "protected": 155,
+      "publish_lag_ns": {
+        "count": 50,
+        "max": 86401209,
+        "median": 44452813.0,
+        "min": 4560875,
+        "p90": 62583167
+      },
+      "read_denied": 0,
+      "recovered": 17,
+      "retried": 17,
+      "return_lag_ns": {
+        "count": 50,
+        "max": 86399209,
+        "median": 44451666.5,
+        "min": 4559750,
+        "p90": 62581917
+      },
+      "stored": 239,
+      "strict": 172,
+      "strict_recoveries": 2,
+      "switches": 0,
+      "timely": 214
+    },
+    "first": {
+      "canceled": 1,
+      "cases": 40,
+      "changes": 50,
+      "choices": 248,
+      "crossed": 15,
+      "denied": 9,
+      "elapsed_ns": {
+        "count": 40,
+        "max": 358693167,
+        "median": 66891687.0,
+        "min": 38712166,
+        "p90": 262035625
+      },
+      "label2": 63,
+      "missed_protected": 3,
+      "offered": 240,
+      "overlap_cases": 30,
+      "overlaps": 31,
+      "promised": 230,
+      "protected": 155,
+      "publish_lag_ns": {
+        "count": 50,
+        "max": 197804459,
+        "median": 45755146.0,
+        "min": 4651625,
+        "p90": 83378042
+      },
+      "read_denied": 0,
+      "recovered": 9,
+      "retried": 9,
+      "return_lag_ns": {
+        "count": 50,
+        "max": 197798750,
+        "median": 45754083.5,
+        "min": 4650208,
+        "p90": 83375292
+      },
+      "stored": 239,
+      "strict": 167,
+      "strict_recoveries": 1,
+      "switches": 0,
+      "timely": 216
+    },
+    "moore": {
+      "canceled": 0,
+      "cases": 40,
+      "changes": 50,
+      "choices": 253,
+      "crossed": 14,
+      "denied": 13,
+      "elapsed_ns": {
+        "count": 40,
+        "max": 372424959,
+        "median": 67140979.5,
+        "min": 38243958,
+        "p90": 279029458
+      },
+      "label2": 60,
+      "missed_protected": 0,
+      "offered": 240,
+      "overlap_cases": 30,
+      "overlaps": 30,
+      "promised": 230,
+      "protected": 155,
+      "publish_lag_ns": {
+        "count": 50,
+        "max": 154120626,
+        "median": 43729333.5,
+        "min": 4163833,
+        "p90": 75962708
+      },
+      "read_denied": 0,
+      "recovered": 13,
+      "retried": 13,
+      "return_lag_ns": {
+        "count": 50,
+        "max": 154112876,
+        "median": 43727625.0,
+        "min": 4162375,
+        "p90": 75961000
+      },
+      "stored": 240,
+      "strict": 170,
+      "strict_recoveries": 0,
+      "switches": 0,
+      "timely": 216
+    },
+    "priced": {
+      "canceled": 0,
+      "cases": 40,
+      "changes": 50,
+      "choices": 254,
+      "crossed": 14,
+      "denied": 14,
+      "elapsed_ns": {
+        "count": 40,
+        "max": 614609334,
+        "median": 67565250.0,
+        "min": 39565958,
+        "p90": 345413167
+      },
+      "label2": 60,
+      "missed_protected": 0,
+      "offered": 240,
+      "overlap_cases": 30,
+      "overlaps": 31,
+      "promised": 230,
+      "protected": 155,
+      "publish_lag_ns": {
+        "count": 50,
+        "max": 154400708,
+        "median": 43635312.0,
+        "min": 4051833,
+        "p90": 60807000
+      },
+      "read_denied": 0,
+      "recovered": 14,
+      "retried": 14,
+      "return_lag_ns": {
+        "count": 50,
+        "max": 154395583,
+        "median": 43634374.5,
+        "min": 4050458,
+        "p90": 60805625
+      },
+      "stored": 240,
+      "strict": 170,
+      "strict_recoveries": 0,
+      "switches": 0,
+      "timely": 216
+    },
+    "reserve": {
+      "canceled": 1,
+      "cases": 40,
+      "changes": 50,
+      "choices": 254,
+      "crossed": 14,
+      "denied": 15,
+      "elapsed_ns": {
+        "count": 40,
+        "max": 1166111793,
+        "median": 67758854.5,
+        "min": 39018584,
+        "p90": 347063917
+      },
+      "label2": 60,
+      "missed_protected": 4,
+      "offered": 240,
+      "overlap_cases": 30,
+      "overlaps": 32,
+      "promised": 230,
+      "protected": 155,
+      "publish_lag_ns": {
+        "count": 50,
+        "max": 1153244876,
+        "median": 44082688.0,
+        "min": 4658709,
+        "p90": 62347416
+      },
+      "read_denied": 0,
+      "recovered": 15,
+      "retried": 15,
+      "return_lag_ns": {
+        "count": 50,
+        "max": 1153236668,
+        "median": 44081250.5,
+        "min": 4657542,
+        "p90": 62345916
+      },
+      "stored": 239,
+      "strict": 167,
+      "strict_recoveries": 1,
+      "switches": 0,
+      "timely": 210
+    }
+  },
+  "reserve_minus_control": {
+    "anchor": {
+      "changed_orders": 4,
+      "displaced": 4,
+      "displaced_ids": [
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          3,
+          4,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "elapsed_delta_ns": {
+        "count": 40,
+        "max": 1093068793,
+        "median": 596708.5,
+        "min": -302218916,
+        "p90": 21254125
+      },
+      "gained_strict": 0,
+      "lost_strict": 5,
+      "missed_protected_delta": 4,
+      "pairs": 40,
+      "rescued": 0,
+      "rescued_ids": [],
+      "strict_delta": -5
+    },
+    "first": {
+      "changed_orders": 8,
+      "displaced": 4,
+      "displaced_ids": [
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          3,
+          4,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "elapsed_delta_ns": {
+        "count": 40,
+        "max": 1094460293,
+        "median": 332458.5,
+        "min": -70202999,
+        "p90": 211190292
+      },
+      "gained_strict": 5,
+      "lost_strict": 5,
+      "missed_protected_delta": 1,
+      "pairs": 40,
+      "rescued": 3,
+      "rescued_ids": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          4,
+          4
+        ]
+      ],
+      "strict_delta": 0
+    },
+    "moore": {
+      "changed_orders": 5,
+      "displaced": 4,
+      "displaced_ids": [
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          3,
+          4,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "elapsed_delta_ns": {
+        "count": 40,
+        "max": 989244792,
+        "median": 268791.0,
+        "min": -317458542,
+        "p90": 67420125
+      },
+      "gained_strict": 1,
+      "lost_strict": 4,
+      "missed_protected_delta": 4,
+      "pairs": 40,
+      "rescued": 0,
+      "rescued_ids": [],
+      "strict_delta": -3
+    },
+    "priced": {
+      "changed_orders": 2,
+      "displaced": 4,
+      "displaced_ids": [
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          3,
+          4,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "elapsed_delta_ns": {
+        "count": 40,
+        "max": 1096469084,
+        "median": 471083.5,
+        "min": -416002042,
+        "p90": 4581875
+      },
+      "gained_strict": 1,
+      "lost_strict": 4,
+      "missed_protected_delta": 4,
+      "pairs": 40,
+      "rescued": 0,
+      "rescued_ids": [],
+      "strict_delta": -3
+    }
+  },
+  "status": "inconclusive",
+  "warmup": {
+    "canceled": 0,
+    "cases": 5,
+    "changes": 0,
+    "choices": 30,
+    "crossed": 0,
+    "denied": 0,
+    "elapsed_ns": {
+      "count": 5,
+      "max": 46210834,
+      "median": 43030666,
+      "min": 41551958,
+      "p90": 46210834
+    },
+    "label2": 10,
+    "missed_protected": 0,
+    "offered": 30,
+    "overlap_cases": 0,
+    "overlaps": 0,
+    "promised": 30,
+    "protected": 30,
+    "publish_lag_ns": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null,
+      "p90": null
+    },
+    "read_denied": 0,
+    "recovered": 0,
+    "retried": 0,
+    "return_lag_ns": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null,
+      "p90": null
+    },
+    "stored": 30,
+    "strict": 30,
+    "strict_recoveries": 0,
+    "switches": 0,
+    "timely": 30
+  }
+}

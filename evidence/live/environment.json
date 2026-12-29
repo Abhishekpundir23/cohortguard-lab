@@ -1,0 +1,36 @@
+{
+  "date_utc": "2026-12-29",
+  "base_commit": "2d04381c55cac4727bd2371ffd0e1c530b374759",
+  "plan_commit": "0c7443e39c21618ad3ff54a912e75fe41f448e22",
+  "implementation": "0a3e315e9610416be2d0ae5136c2a579409c7648",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_source": "Same local linux/arm64 image as evidence/calibrate/environment.json",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "registry": "python3 -B -m scripts.live_inputs > FRESH_OUTPUT/cases.jsonl",
+    "fixture_in_container": "sh -c 'python -B -m scripts.live_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "host_smoke": "python3 -B - <<'PY'\nfrom pathlib import Path\nfrom tempfile import TemporaryDirectory\nfrom scripts.live_inputs import registry\nfrom scripts.live_fixture import execute\nfrom scripts.live_replay import verify_case\nwith TemporaryDirectory() as d:\n for spec in registry()[5:45:4]:\n  p=Path(d)/spec[\"case\"]\n  execute(p, spec, 1)\n  r=verify_case(p,spec,1)\n  print(r[\"case\"],r[\"order\"],r[\"strict\"],r[\"overlaps\"])\nPY",
+    "early_changes_smoke": "python3 -B - <<'PY'\nfrom pathlib import Path\nfrom tempfile import TemporaryDirectory\nfrom scripts.live_inputs import registry\nfrom scripts.live_fixture import execute\nfrom scripts.live_replay import verify_case\nwith TemporaryDirectory() as d:\n for spec in registry()[15:25]:\n  spec[\"changes\"] = [[s, j*2000] for j, (s, _) in enumerate(spec[\"changes\"])]\n  p=Path(d)/spec[\"case\"]\n  execute(p, spec, 1)\n  r=verify_case(p,spec,1)\n  print(r[\"case\"],r[\"order\"],r[\"strict\"],r[\"overlaps\"])\nPY",
+    "lint": "ruff check --no-cache scripts/live*.py tests/test_live*.py evidence/live/*.py",
+    "replay": "python3 -B -m scripts.live_replay EXTRACTED/run-001 --rows",
+    "stats": "python3 -B -m scripts.live_replay EXTRACTED/run-001",
+    "recount": "python3 -B evidence/live/check.py",
+    "publication_diagnostic": "python3 -B evidence/live/publication.py"
+  },
+  "runs": [
+    "Start at the repository root. For each container replace REPO and FRESH_OUTPUT in the template with absolute paths and append the appropriate in-container command. Use separate empty output directories. EXTRACTED holds raw.zip contents. A fresh run uses real threads, scheduling jitter and SQLite transactions and will differ from the saved records.",
+    "The development plan and case registry were committed locally before timing. The measured sources were hashed before and after the run and compared with the implementation commit. Development smoke tests used 1 KiB sources, including a separate set with earlier triggers. Those observations do not enter any measurement. The standalone recount and additional tests were written after the batch had started.",
+    "One registered Linux batch. One report service thread plus an independent publisher in a single process. 4096 KiB per source, eight retained sources per case. External workspace volume mounted at /out via Docker Desktop. Fresh ledger per case, initial preparation at controller time zero, shared monotonic nanosecond clock for service and publication. The cgroup counters include setup, warmups and per-case post-service replay. No other lab test suite or benchmark ran during the batch.",
+    "Trace views use [view_ns, withdrawn_sources, decision_end_ns]. Each action uses the next view after cancellations. A final view can cancel all remaining targets. Calls use [operation, invocation_ns, return_ns, outcome]. An original store refusal adds a retry subject to cancellation. Read outcomes normalize read_recorded and job_revoked to allowed and revoked. Scan intervals are inside a retry. Only a successful store return supplies an acknowledgment.",
+    "All 205 registered cases finished on the first batch including five excluded warmups. No replacements or case failures. Unchanged-workload p90 deviation exceeded 6%, so comparative timing and delivery results are inconclusive. The reserved group was not run.",
+    "The first focused run after measurement had one test error. An injected scan-interruption test passed sqlite3.Row results to an audit comparing tuples. The test now opens its own standard connection and a read transaction. No measured source or stored outcome changed. All 27 focused tests and all 328 Linux tests then passed, with 18 platform skips in the host suite.",
+    "check.py independently reads the archive, scores acknowledgments with ledger origins and checks the main counters. Its comparison by equal order and the publisher lag decomposition in publication.py were added after the protocol. They are exploratory observations, not a replacement trial."
+  ],
+  "cases_sha256": "dc4d130cd8cea7ce4b2c505cb466cfb97e916e972bba8f3bd03cf42eca9d332b"
+}
