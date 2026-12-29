@@ -1,0 +1,61 @@
+{
+  "displaced": 1,
+  "measured_pairs": 48,
+  "paired_ns": {
+    "count": 60,
+    "max": 1982001,
+    "median": -38346541.0,
+    "min": -146511499,
+    "p90": 251793
+  },
+  "rescued": 2,
+  "totals": {
+    "fifo": {
+      "grants_passed": 0,
+      "missed_protected": 1,
+      "passed": 0,
+      "recovered": 54,
+      "stored": 276,
+      "strict": 215,
+      "strict_recoveries": 12,
+      "timely": 227,
+      "unseen": 0
+    },
+    "native": {
+      "grants_passed": 29,
+      "missed_protected": 2,
+      "passed": 132,
+      "recovered": 13,
+      "stored": 286,
+      "strict": 203,
+      "strict_recoveries": 1,
+      "timely": 261,
+      "unseen": 47
+    }
+  },
+  "transactions_including_warmups": 1031,
+  "unchanged_noise": {
+    "fifo": {
+      "count": 12,
+      "max": 0.7278823810070773,
+      "median": 0.026070161114640472,
+      "min": 0.008302482498225525,
+      "p90": 0.15938763669349731
+    },
+    "native": {
+      "count": 12,
+      "max": 0.636315545727456,
+      "median": 0.02888028227896869,
+      "min": 0.00224856053067906,
+      "p90": 0.13979427656395121
+    },
+    "pooled": {
+      "count": 24,
+      "max": 0.7278823810070773,
+      "median": 0.026070161114640472,
+      "min": 0.00224856053067906,
+      "p90": 0.15938763669349731
+    }
+  },
+  "verified": 98
+}

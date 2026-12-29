@@ -1,0 +1,35 @@
+{
+  "date_utc": "2026-12-29",
+  "base_commit": "eafa2e50fe44e5f91d043663e145d7e379a1efec",
+  "plan_commit": "56f4c6e2840d79341dc4aa35a964235ce5889712",
+  "implementation": "590aa65f06bbfaf64de549737b2b723a5de34150",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_source": "Same local linux/arm64 image as evidence/live/environment.json",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "registry": "python3 -B -m scripts.writer_inputs > FRESH_OUTPUT/cases.jsonl",
+    "equivalence": "python3 -B -m scripts.writer_gate",
+    "fixture_in_container": "sh -c 'python -B -m scripts.writer_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "host_smoke": "python3 -B - <<'PY'\nfrom pathlib import Path\nfrom tempfile import TemporaryDirectory\nfrom scripts.writer_inputs import registry\nfrom scripts.writer_fixture import execute\nfrom scripts.writer_replay import verify_case\nwith TemporaryDirectory() as d:\n for spec in registry()[2:18]:\n  spec[\"changes\"] = [[s, j*2000] for j, (s, _) in enumerate(spec[\"changes\"])]\n  p=Path(d)/spec[\"case\"]\n  execute(p,spec,1)\n  r=verify_case(p,spec,1)\n  print(r[\"case\"],r[\"mode\"],r[\"order\"],r[\"overlaps\"],len(r[\"service\"]))\nPY",
+    "lint": "ruff check --no-cache scripts/writer*.py tests/test_writer*.py evidence/writer/*.py",
+    "replay": "python3 -B -m scripts.writer_replay EXTRACTED/run-001 --rows",
+    "stats": "python3 -B -m scripts.writer_replay EXTRACTED/run-001",
+    "recount": "python3 -B evidence/writer/check.py",
+    "diagnostic": "python3 -B evidence/writer/diagnose.py"
+  },
+  "runs": [
+    "Start at the repository root. Replace REPO and FRESH_OUTPUT in the container template with absolute paths and append the appropriate command. Each invocation uses its own fresh empty output directory. EXTRACTED holds raw.zip contents. New timings and outcomes can vary.",
+    "The plan, inputs and case order were committed locally before timing. Measured sources were hashed before and after the run and compared with the implementation commit. The independent recount, extra tests and exploratory timing splits were added separately. A development smoke check used 16 tiny 1 KiB cases with earlier triggers, excluded from measurement.",
+    "One Linux batch using the same bind-mounted external workspace as the previous live experiment. One report thread and a separate publisher, 4096 KiB per source and eight retained sources per case. SQLite used separate connections and BEGIN IMMEDIATE with the existing 20 second timeout. The cgroup observations include preparation, warmups and independent post-service verification. No lab test suite or benchmark overlapped the timed run.",
+    "writers.json is in ticket order. Each entry binds to the next grant or service call on its lane. All stages are nanoseconds from the service origin. Setup includes wakeup after handoff, connection setup and PRAGMA foreign_keys. Acquisition is time inside BEGIN IMMEDIATE. Exit includes gate release and caller bookkeeping after closing. trace.json uses the live trial format. Each case has one fresh ledger.",
+    "Two warmups then 96 measured cases, all completed without errors or replacements. The unchanged-burst noise limit failed, so the performance comparison is inconclusive. No reserved trial. All 344 Linux tests passed. The host suite skipped 18 tests among 344. The 16 new tests passed separately.",
+    "check.py independently reads SQL effects and origins using the previous standalone classifier. diagnose.py splits changes by request ordinal and measures actual retry scans against remaining time after refusal. These exploratory splits do not estimate alternate executions."
+  ],
+  "cases_sha256": "f1ca1246a77d48b39f8bb48c57a1ae016fa7b512319793c382b8b9f8f22ff8b2"
+}

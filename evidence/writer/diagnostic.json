@@ -1,0 +1,823 @@
+{
+  "modes": {
+    "fifo": {
+      "by_outcome": {
+        "deadline_reached_at_refusal": 19,
+        "scan_exceeded_remaining_time": 23,
+        "strict": 12
+      },
+      "missed_scan_ns": 7027373875,
+      "requests": {
+        "1": {
+          "count": 36,
+          "earlier_unpublished": 0,
+          "median_ns": {
+            "acquire": 36437.0,
+            "commit": 3647541.5,
+            "dispatch": 280416.5,
+            "earlier_publication": 0.0,
+            "execute": 450916.5,
+            "queue": 3228437.5,
+            "total": 8053521.0
+          },
+          "overtaken": 0
+        },
+        "2": {
+          "count": 24,
+          "earlier_unpublished": 0,
+          "median_ns": {
+            "acquire": 38917.0,
+            "commit": 3686791.5,
+            "dispatch": 109479.0,
+            "earlier_publication": 0.0,
+            "execute": 466083.5,
+            "queue": 1159875.0,
+            "total": 5922229.0
+          },
+          "overtaken": 0
+        }
+      },
+      "scan_ns": 7818327002,
+      "scans": 54
+    },
+    "native": {
+      "by_outcome": {
+        "deadline_reached_at_refusal": 3,
+        "scan_exceeded_remaining_time": 9,
+        "strict": 1
+      },
+      "missed_scan_ns": 2064542669,
+      "requests": {
+        "1": {
+          "count": 36,
+          "earlier_unpublished": 0,
+          "median_ns": {
+            "acquire": 53810229.5,
+            "commit": 3848417.0,
+            "dispatch": 122333.5,
+            "earlier_publication": 0.0,
+            "execute": 534021.0,
+            "queue": 0.0,
+            "total": 59456208.5
+          },
+          "overtaken": 27
+        },
+        "2": {
+          "count": 24,
+          "earlier_unpublished": 22,
+          "median_ns": {
+            "acquire": 34104.5,
+            "commit": 3874521.0,
+            "dispatch": 38756833.5,
+            "earlier_publication": 38747208.5,
+            "execute": 444417.0,
+            "queue": 0.0,
+            "total": 43535520.5
+          },
+          "overtaken": 2
+        }
+      },
+      "scan_ns": 2154657919,
+      "scans": 13
+    }
+  },
+  "retries": [
+    {
+      "case": "case-004",
+      "due_ns": 32866670,
+      "group": "scan_exceeded_remaining_time",
+      "index": 1,
+      "mode": "fifo",
+      "refused_ns": 18342334,
+      "report": 2,
+      "scan_ns": 187818708,
+      "scan_started_ns": 42356917
+    },
+    {
+      "case": "case-004",
+      "due_ns": 59160006,
+      "group": "deadline_reached_at_refusal",
+      "index": 1,
+      "mode": "fifo",
+      "refused_ns": 249382542,
+      "report": 5,
+      "scan_ns": 63400917,
+      "scan_started_ns": 259537542
+    },
+    {
+      "case": "case-007",
+      "due_ns": 221714841,
+      "group": "strict",
+      "index": 2,
+      "mode": "fifo",
+      "refused_ns": 38637542,
+      "report": 1,
+      "scan_ns": 62921125,
+      "scan_started_ns": 49661000
+    },
+    {
+      "case": "case-007",
+      "due_ns": 78880008,
+      "group": "deadline_reached_at_refusal",
+      "index": 2,
+      "mode": "fifo",
+      "refused_ns": 132468625,
+      "report": 0,
+      "scan_ns": 126028125,
+      "scan_started_ns": 142461125
+    },
+    {
+      "case": "case-008",
+      "due_ns": 208568173,
+      "group": "scan_exceeded_remaining_time",
+      "index": 3,
+      "mode": "fifo",
+      "refused_ns": 37463125,
+      "report": 4,
+      "scan_ns": 187831833,
+      "scan_started_ns": 46673792
+    },
+    {
+      "case": "case-012",
+      "due_ns": 215141507,
+      "group": "scan_exceeded_remaining_time",
+      "index": 5,
+      "mode": "fifo",
+      "refused_ns": 39229708,
+      "report": 5,
+      "scan_ns": 193282334,
+      "scan_started_ns": 49049916
+    },
+    {
+      "case": "case-013",
+      "due_ns": 215141507,
+      "group": "scan_exceeded_remaining_time",
+      "index": 5,
+      "mode": "native",
+      "refused_ns": 44094417,
+      "report": 5,
+      "scan_ns": 188538084,
+      "scan_started_ns": 54117833
+    },
+    {
+      "case": "case-015",
+      "due_ns": 6573334,
+      "group": "deadline_reached_at_refusal",
+      "index": 9,
+      "mode": "fifo",
+      "refused_ns": 37640750,
+      "report": 0,
+      "scan_ns": 187879917,
+      "scan_started_ns": 47596500
+    },
+    {
+      "case": "case-015",
+      "due_ns": 46013338,
+      "group": "scan_exceeded_remaining_time",
+      "index": 9,
+      "mode": "fifo",
+      "refused_ns": 11622667,
+      "report": 5,
+      "scan_ns": 189151875,
+      "scan_started_ns": 264156500
+    },
+    {
+      "case": "case-016",
+      "due_ns": 188848171,
+      "group": "strict",
+      "index": 10,
+      "mode": "fifo",
+      "refused_ns": 24377166,
+      "report": 4,
+      "scan_ns": 63772333,
+      "scan_started_ns": 38912958
+    },
+    {
+      "case": "case-018",
+      "due_ns": 32866670,
+      "group": "scan_exceeded_remaining_time",
+      "index": 1,
+      "mode": "native",
+      "refused_ns": 22631666,
+      "report": 2,
+      "scan_ns": 188596958,
+      "scan_started_ns": 47270625
+    },
+    {
+      "case": "case-018",
+      "due_ns": 59160006,
+      "group": "deadline_reached_at_refusal",
+      "index": 1,
+      "mode": "native",
+      "refused_ns": 254331375,
+      "report": 5,
+      "scan_ns": 63330250,
+      "scan_started_ns": 264409667
+    },
+    {
+      "case": "case-019",
+      "due_ns": 32866670,
+      "group": "scan_exceeded_remaining_time",
+      "index": 1,
+      "mode": "fifo",
+      "refused_ns": 18849125,
+      "report": 2,
+      "scan_ns": 188184333,
+      "scan_started_ns": 44185250
+    },
+    {
+      "case": "case-019",
+      "due_ns": 59160006,
+      "group": "deadline_reached_at_refusal",
+      "index": 1,
+      "mode": "fifo",
+      "refused_ns": 250538167,
+      "report": 5,
+      "scan_ns": 63758375,
+      "scan_started_ns": 260635042
+    },
+    {
+      "case": "case-020",
+      "due_ns": 221714841,
+      "group": "strict",
+      "index": 2,
+      "mode": "fifo",
+      "refused_ns": 37487542,
+      "report": 1,
+      "scan_ns": 62689542,
+      "scan_started_ns": 47576333
+    },
+    {
+      "case": "case-020",
+      "due_ns": 78880008,
+      "group": "deadline_reached_at_refusal",
+      "index": 2,
+      "mode": "fifo",
+      "refused_ns": 129109875,
+      "report": 0,
+      "scan_ns": 125831375,
+      "scan_started_ns": 139124583
+    },
+    {
+      "case": "case-023",
+      "due_ns": 208568173,
+      "group": "scan_exceeded_remaining_time",
+      "index": 3,
+      "mode": "fifo",
+      "refused_ns": 38161792,
+      "report": 4,
+      "scan_ns": 188942626,
+      "scan_started_ns": 48329875
+    },
+    {
+      "case": "case-026",
+      "due_ns": 215141507,
+      "group": "scan_exceeded_remaining_time",
+      "index": 5,
+      "mode": "native",
+      "refused_ns": 43815834,
+      "report": 5,
+      "scan_ns": 189978375,
+      "scan_started_ns": 53609417
+    },
+    {
+      "case": "case-027",
+      "due_ns": 215141507,
+      "group": "scan_exceeded_remaining_time",
+      "index": 5,
+      "mode": "fifo",
+      "refused_ns": 40216500,
+      "report": 5,
+      "scan_ns": 189181167,
+      "scan_started_ns": 51333916
+    },
+    {
+      "case": "case-028",
+      "due_ns": 6573334,
+      "group": "deadline_reached_at_refusal",
+      "index": 9,
+      "mode": "fifo",
+      "refused_ns": 37280875,
+      "report": 0,
+      "scan_ns": 188322001,
+      "scan_started_ns": 47256541
+    },
+    {
+      "case": "case-028",
+      "due_ns": 46013338,
+      "group": "scan_exceeded_remaining_time",
+      "index": 9,
+      "mode": "fifo",
+      "refused_ns": 11601250,
+      "report": 5,
+      "scan_ns": 188430083,
+      "scan_started_ns": 264089375
+    },
+    {
+      "case": "case-031",
+      "due_ns": 188848171,
+      "group": "strict",
+      "index": 10,
+      "mode": "fifo",
+      "refused_ns": 29298875,
+      "report": 4,
+      "scan_ns": 62739667,
+      "scan_started_ns": 39567916
+    },
+    {
+      "case": "case-035",
+      "due_ns": 221714841,
+      "group": "strict",
+      "index": 2,
+      "mode": "fifo",
+      "refused_ns": 35064584,
+      "report": 1,
+      "scan_ns": 63832125,
+      "scan_started_ns": 45191084
+    },
+    {
+      "case": "case-035",
+      "due_ns": 78880008,
+      "group": "deadline_reached_at_refusal",
+      "index": 2,
+      "mode": "fifo",
+      "refused_ns": 126389334,
+      "report": 0,
+      "scan_ns": 127743167,
+      "scan_started_ns": 136769042
+    },
+    {
+      "case": "case-036",
+      "due_ns": 208568173,
+      "group": "scan_exceeded_remaining_time",
+      "index": 3,
+      "mode": "fifo",
+      "refused_ns": 37067333,
+      "report": 4,
+      "scan_ns": 188784625,
+      "scan_started_ns": 46912667
+    },
+    {
+      "case": "case-040",
+      "due_ns": 215141507,
+      "group": "scan_exceeded_remaining_time",
+      "index": 5,
+      "mode": "fifo",
+      "refused_ns": 40166792,
+      "report": 5,
+      "scan_ns": 190324792,
+      "scan_started_ns": 50090125
+    },
+    {
+      "case": "case-041",
+      "due_ns": 215141507,
+      "group": "scan_exceeded_remaining_time",
+      "index": 5,
+      "mode": "native",
+      "refused_ns": 44414166,
+      "report": 5,
+      "scan_ns": 190719209,
+      "scan_started_ns": 54692291
+    },
+    {
+      "case": "case-043",
+      "due_ns": 6573334,
+      "group": "deadline_reached_at_refusal",
+      "index": 9,
+      "mode": "fifo",
+      "refused_ns": 36973042,
+      "report": 0,
+      "scan_ns": 192216709,
+      "scan_started_ns": 47146583
+    },
+    {
+      "case": "case-043",
+      "due_ns": 46013338,
+      "group": "scan_exceeded_remaining_time",
+      "index": 9,
+      "mode": "fifo",
+      "refused_ns": 11613500,
+      "report": 5,
+      "scan_ns": 189713833,
+      "scan_started_ns": 268128125
+    },
+    {
+      "case": "case-044",
+      "due_ns": 188848171,
+      "group": "strict",
+      "index": 10,
+      "mode": "fifo",
+      "refused_ns": 29509459,
+      "report": 4,
+      "scan_ns": 63105708,
+      "scan_started_ns": 40114292
+    },
+    {
+      "case": "case-048",
+      "due_ns": 32866670,
+      "group": "scan_exceeded_remaining_time",
+      "index": 1,
+      "mode": "fifo",
+      "refused_ns": 18126958,
+      "report": 2,
+      "scan_ns": 190798167,
+      "scan_started_ns": 42593917
+    },
+    {
+      "case": "case-048",
+      "due_ns": 59160006,
+      "group": "deadline_reached_at_refusal",
+      "index": 1,
+      "mode": "fifo",
+      "refused_ns": 251490584,
+      "report": 5,
+      "scan_ns": 63722250,
+      "scan_started_ns": 261395167
+    },
+    {
+      "case": "case-051",
+      "due_ns": 208568173,
+      "group": "scan_exceeded_remaining_time",
+      "index": 3,
+      "mode": "fifo",
+      "refused_ns": 35493000,
+      "report": 4,
+      "scan_ns": 192832167,
+      "scan_started_ns": 45818542
+    },
+    {
+      "case": "case-054",
+      "due_ns": 215141507,
+      "group": "scan_exceeded_remaining_time",
+      "index": 5,
+      "mode": "native",
+      "refused_ns": 44014083,
+      "report": 5,
+      "scan_ns": 189279125,
+      "scan_started_ns": 54342166
+    },
+    {
+      "case": "case-055",
+      "due_ns": 215141507,
+      "group": "scan_exceeded_remaining_time",
+      "index": 5,
+      "mode": "fifo",
+      "refused_ns": 39308167,
+      "report": 5,
+      "scan_ns": 212672167,
+      "scan_started_ns": 49421917
+    },
+    {
+      "case": "case-056",
+      "due_ns": 6573334,
+      "group": "deadline_reached_at_refusal",
+      "index": 9,
+      "mode": "fifo",
+      "refused_ns": 37484250,
+      "report": 0,
+      "scan_ns": 189389083,
+      "scan_started_ns": 47880583
+    },
+    {
+      "case": "case-056",
+      "due_ns": 46013338,
+      "group": "scan_exceeded_remaining_time",
+      "index": 9,
+      "mode": "fifo",
+      "refused_ns": 11646458,
+      "report": 5,
+      "scan_ns": 190066916,
+      "scan_started_ns": 265080041
+    },
+    {
+      "case": "case-059",
+      "due_ns": 188848171,
+      "group": "strict",
+      "index": 10,
+      "mode": "fifo",
+      "refused_ns": 29868333,
+      "report": 4,
+      "scan_ns": 63590459,
+      "scan_started_ns": 39974583
+    },
+    {
+      "case": "case-062",
+      "due_ns": 32866670,
+      "group": "scan_exceeded_remaining_time",
+      "index": 1,
+      "mode": "native",
+      "refused_ns": 22420500,
+      "report": 2,
+      "scan_ns": 190117167,
+      "scan_started_ns": 46379708
+    },
+    {
+      "case": "case-062",
+      "due_ns": 59160006,
+      "group": "deadline_reached_at_refusal",
+      "index": 1,
+      "mode": "native",
+      "refused_ns": 255368583,
+      "report": 5,
+      "scan_ns": 63233292,
+      "scan_started_ns": 265311125
+    },
+    {
+      "case": "case-063",
+      "due_ns": 32866670,
+      "group": "scan_exceeded_remaining_time",
+      "index": 1,
+      "mode": "fifo",
+      "refused_ns": 19720125,
+      "report": 2,
+      "scan_ns": 189512042,
+      "scan_started_ns": 44551542
+    },
+    {
+      "case": "case-063",
+      "due_ns": 59160006,
+      "group": "deadline_reached_at_refusal",
+      "index": 1,
+      "mode": "fifo",
+      "refused_ns": 252874000,
+      "report": 5,
+      "scan_ns": 63501250,
+      "scan_started_ns": 262622834
+    },
+    {
+      "case": "case-064",
+      "due_ns": 221714841,
+      "group": "strict",
+      "index": 2,
+      "mode": "fifo",
+      "refused_ns": 40235042,
+      "report": 1,
+      "scan_ns": 63246834,
+      "scan_started_ns": 50646000
+    },
+    {
+      "case": "case-064",
+      "due_ns": 78880008,
+      "group": "deadline_reached_at_refusal",
+      "index": 2,
+      "mode": "fifo",
+      "refused_ns": 132957167,
+      "report": 0,
+      "scan_ns": 126275458,
+      "scan_started_ns": 143224959
+    },
+    {
+      "case": "case-068",
+      "due_ns": 215141507,
+      "group": "scan_exceeded_remaining_time",
+      "index": 5,
+      "mode": "fifo",
+      "refused_ns": 38245042,
+      "report": 5,
+      "scan_ns": 189896625,
+      "scan_started_ns": 47942792
+    },
+    {
+      "case": "case-069",
+      "due_ns": 215141507,
+      "group": "scan_exceeded_remaining_time",
+      "index": 5,
+      "mode": "native",
+      "refused_ns": 42101958,
+      "report": 5,
+      "scan_ns": 189577709,
+      "scan_started_ns": 52316791
+    },
+    {
+      "case": "case-071",
+      "due_ns": 6573334,
+      "group": "deadline_reached_at_refusal",
+      "index": 9,
+      "mode": "fifo",
+      "refused_ns": 36119916,
+      "report": 0,
+      "scan_ns": 189049958,
+      "scan_started_ns": 46193375
+    },
+    {
+      "case": "case-071",
+      "due_ns": 46013338,
+      "group": "scan_exceeded_remaining_time",
+      "index": 9,
+      "mode": "fifo",
+      "refused_ns": 11316416,
+      "report": 5,
+      "scan_ns": 190471333,
+      "scan_started_ns": 263042125
+    },
+    {
+      "case": "case-072",
+      "due_ns": 188848171,
+      "group": "strict",
+      "index": 10,
+      "mode": "fifo",
+      "refused_ns": 24077875,
+      "report": 4,
+      "scan_ns": 63653875,
+      "scan_started_ns": 37978667
+    },
+    {
+      "case": "case-076",
+      "due_ns": 32866670,
+      "group": "scan_exceeded_remaining_time",
+      "index": 1,
+      "mode": "fifo",
+      "refused_ns": 23284166,
+      "report": 2,
+      "scan_ns": 195670625,
+      "scan_started_ns": 49785708
+    },
+    {
+      "case": "case-076",
+      "due_ns": 59160006,
+      "group": "deadline_reached_at_refusal",
+      "index": 1,
+      "mode": "fifo",
+      "refused_ns": 269922583,
+      "report": 5,
+      "scan_ns": 69047833,
+      "scan_started_ns": 280705500
+    },
+    {
+      "case": "case-079",
+      "due_ns": 221714841,
+      "group": "strict",
+      "index": 2,
+      "mode": "fifo",
+      "refused_ns": 45543125,
+      "report": 1,
+      "scan_ns": 67024125,
+      "scan_started_ns": 55662125
+    },
+    {
+      "case": "case-079",
+      "due_ns": 78880008,
+      "group": "deadline_reached_at_refusal",
+      "index": 2,
+      "mode": "fifo",
+      "refused_ns": 146540833,
+      "report": 0,
+      "scan_ns": 132590166,
+      "scan_started_ns": 156297667
+    },
+    {
+      "case": "case-080",
+      "due_ns": 208568173,
+      "group": "scan_exceeded_remaining_time",
+      "index": 3,
+      "mode": "fifo",
+      "refused_ns": 41531250,
+      "report": 4,
+      "scan_ns": 216114167,
+      "scan_started_ns": 53578625
+    },
+    {
+      "case": "case-081",
+      "due_ns": 208568173,
+      "group": "scan_exceeded_remaining_time",
+      "index": 3,
+      "mode": "native",
+      "refused_ns": 52917959,
+      "report": 4,
+      "scan_ns": 205372167,
+      "scan_started_ns": 62586750
+    },
+    {
+      "case": "case-083",
+      "due_ns": 215141507,
+      "group": "scan_exceeded_remaining_time",
+      "index": 5,
+      "mode": "fifo",
+      "refused_ns": 41480917,
+      "report": 5,
+      "scan_ns": 213743375,
+      "scan_started_ns": 52383584
+    },
+    {
+      "case": "case-084",
+      "due_ns": 6573334,
+      "group": "deadline_reached_at_refusal",
+      "index": 9,
+      "mode": "fifo",
+      "refused_ns": 46292083,
+      "report": 0,
+      "scan_ns": 196143583,
+      "scan_started_ns": 55674667
+    },
+    {
+      "case": "case-084",
+      "due_ns": 46013338,
+      "group": "scan_exceeded_remaining_time",
+      "index": 9,
+      "mode": "fifo",
+      "refused_ns": 12650792,
+      "report": 5,
+      "scan_ns": 194298166,
+      "scan_started_ns": 280560834
+    },
+    {
+      "case": "case-085",
+      "due_ns": 6573334,
+      "group": "deadline_reached_at_refusal",
+      "index": 9,
+      "mode": "native",
+      "refused_ns": 39580916,
+      "report": 0,
+      "scan_ns": 203645250,
+      "scan_started_ns": 49593375
+    },
+    {
+      "case": "case-085",
+      "due_ns": 46013338,
+      "group": "scan_exceeded_remaining_time",
+      "index": 9,
+      "mode": "native",
+      "refused_ns": 17602708,
+      "report": 5,
+      "scan_ns": 202155083,
+      "scan_started_ns": 283823125
+    },
+    {
+      "case": "case-086",
+      "due_ns": 188848171,
+      "group": "strict",
+      "index": 10,
+      "mode": "native",
+      "refused_ns": 30520042,
+      "report": 4,
+      "scan_ns": 90115250,
+      "scan_started_ns": 40206625
+    },
+    {
+      "case": "case-087",
+      "due_ns": 188848171,
+      "group": "strict",
+      "index": 10,
+      "mode": "fifo",
+      "refused_ns": 33628542,
+      "report": 4,
+      "scan_ns": 74578542,
+      "scan_started_ns": 44519583
+    },
+    {
+      "case": "case-091",
+      "due_ns": 32866670,
+      "group": "deadline_reached_at_refusal",
+      "index": 1,
+      "mode": "fifo",
+      "refused_ns": 43731291,
+      "report": 2,
+      "scan_ns": 223191792,
+      "scan_started_ns": 56927458
+    },
+    {
+      "case": "case-091",
+      "due_ns": 59160006,
+      "group": "deadline_reached_at_refusal",
+      "index": 1,
+      "mode": "fifo",
+      "refused_ns": 302573250,
+      "report": 5,
+      "scan_ns": 73007166,
+      "scan_started_ns": 312612542
+    },
+    {
+      "case": "case-092",
+      "due_ns": 221714841,
+      "group": "strict",
+      "index": 2,
+      "mode": "fifo",
+      "refused_ns": 44474708,
+      "report": 1,
+      "scan_ns": 79798792,
+      "scan_started_ns": 54493416
+    },
+    {
+      "case": "case-092",
+      "due_ns": 78880008,
+      "group": "deadline_reached_at_refusal",
+      "index": 2,
+      "mode": "fifo",
+      "refused_ns": 156903583,
+      "report": 0,
+      "scan_ns": 151021208,
+      "scan_started_ns": 166726583
+    },
+    {
+      "case": "case-095",
+      "due_ns": 208568173,
+      "group": "scan_exceeded_remaining_time",
+      "index": 3,
+      "mode": "fifo",
+      "refused_ns": 43519375,
+      "report": 4,
+      "scan_ns": 217531583,
+      "scan_started_ns": 53637209
+    }
+  ]
+}

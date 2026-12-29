@@ -1,0 +1,4520 @@
+{
+  "by_burst": {
+    "0": {
+      "excluded": [],
+      "fifo_minus_native": {
+        "changed_orders": 0,
+        "displaced": 0,
+        "displaced_ids": [],
+        "earlier": 0,
+        "elapsed_delta_ns": {
+          "count": 6,
+          "max": 33378000,
+          "median": -534271.0,
+          "min": -19122833,
+          "p90": 33378000
+        },
+        "gained_strict": 0,
+        "later": 0,
+        "lost_strict": 0,
+        "missed_protected_delta": 0,
+        "pairs": 6,
+        "publish_lag_delta_by_ordinal_ns": {},
+        "publish_lag_delta_ns": {
+          "count": 0,
+          "max": null,
+          "median": null,
+          "min": null,
+          "p90": null
+        },
+        "rescued": 0,
+        "rescued_ids": [],
+        "retried_delta": 0,
+        "stored_delta": 0,
+        "strict_delta": 0,
+        "tied": 0
+      },
+      "modes": {
+        "fifo": {
+          "after_last": 0,
+          "canceled": 0,
+          "cases": 6,
+          "changes": 0,
+          "choices": 36,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 73335000,
+            "median": 42442125.0,
+            "min": 40887500,
+            "p90": 73335000
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "close": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "commit": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "dispatch": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "entry": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "execute": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "exit": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "notify": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "queue": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "setup": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "total": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            }
+          },
+          "grants_passed": 0,
+          "label2": 12,
+          "missed_protected": 0,
+          "no_visible_change_cases": 0,
+          "offered": 36,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "passed": 0,
+          "promised": 36,
+          "protected": 36,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.7645116732491599,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 36,
+              "max": 229583,
+              "median": 36021.0,
+              "min": 28584,
+              "p90": 51125
+            },
+            "close": {
+              "count": 36,
+              "max": 4247416,
+              "median": 88645.5,
+              "min": 33042,
+              "p90": 129000
+            },
+            "commit": {
+              "count": 36,
+              "max": 9642917,
+              "median": 5809250.0,
+              "min": 5025709,
+              "p90": 6632750
+            },
+            "entry": {
+              "count": 36,
+              "max": 414375,
+              "median": 4708.5,
+              "min": 3209,
+              "p90": 7709
+            },
+            "execute": {
+              "count": 36,
+              "max": 7906833,
+              "median": 1030687.0,
+              "min": 768750,
+              "p90": 3518083
+            },
+            "exit": {
+              "count": 36,
+              "max": 17709,
+              "median": 5583.0,
+              "min": 3042,
+              "p90": 11417
+            },
+            "queue": {
+              "count": 36,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 36,
+              "max": 2739333,
+              "median": 95416.5,
+              "min": 75291,
+              "p90": 134250
+            },
+            "total": {
+              "count": 36,
+              "max": 15607542,
+              "median": 7004729.0,
+              "min": 6222500,
+              "p90": 12389334
+            }
+          },
+          "stored": 36,
+          "strict": 36,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 36,
+          "unseen": 0
+        },
+        "native": {
+          "after_last": 0,
+          "canceled": 0,
+          "cases": 6,
+          "changes": 0,
+          "choices": 36,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 68329708,
+            "median": 41758271.0,
+            "min": 39957000,
+            "p90": 68329708
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "close": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "commit": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "dispatch": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "entry": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "execute": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "exit": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "notify": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "queue": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "setup": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "total": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            }
+          },
+          "grants_passed": 0,
+          "label2": 12,
+          "missed_protected": 0,
+          "no_visible_change_cases": 0,
+          "offered": 36,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "passed": 0,
+          "promised": 36,
+          "protected": 36,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.6794512157842933,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 36,
+              "max": 239125,
+              "median": 36354.5,
+              "min": 28750,
+              "p90": 115833
+            },
+            "close": {
+              "count": 36,
+              "max": 473750,
+              "median": 99916.5,
+              "min": 41792,
+              "p90": 234208
+            },
+            "commit": {
+              "count": 36,
+              "max": 7088084,
+              "median": 5902437.5,
+              "min": 4892459,
+              "p90": 6974500
+            },
+            "entry": {
+              "count": 36,
+              "max": 10125,
+              "median": 4333.5,
+              "min": 3167,
+              "p90": 9083
+            },
+            "execute": {
+              "count": 36,
+              "max": 5281750,
+              "median": 968604.5,
+              "min": 774417,
+              "p90": 3933292
+            },
+            "exit": {
+              "count": 36,
+              "max": 15709,
+              "median": 4500.5,
+              "min": 2958,
+              "p90": 13250
+            },
+            "queue": {
+              "count": 36,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 36,
+              "max": 513334,
+              "median": 95708.0,
+              "min": 71834,
+              "p90": 279708
+            },
+            "total": {
+              "count": 36,
+              "max": 12318917,
+              "median": 7062729.0,
+              "min": 5950250,
+              "p90": 11263375
+            }
+          },
+          "stored": 36,
+          "strict": 36,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 36,
+          "unseen": 0
+        }
+      },
+      "promised": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "1": {
+      "excluded": [
+        2,
+        5
+      ],
+      "fifo_minus_native": {
+        "changed_orders": 4,
+        "displaced": 1,
+        "displaced_ids": [
+          [
+            1,
+            5,
+            4
+          ]
+        ],
+        "earlier": 4,
+        "elapsed_delta_ns": {
+          "count": 6,
+          "max": 358492375,
+          "median": 277107083.5,
+          "min": -3614792,
+          "p90": 358492375
+        },
+        "gained_strict": 2,
+        "later": 2,
+        "lost_strict": 1,
+        "missed_protected_delta": -1,
+        "pairs": 6,
+        "publish_lag_delta_by_ordinal_ns": {
+          "1": {
+            "count": 6,
+            "max": 1982001,
+            "median": -36819458.5,
+            "min": -57296917,
+            "p90": 1982001
+          }
+        },
+        "publish_lag_delta_ns": {
+          "count": 6,
+          "max": 1982001,
+          "median": -36819458.5,
+          "min": -57296917,
+          "p90": 1982001
+        },
+        "rescued": 2,
+        "rescued_ids": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            4
+          ]
+        ],
+        "retried_delta": 8,
+        "stored_delta": 0,
+        "strict_delta": 1,
+        "tied": 0
+      },
+      "modes": {
+        "fifo": {
+          "after_last": 0,
+          "canceled": 0,
+          "cases": 6,
+          "changes": 6,
+          "choices": 48,
+          "crossed": 0,
+          "denied": 12,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 409148208,
+            "median": 344990896.0,
+            "min": 343255125,
+            "p90": 409148208
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 6,
+              "max": 53250,
+              "median": 44021.0,
+              "min": 30834,
+              "p90": 53250
+            },
+            "close": {
+              "count": 6,
+              "max": 107750,
+              "median": 50020.5,
+              "min": 38500,
+              "p90": 107750
+            },
+            "commit": {
+              "count": 6,
+              "max": 5780375,
+              "median": 3893729.0,
+              "min": 3402834,
+              "p90": 5780375
+            },
+            "dispatch": {
+              "count": 6,
+              "max": 543750,
+              "median": 319437.0,
+              "min": 70875,
+              "p90": 543750
+            },
+            "entry": {
+              "count": 6,
+              "max": 21166,
+              "median": 5333.0,
+              "min": 3959,
+              "p90": 21166
+            },
+            "execute": {
+              "count": 6,
+              "max": 560541,
+              "median": 448229.5,
+              "min": 384166,
+              "p90": 560541
+            },
+            "exit": {
+              "count": 6,
+              "max": 14459,
+              "median": 6604.0,
+              "min": 5041,
+              "p90": 14459
+            },
+            "notify": {
+              "count": 6,
+              "max": 958,
+              "median": 666.5,
+              "min": 500,
+              "p90": 958
+            },
+            "queue": {
+              "count": 6,
+              "max": 5798666,
+              "median": 689521.0,
+              "min": 196542,
+              "p90": 5798666
+            },
+            "setup": {
+              "count": 6,
+              "max": 223167,
+              "median": 173020.5,
+              "min": 131041,
+              "p90": 223167
+            },
+            "total": {
+              "count": 6,
+              "max": 10787791,
+              "median": 6153604.0,
+              "min": 4568166,
+              "p90": 10787791
+            }
+          },
+          "grants_passed": 0,
+          "label2": 0,
+          "missed_protected": 1,
+          "no_visible_change_cases": 0,
+          "offered": 36,
+          "overlap_cases": 6,
+          "overlaps": 6,
+          "passed": 0,
+          "promised": 36,
+          "protected": 24,
+          "publish_lag_ns": {
+            "count": 6,
+            "max": 10787791,
+            "median": 6153604.0,
+            "min": 4568166,
+            "p90": 10787791
+          },
+          "read_denied": 0,
+          "recovered": 12,
+          "relative_spread": 0.19099948365014247,
+          "retried": 12,
+          "return_lag_ns": {
+            "count": 6,
+            "max": 10787083,
+            "median": 6152875.0,
+            "min": 4567541,
+            "p90": 10787083
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 96,
+              "max": 1692125,
+              "median": 38438.0,
+              "min": 26375,
+              "p90": 54541
+            },
+            "close": {
+              "count": 96,
+              "max": 2766875,
+              "median": 53833.5,
+              "min": 22250,
+              "p90": 114875
+            },
+            "commit": {
+              "count": 96,
+              "max": 10746167,
+              "median": 4852146.0,
+              "min": 2833,
+              "p90": 5994708
+            },
+            "entry": {
+              "count": 96,
+              "max": 19625,
+              "median": 4958.0,
+              "min": 2375,
+              "p90": 9833
+            },
+            "execute": {
+              "count": 96,
+              "max": 4140750,
+              "median": 766520.5,
+              "min": 207042,
+              "p90": 1972459
+            },
+            "exit": {
+              "count": 96,
+              "max": 23125,
+              "median": 4312.5,
+              "min": 2250,
+              "p90": 10708
+            },
+            "queue": {
+              "count": 96,
+              "max": 6413375,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 96,
+              "max": 2087792,
+              "median": 96895.5,
+              "min": 60875,
+              "p90": 209292
+            },
+            "total": {
+              "count": 96,
+              "max": 12997917,
+              "median": 6209250.0,
+              "min": 349791,
+              "p90": 8366875
+            }
+          },
+          "stored": 36,
+          "strict": 23,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 23,
+          "unseen": 0
+        },
+        "native": {
+          "after_last": 4,
+          "canceled": 0,
+          "cases": 6,
+          "changes": 6,
+          "choices": 40,
+          "crossed": 0,
+          "denied": 4,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 347557917,
+            "median": 73311583.5,
+            "min": 50655833,
+            "p90": 347557917
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 6,
+              "max": 54201333,
+              "median": 34977895.5,
+              "min": 73041,
+              "p90": 54201333
+            },
+            "close": {
+              "count": 6,
+              "max": 103791,
+              "median": 53708.5,
+              "min": 34458,
+              "p90": 103791
+            },
+            "commit": {
+              "count": 6,
+              "max": 6838709,
+              "median": 3969355.0,
+              "min": 3393583,
+              "p90": 6838709
+            },
+            "dispatch": {
+              "count": 6,
+              "max": 2699791,
+              "median": 109833.0,
+              "min": 66750,
+              "p90": 2699791
+            },
+            "entry": {
+              "count": 6,
+              "max": 7625,
+              "median": 5562.5,
+              "min": 4625,
+              "p90": 7625
+            },
+            "execute": {
+              "count": 6,
+              "max": 606000,
+              "median": 499125.0,
+              "min": 403750,
+              "p90": 606000
+            },
+            "exit": {
+              "count": 6,
+              "max": 5917,
+              "median": 4125.0,
+              "min": 2500,
+              "p90": 5917
+            },
+            "notify": {
+              "count": 6,
+              "max": 1125,
+              "median": 896.0,
+              "min": 583,
+              "p90": 1125
+            },
+            "queue": {
+              "count": 6,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 6,
+              "max": 1715917,
+              "median": 894646.0,
+              "min": 242000,
+              "p90": 1715917
+            },
+            "total": {
+              "count": 6,
+              "max": 62842709,
+              "median": 42034166.5,
+              "min": 5034166,
+              "p90": 62842709
+            }
+          },
+          "grants_passed": 4,
+          "label2": 0,
+          "missed_protected": 2,
+          "no_visible_change_cases": 4,
+          "offered": 36,
+          "overlap_cases": 6,
+          "overlaps": 6,
+          "passed": 15,
+          "promised": 36,
+          "protected": 24,
+          "publish_lag_ns": {
+            "count": 6,
+            "max": 62842709,
+            "median": 42034166.5,
+            "min": 5034166,
+            "p90": 62842709
+          },
+          "read_denied": 0,
+          "recovered": 4,
+          "relative_spread": 4.049865926030638,
+          "retried": 4,
+          "return_lag_ns": {
+            "count": 6,
+            "max": 62841709,
+            "median": 42033270.5,
+            "min": 5033583,
+            "p90": 62841709
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 56,
+              "max": 8958292,
+              "median": 36249.5,
+              "min": 26291,
+              "p90": 62500
+            },
+            "close": {
+              "count": 56,
+              "max": 121333,
+              "median": 54396.0,
+              "min": 23000,
+              "p90": 101833
+            },
+            "commit": {
+              "count": 56,
+              "max": 9971292,
+              "median": 5406542.0,
+              "min": 2834,
+              "p90": 7199167
+            },
+            "entry": {
+              "count": 56,
+              "max": 15708,
+              "median": 4500.0,
+              "min": 2250,
+              "p90": 6042
+            },
+            "execute": {
+              "count": 56,
+              "max": 2112666,
+              "median": 964541.5,
+              "min": 229958,
+              "p90": 1534375
+            },
+            "exit": {
+              "count": 56,
+              "max": 10584,
+              "median": 4000.0,
+              "min": 2292,
+              "p90": 6625
+            },
+            "queue": {
+              "count": 56,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 56,
+              "max": 683625,
+              "median": 94104.5,
+              "min": 58792,
+              "p90": 155333
+            },
+            "total": {
+              "count": 56,
+              "max": 11297834,
+              "median": 6913416.5,
+              "min": 371667,
+              "p90": 9297000
+            }
+          },
+          "stored": 36,
+          "strict": 22,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30,
+          "unseen": 4
+        }
+      },
+      "promised": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    "10": {
+      "excluded": [
+        1,
+        4
+      ],
+      "fifo_minus_native": {
+        "changed_orders": 5,
+        "displaced": 0,
+        "displaced_ids": [],
+        "earlier": 12,
+        "elapsed_delta_ns": {
+          "count": 6,
+          "max": 77559625,
+          "median": 60808916.5,
+          "min": -21051708,
+          "p90": 77559625
+        },
+        "gained_strict": 5,
+        "later": 0,
+        "lost_strict": 0,
+        "missed_protected_delta": 0,
+        "pairs": 6,
+        "publish_lag_delta_by_ordinal_ns": {
+          "1": {
+            "count": 6,
+            "max": -1062042,
+            "median": -51337812.5,
+            "min": -53842792,
+            "p90": -1062042
+          },
+          "2": {
+            "count": 6,
+            "max": -20317792,
+            "median": -38520396.0,
+            "min": -102468959,
+            "p90": -20317792
+          }
+        },
+        "publish_lag_delta_ns": {
+          "count": 12,
+          "max": -1062042,
+          "median": -39729646.0,
+          "min": -102468959,
+          "p90": -20317792
+        },
+        "rescued": 0,
+        "rescued_ids": [],
+        "retried_delta": 5,
+        "stored_delta": -5,
+        "strict_delta": 5,
+        "tied": 0
+      },
+      "modes": {
+        "fifo": {
+          "after_last": 0,
+          "canceled": 6,
+          "cases": 6,
+          "changes": 12,
+          "choices": 36,
+          "crossed": 0,
+          "denied": 6,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 147069417,
+            "median": 128153416.5,
+            "min": 126194542,
+            "p90": 147069417
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 12,
+              "max": 60791,
+              "median": 33271.0,
+              "min": 26750,
+              "p90": 47041
+            },
+            "close": {
+              "count": 12,
+              "max": 92292,
+              "median": 45187.5,
+              "min": 39166,
+              "p90": 90208
+            },
+            "commit": {
+              "count": 12,
+              "max": 3902625,
+              "median": 3550917.0,
+              "min": 3369917,
+              "p90": 3874625
+            },
+            "dispatch": {
+              "count": 12,
+              "max": 688833,
+              "median": 114313.0,
+              "min": 57167,
+              "p90": 570500
+            },
+            "entry": {
+              "count": 12,
+              "max": 11708,
+              "median": 5041.5,
+              "min": 2416,
+              "p90": 6750
+            },
+            "execute": {
+              "count": 12,
+              "max": 772000,
+              "median": 409875.0,
+              "min": 357542,
+              "p90": 767667
+            },
+            "exit": {
+              "count": 12,
+              "max": 14542,
+              "median": 5812.5,
+              "min": 4750,
+              "p90": 8125
+            },
+            "notify": {
+              "count": 12,
+              "max": 1208,
+              "median": 541.5,
+              "min": 416,
+              "p90": 708
+            },
+            "queue": {
+              "count": 12,
+              "max": 5901458,
+              "median": 3232021.0,
+              "min": 13916,
+              "p90": 4538084
+            },
+            "setup": {
+              "count": 12,
+              "max": 277084,
+              "median": 139374.5,
+              "min": 82541,
+              "p90": 166459
+            },
+            "total": {
+              "count": 12,
+              "max": 10958375,
+              "median": 7817813.0,
+              "min": 4271833,
+              "p90": 8734083
+            }
+          },
+          "grants_passed": 0,
+          "label2": 6,
+          "missed_protected": 0,
+          "no_visible_change_cases": 0,
+          "offered": 36,
+          "overlap_cases": 6,
+          "overlaps": 12,
+          "passed": 0,
+          "promised": 30,
+          "protected": 18,
+          "publish_lag_ns": {
+            "count": 12,
+            "max": 10958375,
+            "median": 7817813.0,
+            "min": 4271833,
+            "p90": 8734083
+          },
+          "read_denied": 0,
+          "recovered": 6,
+          "relative_spread": 0.16288972678305458,
+          "retried": 6,
+          "return_lag_ns": {
+            "count": 12,
+            "max": 10957167,
+            "median": 7817312.5,
+            "min": 4271417,
+            "p90": 8733375
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 60,
+              "max": 405125,
+              "median": 35500.0,
+              "min": 27958,
+              "p90": 54709
+            },
+            "close": {
+              "count": 60,
+              "max": 2321333,
+              "median": 54333.5,
+              "min": 23709,
+              "p90": 106500
+            },
+            "commit": {
+              "count": 60,
+              "max": 6055834,
+              "median": 5026584.0,
+              "min": 2583,
+              "p90": 5720292
+            },
+            "entry": {
+              "count": 60,
+              "max": 13792,
+              "median": 4167.0,
+              "min": 2041,
+              "p90": 6542
+            },
+            "execute": {
+              "count": 60,
+              "max": 2846417,
+              "median": 824521.0,
+              "min": 196209,
+              "p90": 1498834
+            },
+            "exit": {
+              "count": 60,
+              "max": 21834,
+              "median": 4250.0,
+              "min": 2625,
+              "p90": 8875
+            },
+            "queue": {
+              "count": 60,
+              "max": 4565584,
+              "median": 0.0,
+              "min": 0,
+              "p90": 4297000
+            },
+            "setup": {
+              "count": 60,
+              "max": 234042,
+              "median": 95687.5,
+              "min": 68750,
+              "p90": 165125
+            },
+            "total": {
+              "count": 60,
+              "max": 12047500,
+              "median": 6638021.0,
+              "min": 343417,
+              "p90": 9316625
+            }
+          },
+          "stored": 30,
+          "strict": 24,
+          "strict_recoveries": 6,
+          "switches": 0,
+          "timely": 24,
+          "unseen": 0
+        },
+        "native": {
+          "after_last": 10,
+          "canceled": 1,
+          "cases": 6,
+          "changes": 12,
+          "choices": 36,
+          "crossed": 0,
+          "denied": 1,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 168121125,
+            "median": 67344500.0,
+            "min": 48634917,
+            "p90": 168121125
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 12,
+              "max": 56423792,
+              "median": 14769354.0,
+              "min": 28958,
+              "p90": 54525834
+            },
+            "close": {
+              "count": 12,
+              "max": 3270709,
+              "median": 49292.0,
+              "min": 34291,
+              "p90": 55500
+            },
+            "commit": {
+              "count": 12,
+              "max": 4684917,
+              "median": 3961479.0,
+              "min": 3619792,
+              "p90": 4443958
+            },
+            "dispatch": {
+              "count": 12,
+              "max": 41110958,
+              "median": 426791.5,
+              "min": 56833,
+              "p90": 38697667
+            },
+            "entry": {
+              "count": 12,
+              "max": 6375,
+              "median": 4166.5,
+              "min": 2916,
+              "p90": 6084
+            },
+            "execute": {
+              "count": 12,
+              "max": 79281042,
+              "median": 473979.0,
+              "min": 367209,
+              "p90": 587250
+            },
+            "exit": {
+              "count": 12,
+              "max": 5875,
+              "median": 3104.5,
+              "min": 2458,
+              "p90": 5083
+            },
+            "notify": {
+              "count": 12,
+              "max": 1125,
+              "median": 645.5,
+              "min": 541,
+              "p90": 750
+            },
+            "queue": {
+              "count": 12,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 12,
+              "max": 3292750,
+              "median": 351146.0,
+              "min": 77959,
+              "p90": 1010000
+            },
+            "total": {
+              "count": 12,
+              "max": 111203042,
+              "median": 44512937.5,
+              "min": 12020417,
+              "p90": 62101500
+            }
+          },
+          "grants_passed": 6,
+          "label2": 6,
+          "missed_protected": 0,
+          "no_visible_change_cases": 5,
+          "offered": 36,
+          "overlap_cases": 6,
+          "overlaps": 7,
+          "passed": 28,
+          "promised": 30,
+          "protected": 18,
+          "publish_lag_ns": {
+            "count": 12,
+            "max": 111203042,
+            "median": 44512937.5,
+            "min": 12020417,
+            "p90": 62101500
+          },
+          "read_denied": 0,
+          "recovered": 1,
+          "relative_spread": 1.774253398570039,
+          "retried": 1,
+          "return_lag_ns": {
+            "count": 12,
+            "max": 111201917,
+            "median": 44512229.0,
+            "min": 12019708,
+            "p90": 62100750
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 40,
+              "max": 8298708,
+              "median": 33521.0,
+              "min": 27458,
+              "p90": 46916
+            },
+            "close": {
+              "count": 40,
+              "max": 126667,
+              "median": 56229.5,
+              "min": 29500,
+              "p90": 111333
+            },
+            "commit": {
+              "count": 40,
+              "max": 8886542,
+              "median": 5618166.5,
+              "min": 3583,
+              "p90": 6299792
+            },
+            "entry": {
+              "count": 40,
+              "max": 10375,
+              "median": 4271.0,
+              "min": 3208,
+              "p90": 5625
+            },
+            "execute": {
+              "count": 40,
+              "max": 2980416,
+              "median": 917062.5,
+              "min": 264417,
+              "p90": 1367583
+            },
+            "exit": {
+              "count": 40,
+              "max": 6209,
+              "median": 4167.0,
+              "min": 3250,
+              "p90": 5208
+            },
+            "queue": {
+              "count": 40,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 40,
+              "max": 547458,
+              "median": 92292.0,
+              "min": 72500,
+              "p90": 105792
+            },
+            "total": {
+              "count": 40,
+              "max": 14902666,
+              "median": 6822896.5,
+              "min": 447917,
+              "p90": 8211417
+            }
+          },
+          "stored": 35,
+          "strict": 19,
+          "strict_recoveries": 1,
+          "switches": 0,
+          "timely": 29,
+          "unseen": 10
+        }
+      },
+      "promised": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        2,
+        3,
+        5
+      ]
+    },
+    "2": {
+      "excluded": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "fifo_minus_native": {
+        "changed_orders": 6,
+        "displaced": 0,
+        "displaced_ids": [],
+        "earlier": 12,
+        "elapsed_delta_ns": {
+          "count": 6,
+          "max": 274246750,
+          "median": 219341354.5,
+          "min": 215236959,
+          "p90": 274246750
+        },
+        "gained_strict": 6,
+        "later": 0,
+        "lost_strict": 0,
+        "missed_protected_delta": 0,
+        "pairs": 6,
+        "publish_lag_delta_by_ordinal_ns": {
+          "1": {
+            "count": 6,
+            "max": -49230417,
+            "median": -51354000.0,
+            "min": -52451959,
+            "p90": -49230417
+          },
+          "2": {
+            "count": 6,
+            "max": -30774042,
+            "median": -34228938.0,
+            "min": -38216832,
+            "p90": -30774042
+          }
+        },
+        "publish_lag_delta_ns": {
+          "count": 12,
+          "max": -30774042,
+          "median": -43723624.5,
+          "min": -52451959,
+          "p90": -30981459
+        },
+        "rescued": 0,
+        "rescued_ids": [],
+        "retried_delta": 12,
+        "stored_delta": 0,
+        "strict_delta": 6,
+        "tied": 0
+      },
+      "modes": {
+        "fifo": {
+          "after_last": 0,
+          "canceled": 0,
+          "cases": 6,
+          "changes": 12,
+          "choices": 48,
+          "crossed": 6,
+          "denied": 12,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 341893167,
+            "median": 287865250.5,
+            "min": 283199209,
+            "p90": 341893167
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 12,
+              "max": 59917,
+              "median": 36750.0,
+              "min": 30542,
+              "p90": 45000
+            },
+            "close": {
+              "count": 12,
+              "max": 101208,
+              "median": 56666.5,
+              "min": 35542,
+              "p90": 90042
+            },
+            "commit": {
+              "count": 12,
+              "max": 4891500,
+              "median": 3777479.0,
+              "min": 3448792,
+              "p90": 4864917
+            },
+            "dispatch": {
+              "count": 12,
+              "max": 810625,
+              "median": 256062.5,
+              "min": 56333,
+              "p90": 785000
+            },
+            "entry": {
+              "count": 12,
+              "max": 20375,
+              "median": 5583.5,
+              "min": 3333,
+              "p90": 17375
+            },
+            "execute": {
+              "count": 12,
+              "max": 1466833,
+              "median": 467229.5,
+              "min": 394083,
+              "p90": 606875
+            },
+            "exit": {
+              "count": 12,
+              "max": 14792,
+              "median": 6562.5,
+              "min": 4417,
+              "p90": 8250
+            },
+            "notify": {
+              "count": 12,
+              "max": 958,
+              "median": 583.0,
+              "min": 417,
+              "p90": 791
+            },
+            "queue": {
+              "count": 12,
+              "max": 8151667,
+              "median": 3588917.0,
+              "min": 928583,
+              "p90": 6470667
+            },
+            "setup": {
+              "count": 12,
+              "max": 191084,
+              "median": 148125.0,
+              "min": 119583,
+              "p90": 174458
+            },
+            "total": {
+              "count": 12,
+              "max": 12621791,
+              "median": 9126916.5,
+              "min": 5907833,
+              "p90": 11882875
+            }
+          },
+          "grants_passed": 0,
+          "label2": 18,
+          "missed_protected": 0,
+          "no_visible_change_cases": 0,
+          "offered": 36,
+          "overlap_cases": 6,
+          "overlaps": 12,
+          "passed": 0,
+          "promised": 36,
+          "protected": 12,
+          "publish_lag_ns": {
+            "count": 12,
+            "max": 12621791,
+            "median": 9126916.5,
+            "min": 5907833,
+            "p90": 11882875
+          },
+          "read_denied": 0,
+          "recovered": 12,
+          "relative_spread": 0.20389386318096078,
+          "retried": 12,
+          "return_lag_ns": {
+            "count": 12,
+            "max": 12621041,
+            "median": 9126208.5,
+            "min": 5907292,
+            "p90": 11882250
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 96,
+              "max": 501250,
+              "median": 38562.5,
+              "min": 27000,
+              "p90": 63125
+            },
+            "close": {
+              "count": 96,
+              "max": 3177959,
+              "median": 53853.5,
+              "min": 22000,
+              "p90": 117041
+            },
+            "commit": {
+              "count": 96,
+              "max": 26286083,
+              "median": 4878645.5,
+              "min": 2625,
+              "p90": 5975333
+            },
+            "entry": {
+              "count": 96,
+              "max": 44917,
+              "median": 4604.0,
+              "min": 2209,
+              "p90": 11000
+            },
+            "execute": {
+              "count": 96,
+              "max": 4122292,
+              "median": 708042.0,
+              "min": 211917,
+              "p90": 1570375
+            },
+            "exit": {
+              "count": 96,
+              "max": 15125,
+              "median": 4667.0,
+              "min": 2083,
+              "p90": 9750
+            },
+            "queue": {
+              "count": 96,
+              "max": 5638000,
+              "median": 0.0,
+              "min": 0,
+              "p90": 4306500
+            },
+            "setup": {
+              "count": 96,
+              "max": 2148416,
+              "median": 98375.0,
+              "min": 59875,
+              "p90": 200458
+            },
+            "total": {
+              "count": 96,
+              "max": 28120209,
+              "median": 6046708.5,
+              "min": 356875,
+              "p90": 11344750
+            }
+          },
+          "stored": 36,
+          "strict": 24,
+          "strict_recoveries": 6,
+          "switches": 0,
+          "timely": 30,
+          "unseen": 0
+        },
+        "native": {
+          "after_last": 12,
+          "canceled": 0,
+          "cases": 6,
+          "changes": 12,
+          "choices": 36,
+          "crossed": 6,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 69243250,
+            "median": 67725479.5,
+            "min": 67215625,
+            "p90": 69243250
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 12,
+              "max": 54472083,
+              "median": 26738937.5,
+              "min": 33791,
+              "p90": 54373417
+            },
+            "close": {
+              "count": 12,
+              "max": 95917,
+              "median": 52333.5,
+              "min": 38750,
+              "p90": 75333
+            },
+            "commit": {
+              "count": 12,
+              "max": 5168042,
+              "median": 3854000.0,
+              "min": 3770584,
+              "p90": 4158000
+            },
+            "dispatch": {
+              "count": 12,
+              "max": 40559166,
+              "median": 19287437.5,
+              "min": 56334,
+              "p90": 39245292
+            },
+            "entry": {
+              "count": 12,
+              "max": 7584,
+              "median": 4666.5,
+              "min": 3417,
+              "p90": 6417
+            },
+            "execute": {
+              "count": 12,
+              "max": 2322833,
+              "median": 536916.5,
+              "min": 443917,
+              "p90": 1038708
+            },
+            "exit": {
+              "count": 12,
+              "max": 5458,
+              "median": 3812.5,
+              "min": 2750,
+              "p90": 5208
+            },
+            "notify": {
+              "count": 12,
+              "max": 958,
+              "median": 687.5,
+              "min": 500,
+              "p90": 834
+            },
+            "queue": {
+              "count": 12,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 12,
+              "max": 1087083,
+              "median": 191666.5,
+              "min": 84167,
+              "p90": 1013542
+            },
+            "total": {
+              "count": 12,
+              "max": 61551750,
+              "median": 52031020.5,
+              "min": 42656917,
+              "p90": 60236209
+            }
+          },
+          "grants_passed": 6,
+          "label2": 18,
+          "missed_protected": 0,
+          "no_visible_change_cases": 6,
+          "offered": 36,
+          "overlap_cases": 6,
+          "overlaps": 6,
+          "passed": 30,
+          "promised": 36,
+          "protected": 12,
+          "publish_lag_ns": {
+            "count": 12,
+            "max": 61551750,
+            "median": 52031020.5,
+            "min": 42656917,
+            "p90": 60236209
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.02993887994547163,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 12,
+            "max": 61551083,
+            "median": 52030333.0,
+            "min": 42656167,
+            "p90": 60235459
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 36,
+              "max": 56041,
+              "median": 35313.0,
+              "min": 28458,
+              "p90": 48833
+            },
+            "close": {
+              "count": 36,
+              "max": 138542,
+              "median": 58041.5,
+              "min": 41875,
+              "p90": 124959
+            },
+            "commit": {
+              "count": 36,
+              "max": 9054250,
+              "median": 5807917.0,
+              "min": 4792000,
+              "p90": 6522375
+            },
+            "entry": {
+              "count": 36,
+              "max": 6708,
+              "median": 4458.5,
+              "min": 2833,
+              "p90": 5833
+            },
+            "execute": {
+              "count": 36,
+              "max": 4032084,
+              "median": 1015416.5,
+              "min": 826667,
+              "p90": 2047000
+            },
+            "exit": {
+              "count": 36,
+              "max": 7208,
+              "median": 4791.5,
+              "min": 2958,
+              "p90": 6541
+            },
+            "queue": {
+              "count": 36,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 36,
+              "max": 1079083,
+              "median": 99500.0,
+              "min": 78291,
+              "p90": 117500
+            },
+            "total": {
+              "count": 36,
+              "max": 13237416,
+              "median": 7124958.5,
+              "min": 6372375,
+              "p90": 7924792
+            }
+          },
+          "stored": 36,
+          "strict": 18,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 36,
+          "unseen": 12
+        }
+      },
+      "promised": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        2,
+        4
+      ]
+    },
+    "3": {
+      "excluded": [
+        1,
+        4
+      ],
+      "fifo_minus_native": {
+        "changed_orders": 6,
+        "displaced": 0,
+        "displaced_ids": [],
+        "earlier": 11,
+        "elapsed_delta_ns": {
+          "count": 6,
+          "max": 225656417,
+          "median": 186568083.5,
+          "min": 1244499,
+          "p90": 225656417
+        },
+        "gained_strict": 0,
+        "later": 1,
+        "lost_strict": 0,
+        "missed_protected_delta": 0,
+        "pairs": 6,
+        "publish_lag_delta_by_ordinal_ns": {
+          "1": {
+            "count": 6,
+            "max": -18503584,
+            "median": -51596541.0,
+            "min": -54953958,
+            "p90": -18503584
+          },
+          "2": {
+            "count": 6,
+            "max": 509958,
+            "median": -36640583.5,
+            "min": -39824417,
+            "p90": 509958
+          }
+        },
+        "publish_lag_delta_ns": {
+          "count": 12,
+          "max": 509958,
+          "median": -38971000.0,
+          "min": -54953958,
+          "p90": -18503584
+        },
+        "rescued": 0,
+        "rescued_ids": [],
+        "retried_delta": 5,
+        "stored_delta": -5,
+        "strict_delta": 0,
+        "tied": 0
+      },
+      "modes": {
+        "fifo": {
+          "after_last": 0,
+          "canceled": 6,
+          "cases": 6,
+          "changes": 12,
+          "choices": 37,
+          "crossed": 0,
+          "denied": 7,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 292016250,
+            "median": 256510313.0,
+            "min": 253383625,
+            "p90": 292016250
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 12,
+              "max": 51458,
+              "median": 39542.0,
+              "min": 30250,
+              "p90": 48917
+            },
+            "close": {
+              "count": 12,
+              "max": 285834,
+              "median": 50854.0,
+              "min": 36459,
+              "p90": 112000
+            },
+            "commit": {
+              "count": 12,
+              "max": 4633167,
+              "median": 3685708.5,
+              "min": 3296417,
+              "p90": 4571333
+            },
+            "dispatch": {
+              "count": 12,
+              "max": 486125,
+              "median": 153500.0,
+              "min": 55917,
+              "p90": 459042
+            },
+            "entry": {
+              "count": 12,
+              "max": 14375,
+              "median": 5125.0,
+              "min": 4042,
+              "p90": 10583
+            },
+            "execute": {
+              "count": 12,
+              "max": 2900583,
+              "median": 492875.0,
+              "min": 373250,
+              "p90": 559292
+            },
+            "exit": {
+              "count": 12,
+              "max": 11625,
+              "median": 6250.5,
+              "min": 5208,
+              "p90": 9125
+            },
+            "notify": {
+              "count": 12,
+              "max": 833,
+              "median": 583.0,
+              "min": 541,
+              "p90": 708
+            },
+            "queue": {
+              "count": 12,
+              "max": 6365375,
+              "median": 3162500.0,
+              "min": 189292,
+              "p90": 6002333
+            },
+            "setup": {
+              "count": 12,
+              "max": 189500,
+              "median": 146958.5,
+              "min": 109167,
+              "p90": 185541
+            },
+            "total": {
+              "count": 12,
+              "max": 10748042,
+              "median": 8150104.5,
+              "min": 4792083,
+              "p90": 10735000
+            }
+          },
+          "grants_passed": 0,
+          "label2": 12,
+          "missed_protected": 0,
+          "no_visible_change_cases": 0,
+          "offered": 36,
+          "overlap_cases": 6,
+          "overlaps": 12,
+          "passed": 0,
+          "promised": 36,
+          "protected": 24,
+          "publish_lag_ns": {
+            "count": 12,
+            "max": 10748042,
+            "median": 8150104.5,
+            "min": 4792083,
+            "p90": 10735000
+          },
+          "read_denied": 0,
+          "recovered": 6,
+          "relative_spread": 0.15060846695859748,
+          "retried": 6,
+          "return_lag_ns": {
+            "count": 12,
+            "max": 10747334,
+            "median": 8149541.5,
+            "min": 4791500,
+            "p90": 10734459
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 61,
+              "max": 158166,
+              "median": 37958,
+              "min": 27875,
+              "p90": 49875
+            },
+            "close": {
+              "count": 61,
+              "max": 1949458,
+              "median": 52334,
+              "min": 22584,
+              "p90": 111416
+            },
+            "commit": {
+              "count": 61,
+              "max": 8846667,
+              "median": 5148167,
+              "min": 2791,
+              "p90": 5954333
+            },
+            "entry": {
+              "count": 61,
+              "max": 12125,
+              "median": 4625,
+              "min": 2083,
+              "p90": 7500
+            },
+            "execute": {
+              "count": 61,
+              "max": 2143208,
+              "median": 808167,
+              "min": 210500,
+              "p90": 1340666
+            },
+            "exit": {
+              "count": 61,
+              "max": 14291,
+              "median": 4458,
+              "min": 2208,
+              "p90": 8875
+            },
+            "queue": {
+              "count": 61,
+              "max": 7667416,
+              "median": 0,
+              "min": 0,
+              "p90": 4335417
+            },
+            "setup": {
+              "count": 61,
+              "max": 1884292,
+              "median": 94916,
+              "min": 62750,
+              "p90": 157709
+            },
+            "total": {
+              "count": 61,
+              "max": 14664584,
+              "median": 6479250,
+              "min": 347458,
+              "p90": 11458166
+            }
+          },
+          "stored": 30,
+          "strict": 24,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 24,
+          "unseen": 0
+        },
+        "native": {
+          "after_last": 10,
+          "canceled": 1,
+          "cases": 6,
+          "changes": 12,
+          "choices": 37,
+          "crossed": 6,
+          "denied": 2,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 288087251,
+            "median": 68801062.5,
+            "min": 66359833,
+            "p90": 288087251
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 12,
+              "max": 54790875,
+              "median": 9194333.0,
+              "min": 28292,
+              "p90": 54383958
+            },
+            "close": {
+              "count": 12,
+              "max": 68417,
+              "median": 47937.5,
+              "min": 34334,
+              "p90": 56250
+            },
+            "commit": {
+              "count": 12,
+              "max": 4794666,
+              "median": 3874521.0,
+              "min": 3657000,
+              "p90": 4004708
+            },
+            "dispatch": {
+              "count": 12,
+              "max": 42122583,
+              "median": 3006479.0,
+              "min": 56375,
+              "p90": 41496083
+            },
+            "entry": {
+              "count": 12,
+              "max": 6500,
+              "median": 4479.5,
+              "min": 3042,
+              "p90": 6500
+            },
+            "execute": {
+              "count": 12,
+              "max": 1281834,
+              "median": 474979.5,
+              "min": 393833,
+              "p90": 574209
+            },
+            "exit": {
+              "count": 12,
+              "max": 6542,
+              "median": 4229.0,
+              "min": 3125,
+              "p90": 5542
+            },
+            "notify": {
+              "count": 12,
+              "max": 958,
+              "median": 750.0,
+              "min": 542,
+              "p90": 958
+            },
+            "queue": {
+              "count": 12,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 12,
+              "max": 3551375,
+              "median": 324604.5,
+              "min": 75875,
+              "p90": 3077250
+            },
+            "total": {
+              "count": 12,
+              "max": 63114792,
+              "median": 46301104.5,
+              "min": 9557667,
+              "p90": 62488208
+            }
+          },
+          "grants_passed": 6,
+          "label2": 12,
+          "missed_protected": 0,
+          "no_visible_change_cases": 5,
+          "offered": 36,
+          "overlap_cases": 6,
+          "overlaps": 7,
+          "passed": 27,
+          "promised": 36,
+          "protected": 24,
+          "publish_lag_ns": {
+            "count": 12,
+            "max": 63114792,
+            "median": 46301104.5,
+            "min": 9557667,
+            "p90": 62488208
+          },
+          "read_denied": 0,
+          "recovered": 1,
+          "relative_spread": 3.222732468702791,
+          "retried": 1,
+          "return_lag_ns": {
+            "count": 12,
+            "max": 63114125,
+            "median": 46300500.0,
+            "min": 9557000,
+            "p90": 62487583
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 41,
+              "max": 19133916,
+              "median": 36750,
+              "min": 27583,
+              "p90": 51250
+            },
+            "close": {
+              "count": 41,
+              "max": 125209,
+              "median": 56125,
+              "min": 30333,
+              "p90": 120959
+            },
+            "commit": {
+              "count": 41,
+              "max": 8647084,
+              "median": 5650666,
+              "min": 3458,
+              "p90": 6778541
+            },
+            "entry": {
+              "count": 41,
+              "max": 11625,
+              "median": 4583,
+              "min": 2959,
+              "p90": 6000
+            },
+            "execute": {
+              "count": 41,
+              "max": 4070208,
+              "median": 993834,
+              "min": 234042,
+              "p90": 1517041
+            },
+            "exit": {
+              "count": 41,
+              "max": 13583,
+              "median": 4666,
+              "min": 3000,
+              "p90": 7000
+            },
+            "queue": {
+              "count": 41,
+              "max": 0,
+              "median": 0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 41,
+              "max": 508083,
+              "median": 94125,
+              "min": 72292,
+              "p90": 109875
+            },
+            "total": {
+              "count": 41,
+              "max": 19930709,
+              "median": 6993375,
+              "min": 436709,
+              "p90": 8271541
+            }
+          },
+          "stored": 35,
+          "strict": 24,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 34,
+          "unseen": 10
+        }
+      },
+      "promised": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        0,
+        2,
+        3,
+        5
+      ]
+    },
+    "4": {
+      "excluded": [],
+      "fifo_minus_native": {
+        "changed_orders": 0,
+        "displaced": 0,
+        "displaced_ids": [],
+        "earlier": 0,
+        "elapsed_delta_ns": {
+          "count": 6,
+          "max": 1912166,
+          "median": 358270.0,
+          "min": -3643750,
+          "p90": 1912166
+        },
+        "gained_strict": 0,
+        "later": 0,
+        "lost_strict": 0,
+        "missed_protected_delta": 0,
+        "pairs": 6,
+        "publish_lag_delta_by_ordinal_ns": {},
+        "publish_lag_delta_ns": {
+          "count": 0,
+          "max": null,
+          "median": null,
+          "min": null,
+          "p90": null
+        },
+        "rescued": 0,
+        "rescued_ids": [],
+        "retried_delta": 0,
+        "stored_delta": 0,
+        "strict_delta": 0,
+        "tied": 0
+      },
+      "modes": {
+        "fifo": {
+          "after_last": 0,
+          "canceled": 0,
+          "cases": 6,
+          "changes": 0,
+          "choices": 36,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 43160667,
+            "median": 41784916.5,
+            "min": 39535458,
+            "p90": 43160667
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "close": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "commit": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "dispatch": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "entry": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "execute": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "exit": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "notify": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "queue": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "setup": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "total": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            }
+          },
+          "grants_passed": 0,
+          "label2": 0,
+          "missed_protected": 0,
+          "no_visible_change_cases": 0,
+          "offered": 36,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "passed": 0,
+          "promised": 36,
+          "protected": 36,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.08675879488714545,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 36,
+              "max": 61375,
+              "median": 37625.0,
+              "min": 28292,
+              "p90": 48875
+            },
+            "close": {
+              "count": 36,
+              "max": 148000,
+              "median": 87375.0,
+              "min": 40292,
+              "p90": 130167
+            },
+            "commit": {
+              "count": 36,
+              "max": 6357875,
+              "median": 5696916.5,
+              "min": 4840875,
+              "p90": 6007583
+            },
+            "entry": {
+              "count": 36,
+              "max": 6833,
+              "median": 4354.0,
+              "min": 3250,
+              "p90": 6375
+            },
+            "execute": {
+              "count": 36,
+              "max": 1671125,
+              "median": 1024375.0,
+              "min": 783083,
+              "p90": 1479208
+            },
+            "exit": {
+              "count": 36,
+              "max": 9959,
+              "median": 4729.5,
+              "min": 3375,
+              "p90": 7584
+            },
+            "queue": {
+              "count": 36,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 36,
+              "max": 269875,
+              "median": 90958.5,
+              "min": 70500,
+              "p90": 120750
+            },
+            "total": {
+              "count": 36,
+              "max": 7705833,
+              "median": 6925729.5,
+              "min": 6192959,
+              "p90": 7480959
+            }
+          },
+          "stored": 36,
+          "strict": 36,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 36,
+          "unseen": 0
+        },
+        "native": {
+          "after_last": 0,
+          "canceled": 0,
+          "cases": 6,
+          "changes": 0,
+          "choices": 36,
+          "crossed": 0,
+          "denied": 0,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 46804417,
+            "median": 41063916.5,
+            "min": 39367292,
+            "p90": 46804417
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "close": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "commit": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "dispatch": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "entry": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "execute": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "exit": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "notify": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "queue": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "setup": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            },
+            "total": {
+              "count": 0,
+              "max": null,
+              "median": null,
+              "min": null,
+              "p90": null
+            }
+          },
+          "grants_passed": 0,
+          "label2": 0,
+          "missed_protected": 0,
+          "no_visible_change_cases": 0,
+          "offered": 36,
+          "overlap_cases": 0,
+          "overlaps": 0,
+          "passed": 0,
+          "promised": 36,
+          "protected": 36,
+          "publish_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "read_denied": 0,
+          "recovered": 0,
+          "relative_spread": 0.18111095175249542,
+          "retried": 0,
+          "return_lag_ns": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "p90": null
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 36,
+              "max": 106250,
+              "median": 36542.0,
+              "min": 28166,
+              "p90": 47500
+            },
+            "close": {
+              "count": 36,
+              "max": 128250,
+              "median": 67833.5,
+              "min": 40791,
+              "p90": 116958
+            },
+            "commit": {
+              "count": 36,
+              "max": 7486250,
+              "median": 5718000.0,
+              "min": 4733125,
+              "p90": 6501625
+            },
+            "entry": {
+              "count": 36,
+              "max": 6959,
+              "median": 4375.0,
+              "min": 3250,
+              "p90": 5750
+            },
+            "execute": {
+              "count": 36,
+              "max": 1557833,
+              "median": 1005125.0,
+              "min": 785292,
+              "p90": 1451292
+            },
+            "exit": {
+              "count": 36,
+              "max": 10875,
+              "median": 4208.5,
+              "min": 3000,
+              "p90": 8916
+            },
+            "queue": {
+              "count": 36,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 36,
+              "max": 150833,
+              "median": 95479.0,
+              "min": 71333,
+              "p90": 121875
+            },
+            "total": {
+              "count": 36,
+              "max": 9174291,
+              "median": 6915583.0,
+              "min": 5992792,
+              "p90": 7752709
+            }
+          },
+          "stored": 36,
+          "strict": 36,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 36,
+          "unseen": 0
+        }
+      },
+      "promised": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "5": {
+      "excluded": [
+        4,
+        5
+      ],
+      "fifo_minus_native": {
+        "changed_orders": 1,
+        "displaced": 0,
+        "displaced_ids": [],
+        "earlier": 1,
+        "elapsed_delta_ns": {
+          "count": 6,
+          "max": 262042208,
+          "median": -1582958.5,
+          "min": -4458083,
+          "p90": 262042208
+        },
+        "gained_strict": 0,
+        "later": 5,
+        "lost_strict": 0,
+        "missed_protected_delta": 0,
+        "pairs": 6,
+        "publish_lag_delta_by_ordinal_ns": {
+          "1": {
+            "count": 6,
+            "max": 922083,
+            "median": 262208.5,
+            "min": -34714166,
+            "p90": 922083
+          }
+        },
+        "publish_lag_delta_ns": {
+          "count": 6,
+          "max": 922083,
+          "median": 262208.5,
+          "min": -34714166,
+          "p90": 922083
+        },
+        "rescued": 0,
+        "rescued_ids": [],
+        "retried_delta": 1,
+        "stored_delta": 0,
+        "strict_delta": 0,
+        "tied": 0
+      },
+      "modes": {
+        "fifo": {
+          "after_last": 0,
+          "canceled": 0,
+          "cases": 6,
+          "changes": 6,
+          "choices": 42,
+          "crossed": 0,
+          "denied": 6,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 314960875,
+            "median": 260336854.0,
+            "min": 255909583,
+            "p90": 314960875
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 6,
+              "max": 52291,
+              "median": 42583.5,
+              "min": 31916,
+              "p90": 52291
+            },
+            "close": {
+              "count": 6,
+              "max": 50167,
+              "median": 45729.5,
+              "min": 33458,
+              "p90": 50167
+            },
+            "commit": {
+              "count": 6,
+              "max": 3656667,
+              "median": 3531354.5,
+              "min": 3272916,
+              "p90": 3656667
+            },
+            "dispatch": {
+              "count": 6,
+              "max": 315416,
+              "median": 101583.5,
+              "min": 62917,
+              "p90": 315416
+            },
+            "entry": {
+              "count": 6,
+              "max": 10500,
+              "median": 4833.5,
+              "min": 4208,
+              "p90": 10500
+            },
+            "execute": {
+              "count": 6,
+              "max": 506708,
+              "median": 461313.0,
+              "min": 449459,
+              "p90": 506708
+            },
+            "exit": {
+              "count": 6,
+              "max": 7042,
+              "median": 5812.0,
+              "min": 4875,
+              "p90": 7042
+            },
+            "notify": {
+              "count": 6,
+              "max": 833,
+              "median": 646.0,
+              "min": 458,
+              "p90": 833
+            },
+            "queue": {
+              "count": 6,
+              "max": 2082667,
+              "median": 1372000.0,
+              "min": 832875,
+              "p90": 2082667
+            },
+            "setup": {
+              "count": 6,
+              "max": 177792,
+              "median": 160854.5,
+              "min": 125750,
+              "p90": 177792
+            },
+            "total": {
+              "count": 6,
+              "max": 6164042,
+              "median": 5820395.5,
+              "min": 5024833,
+              "p90": 6164042
+            }
+          },
+          "grants_passed": 0,
+          "label2": 6,
+          "missed_protected": 0,
+          "no_visible_change_cases": 0,
+          "offered": 36,
+          "overlap_cases": 6,
+          "overlaps": 6,
+          "passed": 0,
+          "promised": 36,
+          "protected": 24,
+          "publish_lag_ns": {
+            "count": 6,
+            "max": 6164042,
+            "median": 5820395.5,
+            "min": 5024833,
+            "p90": 6164042
+          },
+          "read_denied": 0,
+          "recovered": 6,
+          "relative_spread": 0.22682647920451554,
+          "retried": 6,
+          "return_lag_ns": {
+            "count": 6,
+            "max": 6163209,
+            "median": 5819750.0,
+            "min": 5024375,
+            "p90": 6163209
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 66,
+              "max": 293334,
+              "median": 37916.0,
+              "min": 27375,
+              "p90": 72125
+            },
+            "close": {
+              "count": 66,
+              "max": 1550000,
+              "median": 59125.0,
+              "min": 24500,
+              "p90": 119333
+            },
+            "commit": {
+              "count": 66,
+              "max": 12212750,
+              "median": 5365062.5,
+              "min": 2750,
+              "p90": 5912625
+            },
+            "entry": {
+              "count": 66,
+              "max": 115458,
+              "median": 4520.5,
+              "min": 2541,
+              "p90": 7584
+            },
+            "execute": {
+              "count": 66,
+              "max": 7779375,
+              "median": 865646.0,
+              "min": 230083,
+              "p90": 1529959
+            },
+            "exit": {
+              "count": 66,
+              "max": 27875,
+              "median": 4291.0,
+              "min": 2542,
+              "p90": 9125
+            },
+            "queue": {
+              "count": 66,
+              "max": 4338500,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 66,
+              "max": 2344708,
+              "median": 97625.0,
+              "min": 61833,
+              "p90": 212417
+            },
+            "total": {
+              "count": 66,
+              "max": 21920667,
+              "median": 6699833.5,
+              "min": 370500,
+              "p90": 11105750
+            }
+          },
+          "stored": 36,
+          "strict": 30,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 30,
+          "unseen": 0
+        },
+        "native": {
+          "after_last": 1,
+          "canceled": 0,
+          "cases": 6,
+          "changes": 6,
+          "choices": 41,
+          "crossed": 0,
+          "denied": 5,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 264374833,
+            "median": 261687062.5,
+            "min": 52918667,
+            "p90": 264374833
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 6,
+              "max": 34227792,
+              "median": 117500.0,
+              "min": 68041,
+              "p90": 34227792
+            },
+            "close": {
+              "count": 6,
+              "max": 45375,
+              "median": 39146.0,
+              "min": 34042,
+              "p90": 45375
+            },
+            "commit": {
+              "count": 6,
+              "max": 3815958,
+              "median": 3528687.5,
+              "min": 3317500,
+              "p90": 3815958
+            },
+            "dispatch": {
+              "count": 6,
+              "max": 2523458,
+              "median": 108375.0,
+              "min": 60541,
+              "p90": 2523458
+            },
+            "entry": {
+              "count": 6,
+              "max": 5709,
+              "median": 4896.0,
+              "min": 3709,
+              "p90": 5709
+            },
+            "execute": {
+              "count": 6,
+              "max": 554333,
+              "median": 502437.5,
+              "min": 357084,
+              "p90": 554333
+            },
+            "exit": {
+              "count": 6,
+              "max": 4208,
+              "median": 2979.0,
+              "min": 2666,
+              "p90": 4208
+            },
+            "notify": {
+              "count": 6,
+              "max": 709,
+              "median": 624.5,
+              "min": 500,
+              "p90": 709
+            },
+            "queue": {
+              "count": 6,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 6,
+              "max": 1453792,
+              "median": 759791.5,
+              "min": 139209,
+              "p90": 1453792
+            },
+            "total": {
+              "count": 6,
+              "max": 40878208,
+              "median": 5474791.5,
+              "min": 4102750,
+              "p90": 40878208
+            }
+          },
+          "grants_passed": 1,
+          "label2": 7,
+          "missed_protected": 0,
+          "no_visible_change_cases": 1,
+          "offered": 36,
+          "overlap_cases": 6,
+          "overlaps": 6,
+          "passed": 3,
+          "promised": 36,
+          "protected": 24,
+          "publish_lag_ns": {
+            "count": 6,
+            "max": 40878208,
+            "median": 5474791.5,
+            "min": 4102750,
+            "p90": 40878208
+          },
+          "read_denied": 0,
+          "recovered": 5,
+          "relative_spread": 0.8080497521729795,
+          "retried": 5,
+          "return_lag_ns": {
+            "count": 6,
+            "max": 40877500,
+            "median": 5474187.0,
+            "min": 4102208,
+            "p90": 40877500
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 61,
+              "max": 9135958,
+              "median": 34583,
+              "min": 26334,
+              "p90": 60917
+            },
+            "close": {
+              "count": 61,
+              "max": 997208,
+              "median": 55000,
+              "min": 23375,
+              "p90": 102750
+            },
+            "commit": {
+              "count": 61,
+              "max": 9378708,
+              "median": 5279000,
+              "min": 2708,
+              "p90": 5986875
+            },
+            "entry": {
+              "count": 61,
+              "max": 9125,
+              "median": 4333,
+              "min": 2500,
+              "p90": 6167
+            },
+            "execute": {
+              "count": 61,
+              "max": 2540584,
+              "median": 840667,
+              "min": 225125,
+              "p90": 1352000
+            },
+            "exit": {
+              "count": 61,
+              "max": 16042,
+              "median": 3792,
+              "min": 2292,
+              "p90": 5375
+            },
+            "queue": {
+              "count": 61,
+              "max": 0,
+              "median": 0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 61,
+              "max": 884375,
+              "median": 89083,
+              "min": 64584,
+              "p90": 153667
+            },
+            "total": {
+              "count": 61,
+              "max": 16208000,
+              "median": 6507917,
+              "min": 369625,
+              "p90": 7844500
+            }
+          },
+          "stored": 36,
+          "strict": 30,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 31,
+          "unseen": 1
+        }
+      },
+      "promised": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "9": {
+      "excluded": [
+        1,
+        4,
+        5
+      ],
+      "fifo_minus_native": {
+        "changed_orders": 5,
+        "displaced": 0,
+        "displaced_ids": [],
+        "earlier": 12,
+        "elapsed_delta_ns": {
+          "count": 6,
+          "max": 406078457,
+          "median": 404827687.5,
+          "min": -14823375,
+          "p90": 406078457
+        },
+        "gained_strict": 0,
+        "later": 0,
+        "lost_strict": 0,
+        "missed_protected_delta": 0,
+        "pairs": 6,
+        "publish_lag_delta_by_ordinal_ns": {
+          "1": {
+            "count": 6,
+            "max": -989999,
+            "median": -51579459.5,
+            "min": -54492709,
+            "p90": -989999
+          },
+          "2": {
+            "count": 6,
+            "max": -37281208,
+            "median": -38025021.5,
+            "min": -146511499,
+            "p90": -37281208
+          }
+        },
+        "publish_lag_delta_ns": {
+          "count": 12,
+          "max": -989999,
+          "median": -46069542.0,
+          "min": -146511499,
+          "p90": -37281208
+        },
+        "rescued": 0,
+        "rescued_ids": [],
+        "retried_delta": 10,
+        "stored_delta": 0,
+        "strict_delta": 0,
+        "tied": 0
+      },
+      "modes": {
+        "fifo": {
+          "after_last": 0,
+          "canceled": 0,
+          "cases": 6,
+          "changes": 12,
+          "choices": 48,
+          "crossed": 6,
+          "denied": 12,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 494760000,
+            "median": 472847395.5,
+            "min": 471257958,
+            "p90": 494760000
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 12,
+              "max": 54459,
+              "median": 36166.5,
+              "min": 31333,
+              "p90": 45375
+            },
+            "close": {
+              "count": 12,
+              "max": 105375,
+              "median": 44270.5,
+              "min": 32375,
+              "p90": 64209
+            },
+            "commit": {
+              "count": 12,
+              "max": 3976333,
+              "median": 3635937.0,
+              "min": 3539041,
+              "p90": 3967500
+            },
+            "dispatch": {
+              "count": 12,
+              "max": 665125,
+              "median": 229854.0,
+              "min": 61000,
+              "p90": 621208
+            },
+            "entry": {
+              "count": 12,
+              "max": 8334,
+              "median": 5208.5,
+              "min": 3708,
+              "p90": 6167
+            },
+            "execute": {
+              "count": 12,
+              "max": 571042,
+              "median": 420042.0,
+              "min": 377708,
+              "p90": 554833
+            },
+            "exit": {
+              "count": 12,
+              "max": 9084,
+              "median": 5271.0,
+              "min": 4542,
+              "p90": 8333
+            },
+            "notify": {
+              "count": 12,
+              "max": 750,
+              "median": 583.0,
+              "min": 458,
+              "p90": 667
+            },
+            "queue": {
+              "count": 12,
+              "max": 6058083,
+              "median": 3169250.0,
+              "min": 231042,
+              "p90": 4320958
+            },
+            "setup": {
+              "count": 12,
+              "max": 192125,
+              "median": 138333.0,
+              "min": 105959,
+              "p90": 167000
+            },
+            "total": {
+              "count": 12,
+              "max": 10427667,
+              "median": 8050916.0,
+              "min": 4729583,
+              "p90": 9062292
+            }
+          },
+          "grants_passed": 0,
+          "label2": 18,
+          "missed_protected": 0,
+          "no_visible_change_cases": 0,
+          "offered": 36,
+          "overlap_cases": 6,
+          "overlaps": 12,
+          "passed": 0,
+          "promised": 30,
+          "protected": 12,
+          "publish_lag_ns": {
+            "count": 12,
+            "max": 10427667,
+            "median": 8050916.0,
+            "min": 4729583,
+            "p90": 9062292
+          },
+          "read_denied": 0,
+          "recovered": 12,
+          "relative_spread": 0.04970322819511015,
+          "retried": 12,
+          "return_lag_ns": {
+            "count": 12,
+            "max": 10427000,
+            "median": 8050395.5,
+            "min": 4728958,
+            "p90": 9061542
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 96,
+              "max": 65208,
+              "median": 34979.0,
+              "min": 27375,
+              "p90": 50583
+            },
+            "close": {
+              "count": 96,
+              "max": 144083,
+              "median": 49166.5,
+              "min": 22875,
+              "p90": 96208
+            },
+            "commit": {
+              "count": 96,
+              "max": 9757334,
+              "median": 4815917.0,
+              "min": 2709,
+              "p90": 5815625
+            },
+            "entry": {
+              "count": 96,
+              "max": 13042,
+              "median": 4208.5,
+              "min": 2500,
+              "p90": 8125
+            },
+            "execute": {
+              "count": 96,
+              "max": 4745583,
+              "median": 656354.5,
+              "min": 224541,
+              "p90": 1428500
+            },
+            "exit": {
+              "count": 96,
+              "max": 20958,
+              "median": 3896.0,
+              "min": 2541,
+              "p90": 7541
+            },
+            "queue": {
+              "count": 96,
+              "max": 4597792,
+              "median": 0.0,
+              "min": 0,
+              "p90": 4264959
+            },
+            "setup": {
+              "count": 96,
+              "max": 319208,
+              "median": 92041.5,
+              "min": 63000,
+              "p90": 159917
+            },
+            "total": {
+              "count": 96,
+              "max": 15653667,
+              "median": 5852959.0,
+              "min": 449334,
+              "p90": 7633792
+            }
+          },
+          "stored": 36,
+          "strict": 18,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 24,
+          "unseen": 0
+        },
+        "native": {
+          "after_last": 10,
+          "canceled": 0,
+          "cases": 6,
+          "changes": 12,
+          "choices": 38,
+          "crossed": 6,
+          "denied": 2,
+          "elapsed_ns": {
+            "count": 6,
+            "max": 509583375,
+            "median": 67542021.0,
+            "min": 66876584,
+            "p90": 509583375
+          },
+          "grant_ns": {
+            "acquire": {
+              "count": 12,
+              "max": 55018500,
+              "median": 29677542.0,
+              "min": 31917,
+              "p90": 54724000
+            },
+            "close": {
+              "count": 12,
+              "max": 11962125,
+              "median": 54729.5,
+              "min": 43583,
+              "p90": 75250
+            },
+            "commit": {
+              "count": 12,
+              "max": 20585333,
+              "median": 3892729.0,
+              "min": 3437292,
+              "p90": 3997917
+            },
+            "dispatch": {
+              "count": 12,
+              "max": 41726625,
+              "median": 404500.5,
+              "min": 56041,
+              "p90": 39045959
+            },
+            "entry": {
+              "count": 12,
+              "max": 9792,
+              "median": 5604.5,
+              "min": 3250,
+              "p90": 8875
+            },
+            "execute": {
+              "count": 12,
+              "max": 69157458,
+              "median": 498666.5,
+              "min": 427583,
+              "p90": 601917
+            },
+            "exit": {
+              "count": 12,
+              "max": 16750,
+              "median": 4396.0,
+              "min": 3250,
+              "p90": 6000
+            },
+            "notify": {
+              "count": 12,
+              "max": 1708,
+              "median": 791.5,
+              "min": 625,
+              "p90": 1500
+            },
+            "queue": {
+              "count": 12,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 12,
+              "max": 3611875,
+              "median": 271167.0,
+              "min": 83792,
+              "p90": 924833
+            },
+            "total": {
+              "count": 12,
+              "max": 156939166,
+              "median": 52863104.5,
+              "min": 10052291,
+              "p90": 62713292
+            }
+          },
+          "grants_passed": 6,
+          "label2": 18,
+          "missed_protected": 0,
+          "no_visible_change_cases": 5,
+          "offered": 36,
+          "overlap_cases": 6,
+          "overlaps": 7,
+          "passed": 29,
+          "promised": 30,
+          "protected": 12,
+          "publish_lag_ns": {
+            "count": 12,
+            "max": 156939166,
+            "median": 52863104.5,
+            "min": 10052291,
+            "p90": 62713292
+          },
+          "read_denied": 0,
+          "recovered": 2,
+          "relative_spread": 6.554538707096135,
+          "retried": 2,
+          "return_lag_ns": {
+            "count": 12,
+            "max": 156937666,
+            "median": 52862375.5,
+            "min": 10051500,
+            "p90": 62711584
+          },
+          "service_ns": {
+            "acquire": {
+              "count": 46,
+              "max": 8293459,
+              "median": 37770.5,
+              "min": 25625,
+              "p90": 59917
+            },
+            "close": {
+              "count": 46,
+              "max": 1081417,
+              "median": 62625.5,
+              "min": 22625,
+              "p90": 131000
+            },
+            "commit": {
+              "count": 46,
+              "max": 7731500,
+              "median": 5464875.0,
+              "min": 3125,
+              "p90": 6120125
+            },
+            "entry": {
+              "count": 46,
+              "max": 16334,
+              "median": 5083.5,
+              "min": 2750,
+              "p90": 7750
+            },
+            "execute": {
+              "count": 46,
+              "max": 2740041,
+              "median": 939125.0,
+              "min": 223458,
+              "p90": 1574167
+            },
+            "exit": {
+              "count": 46,
+              "max": 22750,
+              "median": 4854.5,
+              "min": 2875,
+              "p90": 8500
+            },
+            "queue": {
+              "count": 46,
+              "max": 0,
+              "median": 0.0,
+              "min": 0,
+              "p90": 0
+            },
+            "setup": {
+              "count": 46,
+              "max": 2464875,
+              "median": 95854.0,
+              "min": 67042,
+              "p90": 465125
+            },
+            "total": {
+              "count": 46,
+              "max": 11121917,
+              "median": 6888604.0,
+              "min": 372375,
+              "p90": 7989583
+            }
+          },
+          "stored": 36,
+          "strict": 18,
+          "strict_recoveries": 0,
+          "switches": 0,
+          "timely": 29,
+          "unseen": 10
+        }
+      },
+      "promised": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "protected": [
+        2,
+        3
+      ]
+    }
+  },
+  "checks": {
+    "noise_within_limit": false,
+    "service_overlap": true
+  },
+  "fifo_minus_native": {
+    "changed_orders": 27,
+    "displaced": 1,
+    "displaced_ids": [
+      [
+        1,
+        5,
+        4
+      ]
+    ],
+    "earlier": 52,
+    "elapsed_delta_ns": {
+      "count": 48,
+      "max": 406078457,
+      "median": 60808916.5,
+      "min": -21051708,
+      "p90": 403782250
+    },
+    "gained_strict": 13,
+    "later": 8,
+    "lost_strict": 1,
+    "missed_protected_delta": -1,
+    "pairs": 48,
+    "publish_lag_delta_by_ordinal_ns": {
+      "1": {
+        "count": 36,
+        "max": 1982001,
+        "median": -50639604.5,
+        "min": -57296917,
+        "p90": 742333
+      },
+      "2": {
+        "count": 24,
+        "max": 509958,
+        "median": -37795229.5,
+        "min": -146511499,
+        "p90": -30774042
+      }
+    },
+    "publish_lag_delta_ns": {
+      "count": 60,
+      "max": 1982001,
+      "median": -38346541.0,
+      "min": -146511499,
+      "p90": 251793
+    },
+    "rescued": 2,
+    "rescued_ids": [
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        4,
+        4
+      ]
+    ],
+    "retried_delta": 41,
+    "stored_delta": -10,
+    "strict_delta": 12,
+    "tied": 0
+  },
+  "measured": {
+    "after_last": 47,
+    "canceled": 14,
+    "cases": 96,
+    "changes": 120,
+    "choices": 631,
+    "crossed": 30,
+    "denied": 69,
+    "elapsed_ns": {
+      "count": 96,
+      "max": 509583375,
+      "median": 72532458.5,
+      "min": 39367292,
+      "p90": 347557917
+    },
+    "grant_ns": {
+      "acquire": {
+        "count": 120,
+        "max": 56423792,
+        "median": 43167.0,
+        "min": 26750,
+        "p90": 54312625
+      },
+      "close": {
+        "count": 120,
+        "max": 11962125,
+        "median": 48854.5,
+        "min": 32375,
+        "p90": 90042
+      },
+      "commit": {
+        "count": 120,
+        "max": 20585333,
+        "median": 3794041.5,
+        "min": 3272916,
+        "p90": 4485125
+      },
+      "dispatch": {
+        "count": 120,
+        "max": 42122583,
+        "median": 242042.0,
+        "min": 55917,
+        "p90": 38697667
+      },
+      "entry": {
+        "count": 120,
+        "max": 21166,
+        "median": 5000.0,
+        "min": 2416,
+        "p90": 7625
+      },
+      "execute": {
+        "count": 120,
+        "max": 79281042,
+        "median": 470916.5,
+        "min": 357084,
+        "p90": 601917
+      },
+      "exit": {
+        "count": 120,
+        "max": 16750,
+        "median": 5083.5,
+        "min": 2458,
+        "p90": 8125
+      },
+      "notify": {
+        "count": 120,
+        "max": 1708,
+        "median": 666.0,
+        "min": 416,
+        "p90": 958
+      },
+      "queue": {
+        "count": 120,
+        "max": 8151667,
+        "median": 6958.0,
+        "min": 0,
+        "p90": 3766584
+      },
+      "setup": {
+        "count": 120,
+        "max": 3611875,
+        "median": 152604.0,
+        "min": 75875,
+        "p90": 1013542
+      },
+      "total": {
+        "count": 120,
+        "max": 156939166,
+        "median": 10247646.0,
+        "min": 4102750,
+        "p90": 60037125
+      }
+    },
+    "grants_passed": 29,
+    "label2": 145,
+    "missed_protected": 3,
+    "no_visible_change_cases": 26,
+    "offered": 576,
+    "overlap_cases": 72,
+    "overlaps": 99,
+    "passed": 132,
+    "promised": 552,
+    "protected": 372,
+    "publish_lag_ns": {
+      "count": 120,
+      "max": 156939166,
+      "median": 10247646.0,
+      "min": 4102750,
+      "p90": 60037125
+    },
+    "read_denied": 0,
+    "recovered": 67,
+    "retried": 67,
+    "return_lag_ns": {
+      "count": 120,
+      "max": 156937666,
+      "median": 10246958.5,
+      "min": 4102208,
+      "p90": 60036250
+    },
+    "service_ns": {
+      "acquire": {
+        "count": 899,
+        "max": 19133916,
+        "median": 36791,
+        "min": 25625,
+        "p90": 55875
+      },
+      "close": {
+        "count": 899,
+        "max": 4247416,
+        "median": 57041,
+        "min": 22000,
+        "p90": 119625
+      },
+      "commit": {
+        "count": 899,
+        "max": 26286083,
+        "median": 5338875,
+        "min": 2583,
+        "p90": 6217167
+      },
+      "entry": {
+        "count": 899,
+        "max": 414375,
+        "median": 4500,
+        "min": 2041,
+        "p90": 7083
+      },
+      "execute": {
+        "count": 899,
+        "max": 7906833,
+        "median": 880958,
+        "min": 196209,
+        "p90": 1534375
+      },
+      "exit": {
+        "count": 899,
+        "max": 27875,
+        "median": 4333,
+        "min": 2083,
+        "p90": 8167
+      },
+      "queue": {
+        "count": 899,
+        "max": 7667416,
+        "median": 0,
+        "min": 0,
+        "p90": 0
+      },
+      "setup": {
+        "count": 899,
+        "max": 2739333,
+        "median": 95125,
+        "min": 58792,
+        "p90": 160583
+      },
+      "total": {
+        "count": 899,
+        "max": 28120209,
+        "median": 6797583,
+        "min": 343417,
+        "p90": 9307750
+      }
+    },
+    "stored": 562,
+    "strict": 418,
+    "strict_recoveries": 13,
+    "switches": 0,
+    "timely": 488,
+    "unseen": 47
+  },
+  "modes": {
+    "fifo": {
+      "after_last": 0,
+      "canceled": 12,
+      "cases": 48,
+      "changes": 60,
+      "choices": 331,
+      "crossed": 12,
+      "denied": 55,
+      "elapsed_ns": {
+        "count": 48,
+        "max": 494760000,
+        "median": 259835917.0,
+        "min": 39535458,
+        "p90": 471604917
+      },
+      "grant_ns": {
+        "acquire": {
+          "count": 60,
+          "max": 60791,
+          "median": 38438.0,
+          "min": 26750,
+          "p90": 48917
+        },
+        "close": {
+          "count": 60,
+          "max": 285834,
+          "median": 47125.0,
+          "min": 32375,
+          "p90": 92292
+        },
+        "commit": {
+          "count": 60,
+          "max": 5780375,
+          "median": 3647541.5,
+          "min": 3272916,
+          "p90": 4485125
+        },
+        "dispatch": {
+          "count": 60,
+          "max": 810625,
+          "median": 182312.5,
+          "min": 55917,
+          "p90": 570500
+        },
+        "entry": {
+          "count": 60,
+          "max": 21166,
+          "median": 5208.5,
+          "min": 2416,
+          "p90": 10583
+        },
+        "execute": {
+          "count": 60,
+          "max": 2900583,
+          "median": 455729.5,
+          "min": 357542,
+          "p90": 571042
+        },
+        "exit": {
+          "count": 60,
+          "max": 14792,
+          "median": 5979.0,
+          "min": 4417,
+          "p90": 8417
+        },
+        "notify": {
+          "count": 60,
+          "max": 1208,
+          "median": 583.0,
+          "min": 416,
+          "p90": 791
+        },
+        "queue": {
+          "count": 60,
+          "max": 8151667,
+          "median": 3046792.0,
+          "min": 13916,
+          "p90": 5901458
+        },
+        "setup": {
+          "count": 60,
+          "max": 277084,
+          "median": 146354.5,
+          "min": 82541,
+          "p90": 185583
+        },
+        "total": {
+          "count": 60,
+          "max": 12621791,
+          "median": 7842583.5,
+          "min": 4271833,
+          "p90": 10586667
+        }
+      },
+      "grants_passed": 0,
+      "label2": 72,
+      "missed_protected": 1,
+      "no_visible_change_cases": 0,
+      "offered": 288,
+      "overlap_cases": 36,
+      "overlaps": 60,
+      "passed": 0,
+      "promised": 276,
+      "protected": 186,
+      "publish_lag_ns": {
+        "count": 60,
+        "max": 12621791,
+        "median": 7842583.5,
+        "min": 4271833,
+        "p90": 10586667
+      },
+      "read_denied": 0,
+      "recovered": 54,
+      "retried": 54,
+      "return_lag_ns": {
+        "count": 60,
+        "max": 12621041,
+        "median": 7842021.0,
+        "min": 4271417,
+        "p90": 10586209
+      },
+      "service_ns": {
+        "acquire": {
+          "count": 547,
+          "max": 1692125,
+          "median": 37250,
+          "min": 26375,
+          "p90": 54209
+        },
+        "close": {
+          "count": 547,
+          "max": 4247416,
+          "median": 56417,
+          "min": 22000,
+          "p90": 117125
+        },
+        "commit": {
+          "count": 547,
+          "max": 26286083,
+          "median": 5181542,
+          "min": 2583,
+          "p90": 5959125
+        },
+        "entry": {
+          "count": 547,
+          "max": 414375,
+          "median": 4542,
+          "min": 2041,
+          "p90": 8041
+        },
+        "execute": {
+          "count": 547,
+          "max": 7906833,
+          "median": 838375,
+          "min": 196209,
+          "p90": 1529959
+        },
+        "exit": {
+          "count": 547,
+          "max": 27875,
+          "median": 4333,
+          "min": 2083,
+          "p90": 8875
+        },
+        "queue": {
+          "count": 547,
+          "max": 7667416,
+          "median": 0,
+          "min": 0,
+          "p90": 4100958
+        },
+        "setup": {
+          "count": 547,
+          "max": 2739333,
+          "median": 96125,
+          "min": 59875,
+          "p90": 166083
+        },
+        "total": {
+          "count": 547,
+          "max": 28120209,
+          "median": 6522000,
+          "min": 343417,
+          "p90": 10088916
+        }
+      },
+      "stored": 276,
+      "strict": 215,
+      "strict_recoveries": 12,
+      "switches": 0,
+      "timely": 227,
+      "unseen": 0
+    },
+    "native": {
+      "after_last": 47,
+      "canceled": 2,
+      "cases": 48,
+      "changes": 60,
+      "choices": 300,
+      "crossed": 18,
+      "denied": 14,
+      "elapsed_ns": {
+        "count": 48,
+        "max": 509583375,
+        "median": 67519666.5,
+        "min": 39367292,
+        "p90": 264374833
+      },
+      "grant_ns": {
+        "acquire": {
+          "count": 60,
+          "max": 56423792,
+          "median": 4273250.0,
+          "min": 28292,
+          "p90": 54474292
+        },
+        "close": {
+          "count": 60,
+          "max": 11962125,
+          "median": 51437.5,
+          "min": 34042,
+          "p90": 68417
+        },
+        "commit": {
+          "count": 60,
+          "max": 20585333,
+          "median": 3864396.0,
+          "min": 3317500,
+          "p90": 4449501
+        },
+        "dispatch": {
+          "count": 60,
+          "max": 42122583,
+          "median": 410812.5,
+          "min": 56041,
+          "p90": 39133750
+        },
+        "entry": {
+          "count": 60,
+          "max": 9792,
+          "median": 4813.0,
+          "min": 2916,
+          "p90": 6541
+        },
+        "execute": {
+          "count": 60,
+          "max": 79281042,
+          "median": 492437.5,
+          "min": 357084,
+          "p90": 606000
+        },
+        "exit": {
+          "count": 60,
+          "max": 16750,
+          "median": 3854.0,
+          "min": 2458,
+          "p90": 5666
+        },
+        "notify": {
+          "count": 60,
+          "max": 1708,
+          "median": 708.5,
+          "min": 500,
+          "p90": 1000
+        },
+        "queue": {
+          "count": 60,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "p90": 0
+        },
+        "setup": {
+          "count": 60,
+          "max": 3611875,
+          "median": 412750.0,
+          "min": 75875,
+          "p90": 1453792
+        },
+        "total": {
+          "count": 60,
+          "max": 156939166,
+          "median": 44550312.5,
+          "min": 4102750,
+          "p90": 62101500
+        }
+      },
+      "grants_passed": 29,
+      "label2": 73,
+      "missed_protected": 2,
+      "no_visible_change_cases": 26,
+      "offered": 288,
+      "overlap_cases": 36,
+      "overlaps": 39,
+      "passed": 132,
+      "promised": 276,
+      "protected": 186,
+      "publish_lag_ns": {
+        "count": 60,
+        "max": 156939166,
+        "median": 44550312.5,
+        "min": 4102750,
+        "p90": 62101500
+      },
+      "read_denied": 0,
+      "recovered": 13,
+      "retried": 13,
+      "return_lag_ns": {
+        "count": 60,
+        "max": 156937666,
+        "median": 44549750.0,
+        "min": 4102208,
+        "p90": 62100750
+      },
+      "service_ns": {
+        "acquire": {
+          "count": 352,
+          "max": 19133916,
+          "median": 36104.0,
+          "min": 25625,
+          "p90": 57250
+        },
+        "close": {
+          "count": 352,
+          "max": 1081417,
+          "median": 60041.5,
+          "min": 22625,
+          "p90": 121333
+        },
+        "commit": {
+          "count": 352,
+          "max": 9971292,
+          "median": 5616187.5,
+          "min": 2708,
+          "p90": 6501625
+        },
+        "entry": {
+          "count": 352,
+          "max": 16334,
+          "median": 4437.5,
+          "min": 2250,
+          "p90": 6250
+        },
+        "execute": {
+          "count": 352,
+          "max": 5281750,
+          "median": 949395.5,
+          "min": 223458,
+          "p90": 1534375
+        },
+        "exit": {
+          "count": 352,
+          "max": 22750,
+          "median": 4333.0,
+          "min": 2292,
+          "p90": 6708
+        },
+        "queue": {
+          "count": 352,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "p90": 0
+        },
+        "setup": {
+          "count": 352,
+          "max": 2464875,
+          "median": 94687.5,
+          "min": 58792,
+          "p90": 146708
+        },
+        "total": {
+          "count": 352,
+          "max": 19930709,
+          "median": 6914979.0,
+          "min": 369625,
+          "p90": 8430666
+        }
+      },
+      "stored": 286,
+      "strict": 203,
+      "strict_recoveries": 1,
+      "switches": 0,
+      "timely": 261,
+      "unseen": 47
+    }
+  },
+  "noise": {
+    "fifo": {
+      "changed": {
+        "count": 36,
+        "max": 0.20982054657539959,
+        "median": 0.006304336384063622,
+        "min": 0.000549439897178715,
+        "p90": 0.14777892234686382
+      },
+      "unchanged": {
+        "count": 12,
+        "max": 0.7278823810070773,
+        "median": 0.026070161114640472,
+        "min": 0.008302482498225525,
+        "p90": 0.15938763669349731
+      }
+    },
+    "native": {
+      "changed": {
+        "count": 36,
+        "max": 6.544686514488514,
+        "median": 0.017985732415106235,
+        "min": 0.0005779020886827372,
+        "p90": 3.1872500297506305
+      },
+      "unchanged": {
+        "count": 12,
+        "max": 0.636315545727456,
+        "median": 0.02888028227896869,
+        "min": 0.00224856053067906,
+        "p90": 0.13979427656395121
+      }
+    },
+    "pooled": {
+      "changed": {
+        "count": 72,
+        "max": 6.544686514488514,
+        "median": 0.010061563212878787,
+        "min": 0.000549439897178715,
+        "p90": 0.2778190201130011
+      },
+      "unchanged": {
+        "count": 24,
+        "max": 0.7278823810070773,
+        "median": 0.026070161114640472,
+        "min": 0.00224856053067906,
+        "p90": 0.15938763669349731
+      }
+    }
+  },
+  "status": "inconclusive",
+  "warmup": {
+    "after_last": 0,
+    "canceled": 0,
+    "cases": 2,
+    "changes": 0,
+    "choices": 12,
+    "crossed": 0,
+    "denied": 0,
+    "elapsed_ns": {
+      "count": 2,
+      "max": 43534292,
+      "median": 43404854.5,
+      "min": 43275417,
+      "p90": 43534292
+    },
+    "grant_ns": {
+      "acquire": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "p90": null
+      },
+      "close": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "p90": null
+      },
+      "commit": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "p90": null
+      },
+      "dispatch": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "p90": null
+      },
+      "entry": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "p90": null
+      },
+      "execute": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "p90": null
+      },
+      "exit": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "p90": null
+      },
+      "notify": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "p90": null
+      },
+      "queue": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "p90": null
+      },
+      "setup": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "p90": null
+      },
+      "total": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "p90": null
+      }
+    },
+    "grants_passed": 0,
+    "label2": 4,
+    "missed_protected": 0,
+    "no_visible_change_cases": 0,
+    "offered": 12,
+    "overlap_cases": 0,
+    "overlaps": 0,
+    "passed": 0,
+    "promised": 12,
+    "protected": 12,
+    "publish_lag_ns": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null,
+      "p90": null
+    },
+    "read_denied": 0,
+    "recovered": 0,
+    "retried": 0,
+    "return_lag_ns": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null,
+      "p90": null
+    },
+    "service_ns": {
+      "acquire": {
+        "count": 12,
+        "max": 60708,
+        "median": 33354.0,
+        "min": 28541,
+        "p90": 55625
+      },
+      "close": {
+        "count": 12,
+        "max": 136959,
+        "median": 78813.0,
+        "min": 32500,
+        "p90": 133833
+      },
+      "commit": {
+        "count": 12,
+        "max": 6644708,
+        "median": 5937000.0,
+        "min": 5308042,
+        "p90": 6425583
+      },
+      "entry": {
+        "count": 12,
+        "max": 6709,
+        "median": 4354.5,
+        "min": 3125,
+        "p90": 6333
+      },
+      "execute": {
+        "count": 12,
+        "max": 1306375,
+        "median": 941667.0,
+        "min": 795334,
+        "p90": 1276458
+      },
+      "exit": {
+        "count": 12,
+        "max": 6542,
+        "median": 4583.0,
+        "min": 3125,
+        "p90": 5958
+      },
+      "queue": {
+        "count": 12,
+        "max": 0,
+        "median": 0.0,
+        "min": 0,
+        "p90": 0
+      },
+      "setup": {
+        "count": 12,
+        "max": 135125,
+        "median": 93666.5,
+        "min": 74291,
+        "p90": 114500
+      },
+      "total": {
+        "count": 12,
+        "max": 8001500,
+        "median": 7167541.5,
+        "min": 6565958,
+        "p90": 7827791
+      }
+    },
+    "stored": 12,
+    "strict": 12,
+    "strict_recoveries": 0,
+    "switches": 0,
+    "timely": 12,
+    "unseen": 0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "max_waiters": 1,
+  "states": 5,
+  "third_caller": {
+    "fifo": "service",
+    "priority": "grant",
+    "waiting": [
+      "service",
+      "grant"
+    ]
+  },
+  "transitions": 8
+}
