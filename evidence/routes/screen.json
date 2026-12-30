@@ -1,0 +1,293 @@
+{
+  "choices": {
+    "cheap": {
+      "all_views": 128,
+      "detail_copies": 0,
+      "spares": 0,
+      "with_detail": 0
+    },
+    "count": {
+      "all_views": 94,
+      "detail_copies": 37,
+      "spares": 0,
+      "with_detail": 34
+    },
+    "preserve": {
+      "all_views": 95,
+      "detail_copies": 36,
+      "spares": 0,
+      "with_detail": 33
+    },
+    "reactive": {
+      "all_views": 128,
+      "detail_copies": 0,
+      "spares": 0,
+      "with_detail": 0
+    },
+    "spare": {
+      "all_views": 128,
+      "detail_copies": 128,
+      "spares": 128,
+      "with_detail": 0
+    },
+    "split": {
+      "all_views": 0,
+      "detail_copies": 384,
+      "spares": 0,
+      "with_detail": 128
+    }
+  },
+  "differences": {
+    "count/cheap": 34,
+    "count/count": 0,
+    "count/preserve": 1,
+    "count/reactive": 34,
+    "count/spare": 128,
+    "count/split": 128,
+    "preserve/cheap": 33,
+    "preserve/count": 1,
+    "preserve/preserve": 0,
+    "preserve/reactive": 33,
+    "preserve/spare": 128,
+    "preserve/split": 128
+  },
+  "first": {
+    "count/cheap": 2,
+    "count/preserve": 57,
+    "count/reactive": 2,
+    "count/spare": 0,
+    "count/split": 0,
+    "preserve/cheap": 2,
+    "preserve/count": 57,
+    "preserve/reactive": 2,
+    "preserve/spare": 0,
+    "preserve/split": 0
+  },
+  "queues": 128,
+  "totals": {
+    "primary": {
+      "cheap": {
+        "authorized": 3840,
+        "cases": 640,
+        "gain": 52,
+        "loss": 697,
+        "prep_ns": 115200000000,
+        "timely": 2824,
+        "wall_ns": 190544000000
+      },
+      "count": {
+        "authorized": 3840,
+        "cases": 640,
+        "gain": 35,
+        "loss": 1,
+        "prep_ns": 118520000000,
+        "timely": 3503,
+        "wall_ns": 193200000000
+      },
+      "preserve": {
+        "authorized": 3840,
+        "cases": 640,
+        "gain": 33,
+        "loss": 0,
+        "prep_ns": 118400000000,
+        "timely": 3502,
+        "wall_ns": 193104000000
+      },
+      "reactive": {
+        "authorized": 3840,
+        "cases": 640,
+        "gain": 0,
+        "loss": 0,
+        "prep_ns": 115200000000,
+        "timely": 3469,
+        "wall_ns": 190544000000
+      },
+      "spare": {
+        "authorized": 3840,
+        "cases": 640,
+        "gain": 15,
+        "loss": 905,
+        "prep_ns": 149040000000,
+        "timely": 2579,
+        "wall_ns": 217488000000
+      },
+      "split": {
+        "authorized": 3840,
+        "cases": 640,
+        "gain": 72,
+        "loss": 1203,
+        "prep_ns": 160320000000,
+        "timely": 2338,
+        "wall_ns": 226640000000
+      }
+    },
+    "single": {
+      "cheap": {
+        "authorized": 3072,
+        "cases": 512,
+        "gain": 52,
+        "loss": 697,
+        "prep_ns": 92160000000,
+        "timely": 2056,
+        "wall_ns": 161360000000
+      },
+      "count": {
+        "authorized": 3072,
+        "cases": 512,
+        "gain": 35,
+        "loss": 1,
+        "prep_ns": 94816000000,
+        "timely": 2735,
+        "wall_ns": 163352000000
+      },
+      "preserve": {
+        "authorized": 3072,
+        "cases": 512,
+        "gain": 33,
+        "loss": 0,
+        "prep_ns": 94720000000,
+        "timely": 2734,
+        "wall_ns": 163280000000
+      },
+      "reactive": {
+        "authorized": 3072,
+        "cases": 512,
+        "gain": 0,
+        "loss": 0,
+        "prep_ns": 92160000000,
+        "timely": 2701,
+        "wall_ns": 161360000000
+      },
+      "spare": {
+        "authorized": 3072,
+        "cases": 512,
+        "gain": 15,
+        "loss": 758,
+        "prep_ns": 119232000000,
+        "timely": 1958,
+        "wall_ns": 181536000000
+      },
+      "split": {
+        "authorized": 3072,
+        "cases": 512,
+        "gain": 72,
+        "loss": 985,
+        "prep_ns": 128256000000,
+        "timely": 1788,
+        "wall_ns": 188432000000
+      }
+    },
+    "stress": {
+      "cheap": {
+        "authorized": 1792,
+        "cases": 640,
+        "gain": 19,
+        "loss": 476,
+        "prep_ns": 115200000000,
+        "timely": 717,
+        "wall_ns": 196307000000
+      },
+      "count": {
+        "authorized": 1792,
+        "cases": 640,
+        "gain": 27,
+        "loss": 14,
+        "prep_ns": 118520000000,
+        "timely": 1187,
+        "wall_ns": 197150000000
+      },
+      "preserve": {
+        "authorized": 1792,
+        "cases": 640,
+        "gain": 27,
+        "loss": 14,
+        "prep_ns": 118400000000,
+        "timely": 1187,
+        "wall_ns": 197085000000
+      },
+      "reactive": {
+        "authorized": 1792,
+        "cases": 640,
+        "gain": 0,
+        "loss": 0,
+        "prep_ns": 115200000000,
+        "timely": 1174,
+        "wall_ns": 196307000000
+      },
+      "spare": {
+        "authorized": 1792,
+        "cases": 640,
+        "gain": 38,
+        "loss": 375,
+        "prep_ns": 149040000000,
+        "timely": 837,
+        "wall_ns": 220109000000
+      },
+      "split": {
+        "authorized": 1792,
+        "cases": 640,
+        "gain": 138,
+        "loss": 419,
+        "prep_ns": 160320000000,
+        "timely": 893,
+        "wall_ns": 213868000000
+      }
+    },
+    "unchanged": {
+      "cheap": {
+        "authorized": 768,
+        "cases": 128,
+        "gain": 0,
+        "loss": 0,
+        "prep_ns": 23040000000,
+        "timely": 768,
+        "wall_ns": 29184000000
+      },
+      "count": {
+        "authorized": 768,
+        "cases": 128,
+        "gain": 0,
+        "loss": 0,
+        "prep_ns": 23704000000,
+        "timely": 768,
+        "wall_ns": 29848000000
+      },
+      "preserve": {
+        "authorized": 768,
+        "cases": 128,
+        "gain": 0,
+        "loss": 0,
+        "prep_ns": 23680000000,
+        "timely": 768,
+        "wall_ns": 29824000000
+      },
+      "reactive": {
+        "authorized": 768,
+        "cases": 128,
+        "gain": 0,
+        "loss": 0,
+        "prep_ns": 23040000000,
+        "timely": 768,
+        "wall_ns": 29184000000
+      },
+      "spare": {
+        "authorized": 768,
+        "cases": 128,
+        "gain": 0,
+        "loss": 147,
+        "prep_ns": 29808000000,
+        "timely": 621,
+        "wall_ns": 35952000000
+      },
+      "split": {
+        "authorized": 768,
+        "cases": 128,
+        "gain": 0,
+        "loss": 218,
+        "prep_ns": 32064000000,
+        "timely": 550,
+        "wall_ns": 38208000000
+      }
+    }
+  }
+}

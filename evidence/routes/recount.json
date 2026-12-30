@@ -1,0 +1,137 @@
+{
+  "p90_ppm": 74150,
+  "totals": {
+    "single": {
+      "cheap": {
+        "authorized": 48,
+        "cases": 8,
+        "gain": 4,
+        "loss": 7,
+        "timely": 37
+      },
+      "count": {
+        "authorized": 48,
+        "cases": 8,
+        "gain": 3,
+        "loss": 1,
+        "timely": 42
+      },
+      "preserve": {
+        "authorized": 48,
+        "cases": 8,
+        "gain": 3,
+        "loss": 1,
+        "timely": 42
+      },
+      "reactive": {
+        "authorized": 48,
+        "cases": 8,
+        "gain": 0,
+        "loss": 0,
+        "timely": 40
+      },
+      "spare": {
+        "authorized": 48,
+        "cases": 8,
+        "gain": 4,
+        "loss": 7,
+        "timely": 37
+      },
+      "split": {
+        "authorized": 48,
+        "cases": 8,
+        "gain": 5,
+        "loss": 5,
+        "timely": 40
+      }
+    },
+    "stress": {
+      "cheap": {
+        "authorized": 28,
+        "cases": 10,
+        "gain": 4,
+        "loss": 6,
+        "timely": 14
+      },
+      "count": {
+        "authorized": 28,
+        "cases": 10,
+        "gain": 1,
+        "loss": 1,
+        "timely": 16
+      },
+      "preserve": {
+        "authorized": 28,
+        "cases": 10,
+        "gain": 0,
+        "loss": 0,
+        "timely": 16
+      },
+      "reactive": {
+        "authorized": 28,
+        "cases": 10,
+        "gain": 0,
+        "loss": 0,
+        "timely": 16
+      },
+      "spare": {
+        "authorized": 28,
+        "cases": 10,
+        "gain": 3,
+        "loss": 4,
+        "timely": 15
+      },
+      "split": {
+        "authorized": 28,
+        "cases": 10,
+        "gain": 6,
+        "loss": 3,
+        "timely": 19
+      }
+    },
+    "unchanged": {
+      "cheap": {
+        "authorized": 60,
+        "cases": 10,
+        "gain": 0,
+        "loss": 0,
+        "timely": 60
+      },
+      "count": {
+        "authorized": 60,
+        "cases": 10,
+        "gain": 0,
+        "loss": 0,
+        "timely": 60
+      },
+      "preserve": {
+        "authorized": 60,
+        "cases": 10,
+        "gain": 0,
+        "loss": 0,
+        "timely": 60
+      },
+      "reactive": {
+        "authorized": 60,
+        "cases": 10,
+        "gain": 0,
+        "loss": 0,
+        "timely": 60
+      },
+      "spare": {
+        "authorized": 60,
+        "cases": 10,
+        "gain": 0,
+        "loss": 12,
+        "timely": 48
+      },
+      "split": {
+        "authorized": 60,
+        "cases": 10,
+        "gain": 0,
+        "loss": 9,
+        "timely": 51
+      }
+    }
+  }
+}

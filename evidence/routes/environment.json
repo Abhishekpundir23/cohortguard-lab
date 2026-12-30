@@ -1,0 +1,37 @@
+{
+  "date_utc": "2026-12-30",
+  "base_commit": "1392f36af40652981c38124533ae0dc978ba2b3e",
+  "plan_commit": "6dbd7befc90a2b750ad4a88b66a9eed8915d44b2",
+  "implementation": "7223ada7efbf5d10b784412700f5a962964b6373",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "host": "darwin arm64",
+  "docker_server": "29.6.1",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_source": "Same pinned local Linux arm64 image as evidence/spare/environment.json",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "registry": "python3 -B -m scripts.route_inputs > FRESH_OUTPUT/cases.jsonl",
+    "lint": "ruff check --no-cache cohortguard/route_data.py scripts/route*.py tests/test_route*.py evidence/routes/*.py",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "fixture_in_container": "sh -c 'python -B -m scripts.route_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "screen": "python3 -B -m scripts.route_screen --generate FRESH_OUTPUT/screen.jsonl > FRESH_OUTPUT/screen.json",
+    "screen_replay": "python3 -B -m scripts.route_screen evidence/routes/screen.jsonl",
+    "replay": "python3 -B -m scripts.route_replay EXTRACTED/run-001",
+    "recount": "python3 -B evidence/routes/check.py",
+    "preflight": "python3 -B - <<'PY'\nfrom scripts.route_fixture import intake\nfrom scripts.route_ledger import _payload\nimport json\nfor size in (4,6,8):\n    pool, costs = intake({\"jobs\":[[\"X\",size,1]]*6})\n    for i, row in enumerate(costs):\n        answer=json.loads(_payload(i,size))\n        expected=(answer[\"count\"],answer[\"total\"])\n        if row[\"answers\"] != [expected,expected]:\n            raise ValueError(\"aggregate mismatch\")\n        print(size,row[\"target\"],row[\"partitions\"],*expected)\n    del pool\nPY",
+    "diagnostic": "python3 -B evidence/routes/diagnose.py",
+    "sensitivity": "python3 -B -m scripts.route_sensitivity",
+    "compare": "python3 -B - <<'PY'\nimport json\nfrom pathlib import Path\nbase=Path(\"evidence/routes\")\nfull=json.loads((base/\"replay.json\").read_text())\nother=json.loads((base/\"recount.json\").read_text())\nif other!={k:full[k] for k in (\"totals\",\"p90_ppm\")}:\n    raise ValueError(\"recount mismatch\")\nprint(\"Independent recount matched\")\nPY",
+    "raw_archive": "python3 -B - <<'PY'\nfrom pathlib import Path\nfrom zipfile import ZipFile, ZIP_DEFLATED\nroute=Path(\"FRESH_OUTPUT\")\nnames = [\"fixture.log\",\"run-001/before.json\",\"run-001/after.json\",\"run-001/ingestion.json\"]+[f\"run-001/case-{n:03}/{entry}\" for n in range(168) for entry in (\"ledger.sqlite\",\"trace.json\")]\nassert {p.relative_to(route).as_posix() for p in route.rglob(\"*\") if p.is_file()}==set(names)\nwith ZipFile(\"evidence/routes/raw.zip\",\"x\",compression=ZIP_DEFLATED) as z:\n for name in names:\n  z.write(route/name,name)\nwith ZipFile(\"evidence/routes/raw.zip\") as z:\n assert z.testzip() is None and z.namelist()==names\n print(len(z.namelist()),sum(i.file_size for i in z.infolist()))\nPY"
+  },
+  "notes": [
+    "Run commands at the repository root. Substitute REPO with its absolute path and use a different empty absolute FRESH_OUTPUT for each fresh run. Append the in_container commands to container_template.",
+    "Use the fixture output as FRESH_OUTPUT for raw_archive with a new archive destination. EXTRACTED is the directory containing run-001 after extracting raw.zip.",
+    "One run in the published order. The trusted process ingests two separate immutable snapshots and checks both recipes before service. Each case has a fresh SQLite ledger. All transactions use one serial FIFO caller. Service times use monotonic_ns. Request CPU uses process_time_ns. No real customers, remote endpoints or external data.",
+    "The frozen protocol and inputs precede scoring. Source hashes were verified after the Linux batch. check.py was included in the implementation revision. diagnose.py and route_sensitivity.py are post hoc analyses added with the results and do not affect the run."
+  ]
+}
