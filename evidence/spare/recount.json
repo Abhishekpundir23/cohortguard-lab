@@ -1,0 +1,220 @@
+{
+  "decisions": 6144,
+  "fixed": "FCADEB",
+  "opportunities": {
+    "abstained_with_choice": 215,
+    "eligible": 5347,
+    "selected": 5132
+  },
+  "paired_vs_isolated": {
+    "primary": {
+      "charged_isolated_only": 89794,
+      "charged_paired_only": 0,
+      "gate_isolated_only": 19354,
+      "gate_paired_only": 687
+    },
+    "stress": {
+      "charged_isolated_only": 225035,
+      "charged_paired_only": 0,
+      "gate_isolated_only": 41866,
+      "gate_paired_only": 2158
+    }
+  },
+  "primary": {
+    "alphabetic": {
+      "authorized": 135168,
+      "cases": 24576,
+      "charged": 44967,
+      "charged_gain": 2244,
+      "charged_loss": 52299,
+      "gate": 104240,
+      "gate_gain": 9384,
+      "gate_loss": 166,
+      "prep_ns": 30983816389052,
+      "work_ns": 36213857488472
+    },
+    "earliest": {
+      "authorized": 135168,
+      "cases": 24576,
+      "charged": 43007,
+      "charged_gain": 794,
+      "charged_loss": 52809,
+      "gate": 104326,
+      "gate_gain": 9558,
+      "gate_loss": 254,
+      "prep_ns": 30992391798360,
+      "work_ns": 36218145193126
+    },
+    "fixed": {
+      "authorized": 135168,
+      "cases": 24576,
+      "charged": 44639,
+      "charged_gain": 2298,
+      "charged_loss": 52681,
+      "gate": 104374,
+      "gate_gain": 9463,
+      "gate_loss": 111,
+      "prep_ns": 31012265909012,
+      "work_ns": 36228082248452
+    },
+    "isolated": {
+      "authorized": 135168,
+      "cases": 24576,
+      "charged": 135168,
+      "charged_gain": 40146,
+      "charged_loss": 0,
+      "gate": 124869,
+      "gate_gain": 30393,
+      "gate_loss": 546,
+      "prep_ns": 23610221072832,
+      "work_ns": 24602420326848
+    },
+    "last_start": {
+      "authorized": 135168,
+      "cases": 24576,
+      "charged": 40608,
+      "charged_gain": 849,
+      "charged_loss": 55263,
+      "gate": 104804,
+      "gate_gain": 10003,
+      "gate_loss": 221,
+      "prep_ns": 31260364755804,
+      "work_ns": 36352131671848
+    },
+    "longest": {
+      "authorized": 135168,
+      "cases": 24576,
+      "charged": 39262,
+      "charged_gain": 1241,
+      "charged_loss": 57001,
+      "gate": 104691,
+      "gate_gain": 9867,
+      "gate_loss": 198,
+      "prep_ns": 31429897920772,
+      "work_ns": 36436898254332
+    },
+    "paired": {
+      "authorized": 135168,
+      "cases": 24576,
+      "charged": 45374,
+      "charged_gain": 1217,
+      "charged_loss": 50865,
+      "gate": 106202,
+      "gate_gain": 11180,
+      "gate_loss": 0,
+      "prep_ns": 30785037013596,
+      "work_ns": 36114633010184
+    },
+    "reactive": {
+      "authorized": 135168,
+      "cases": 24576,
+      "charged": 95022,
+      "charged_gain": 0,
+      "charged_loss": 0,
+      "gate": 95022,
+      "gate_gain": 0,
+      "gate_loss": 0,
+      "prep_ns": 28402541072832,
+      "work_ns": 34927328550714
+    }
+  },
+  "priority_orders": 720,
+  "stress": {
+    "alphabetic": {
+      "authorized": 337920,
+      "cases": 73728,
+      "charged": 112073,
+      "charged_gain": 2794,
+      "charged_loss": 125108,
+      "gate": 252871,
+      "gate_gain": 19291,
+      "gate_loss": 807,
+      "prep_ns": 92951449167156,
+      "work_ns": 106400703034554
+    },
+    "earliest": {
+      "authorized": 337920,
+      "cases": 73728,
+      "charged": 107323,
+      "charged_gain": 870,
+      "charged_loss": 127934,
+      "gate": 253042,
+      "gate_gain": 19974,
+      "gate_loss": 1319,
+      "prep_ns": 92977175395080,
+      "work_ns": 106415710000843
+    },
+    "fixed": {
+      "authorized": 337920,
+      "cases": 73728,
+      "charged": 111114,
+      "charged_gain": 3012,
+      "charged_loss": 126285,
+      "gate": 253232,
+      "gate_gain": 19454,
+      "gate_loss": 609,
+      "prep_ns": 93036797727036,
+      "work_ns": 106450489694484
+    },
+    "isolated": {
+      "authorized": 337920,
+      "cases": 73728,
+      "charged": 337920,
+      "charged_gain": 103533,
+      "charged_loss": 0,
+      "gate": 298767,
+      "gate_gain": 66696,
+      "gate_loss": 2316,
+      "prep_ns": 70830663218496,
+      "work_ns": 73685312472384
+    },
+    "last_start": {
+      "authorized": 337920,
+      "cases": 73728,
+      "charged": 101217,
+      "charged_gain": 879,
+      "charged_loss": 134049,
+      "gate": 254532,
+      "gate_gain": 21178,
+      "gate_loss": 1033,
+      "prep_ns": 93781094267412,
+      "work_ns": 106884662676370
+    },
+    "longest": {
+      "authorized": 337920,
+      "cases": 73728,
+      "charged": 97724,
+      "charged_gain": 1410,
+      "charged_loss": 138073,
+      "gate": 254389,
+      "gate_gain": 20930,
+      "gate_loss": 928,
+      "prep_ns": 94289693762316,
+      "work_ns": 107181345715064
+    },
+    "paired": {
+      "authorized": 337920,
+      "cases": 73728,
+      "charged": 112885,
+      "charged_gain": 1509,
+      "charged_loss": 123011,
+      "gate": 259059,
+      "gate_gain": 24938,
+      "gate_loss": 266,
+      "prep_ns": 92355111040788,
+      "work_ns": 106053252151106
+    },
+    "reactive": {
+      "authorized": 337920,
+      "cases": 73728,
+      "charged": 234387,
+      "charged_gain": 0,
+      "charged_loss": 0,
+      "gate": 234387,
+      "gate_gain": 0,
+      "gate_loss": 0,
+      "prep_ns": 85207623218496,
+      "work_ns": 101893743032049
+    }
+  }
+}

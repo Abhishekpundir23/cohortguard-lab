@@ -1,0 +1,34 @@
+{
+  "date_utc": "2026-12-30",
+  "base_commit": "eee7336b4c373ea99440d807621601316202d5f8",
+  "plan_commit": "5f8c5a9da39c7bbe280913f52bd3545c69962e03",
+  "implementation": "a2d150f3433aab800efcfd653de9a572429204f1",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "host": "darwin arm64",
+  "docker_server": "29.6.1",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_source": "Same pinned local Linux arm64 image as evidence/writer/environment.json",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "registry": "python3 -B -m scripts.spare_inputs > FRESH_OUTPUT/cases.jsonl",
+    "lint": "ruff check --no-cache scripts/spare*.py tests/test_spare*.py evidence/spare/*.py",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "fixture_in_container": "sh -c 'python -B -m scripts.spare_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "screen": "python3 -B -m scripts.spare_screen --generate FRESH_OUTPUT/screen.jsonl.gz > FRESH_OUTPUT/screen.json",
+    "screen_replay": "python3 -B -m scripts.spare_screen evidence/spare/screen.jsonl.gz",
+    "replay": "python3 -B -m scripts.spare_replay EXTRACTED/run-001",
+    "recount": "python3 -B evidence/spare/check.py",
+    "raw_archive": "python3 -B - <<'PY'\nfrom pathlib import Path\nfrom zipfile import ZipFile, ZIP_DEFLATED\nroute=Path(\"FRESH_OUTPUT\")\nnames = [\"fixture.log\",\"run-001/before.json\",\"run-001/after.json\"]+[f\"run-001/case-{n:03}/{entry}\" for n in range(56) for entry in (\"ledger.sqlite\",\"trace.json\")]\nassert {p.relative_to(route).as_posix() for p in route.rglob(\"*\") if p.is_file()}==set(names)\nwith ZipFile(\"evidence/spare/raw.zip\",\"x\",compression=ZIP_DEFLATED) as z:\n for name in names:\n  z.write(route/name,name)\nwith ZipFile(\"evidence/spare/raw.zip\") as z:\n assert z.testzip() is None and z.namelist()==names\n print(len(z.namelist()),sum(i.file_size for i in z.infolist()))\nPY",
+    "diagnostic": "python3 -B evidence/spare/diagnose.py"
+  },
+  "notes": [
+    "Run commands at the repository root. Substitute REPO with its absolute path and use a separate empty absolute FRESH_OUTPUT per command. Append each in_container command to the container_template.",
+    "Use the fixture output as FRESH_OUTPUT for raw_archive. Run archive creation only with a new destination path. EXTRACTED is the directory containing run-001 after extracting raw.zip.",
+    "Single batch, one Linux process, one fresh ledger and one 32 MiB retained pool per case. The FIFO gate has one synchronous caller. Monotonic nanoseconds cover both grants and service. CPU uses process_time_ns. No external service or live deadline enforcement.",
+    "Input source files were held fixed between the implementation commit and the Linux run. Evidence analysis and documentation are saved separately."
+  ]
+}
