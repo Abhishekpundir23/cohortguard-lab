@@ -1,0 +1,38 @@
+{
+  "date_utc": "2027-01-01",
+  "base_commit": "1cec6248bd3933819e7bd270f58fb8493a96fb64",
+  "plan_commit": "acaab573dac878b59736c75c09f2766194ada3e8",
+  "implementation": "8486b4e67cdcebca79d8c0fcc93a9eba0db02bf5",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "host": "darwin arm64",
+  "docker_server": "29.6.1",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_source": "Same pinned local Linux arm64 image as evidence/routes/environment.json",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "registry": "python3 -B -m scripts.readset_inputs > FRESH_OUTPUT/cases.jsonl",
+    "boundary_registry": "python3 -B -m scripts.readset_inputs --boundaries > FRESH_OUTPUT/boundaries.jsonl",
+    "lint": "ruff check --no-cache cohortguard/readset.py scripts/readset*.py tests/test_readset*.py evidence/readset/*.py",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "fixture_in_container": "sh -c 'python -B -m scripts.readset_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "generate": "python3 -B -m scripts.readset_boundaries FRESH_OUTPUT/boundaries --generate > FRESH_OUTPUT/boundary-results.json",
+    "boundaries": "python3 -B -m scripts.readset_boundaries EXTRACTED/boundaries > FRESH_OUTPUT/boundary-results.json",
+    "replay": "python3 -B -m scripts.readset_replay EXTRACTED/run-001 --rows FRESH_OUTPUT/rows.jsonl > FRESH_OUTPUT/replay.json",
+    "recount": "python3 -B evidence/readset/check.py",
+    "compare": "python3 -B - <<'PY'\nimport json\nfrom pathlib import Path\nbase=Path(\"evidence/readset\")\nfull=json.loads((base/\"replay.json\").read_text())\nother=json.loads((base/\"recount.json\").read_text())\nif other!={k:full[k] for k in (\"totals\",\"variation_ppm\",\"improvement_ppm\")}:\n    raise ValueError(\"recount mismatch\")\nprint(\"Independent recount matched\")\nPY",
+    "transaction_breakdown": "python3 -B evidence/readset/transactions.py",
+    "raw_archive": "python3 -B - <<'PY'\nfrom pathlib import Path\nfrom zipfile import ZipFile, ZIP_DEFLATED\nfrom scripts.readset_inputs import boundaries, registry\nroot = Path(\"FRESH_OUTPUT\")\nfor phase, specs, filename in ((\"linux\", registry(), \"raw.zip\"), (\"boundaries\", boundaries(), \"boundaries.zip\")):\n    route = root / \"linux\" if phase == \"linux\" else root\n    prefix = \"run-001/\" if phase == \"linux\" else \"boundaries/\"\n    names = [\"fixture.log\",\"run-001/before.json\",\"run-001/after.json\",\"run-001/ingestion.json\"] if phase == \"linux\" else []\n    names.extend(prefix + row[\"case\"] + \"/\" + entry for row in specs for entry in (\"ledger.sqlite\",\"trace.json\"))\n    assert {p.relative_to(route).as_posix() for p in (route/prefix).rglob(\"*\") if p.is_file()} == set(names) - {\"fixture.log\"}\n    archive = Path(\"evidence/readset\") / filename\n    with ZipFile(archive, \"x\", compression=ZIP_DEFLATED) as z:\n        for name in names:\n            data = (route/name).read_bytes()\n            assert all(key not in data for key in [b\"/Users/\",b\"/Volumes/\",b\"ghp_\",b\"github_pat_\",b\"PRIVATE KEY\",b\"sk-proj-\",b\"Bearer \"])\n            z.write(route/name, name)\n    with ZipFile(archive) as z:\n        assert z.testzip() is None and z.namelist() == names\n        print(filename, len(z.namelist()), sum(i.file_size for i in z.infolist()))\nPY",
+    "repeats": "python3 -B evidence/readset/repeats.py"
+  },
+  "notes": [
+    "Run from the repository root with the pinned local arm64 image. Substitute REPO with its absolute path. Start with a new absolute FRESH_OUTPUT directory containing empty linux and suite subdirectories. Append each in_container command to container_template. For the mount, use FRESH_OUTPUT/linux for fixture and FRESH_OUTPUT/suite for tests.",
+    "Run the two registry commands and compare to the frozen files. Run the Linux fixture once in its own container. Run generate on the host for the untimed withdrawal checks. EXTRACTED means FRESH_OUTPUT/linux for a fresh timed run, FRESH_OUTPUT for fresh boundary checks or the common destination after extracting both published archives.",
+    "Replay and generate write results under FRESH_OUTPUT. For raw_archive, recount, compare and transaction_breakdown work in a separate checkout containing source and input registries. Use a fresh evidence/readset output location there with no existing zip files. Copy the new replay.json there before transaction_breakdown and compare. Save recount output as evidence/readset/recount.json. See READSET_RESULTS.md for replay of the published evidence.",
+    "Every scheduled case ran once with no warmup or replacement. No parallel tests during the timed batch. The trusted serial broker uses monotonic_ns and process_time_ns, one queue pool at a time, and a fresh SQLite database per request on the output bind mount. No changes to the SQLite journal, sync settings or host security. Absolute durations will vary. No reserved queues or Groundhog reruns.",
+    "The descriptive repeats.py diagnostic is added in the results commit. It reads rows.jsonl from evidence/readset. The release criteria and main replay code were committed before the trial."
+  ]
+}

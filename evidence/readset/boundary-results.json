@@ -1,0 +1,24 @@
+{
+  "atomic": {
+    "busy_probes": 6,
+    "captures": 12,
+    "cases": 15,
+    "denied": 12,
+    "effects": 0,
+    "prefixes": 0,
+    "reads": 36,
+    "refused": 3
+  },
+  "cases": 30,
+  "effects": 0,
+  "serial": {
+    "busy_probes": 0,
+    "captures": 9,
+    "cases": 15,
+    "denied": 9,
+    "effects": 0,
+    "prefixes": 5,
+    "reads": 35,
+    "refused": 6
+  }
+}

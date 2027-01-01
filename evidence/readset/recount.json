@@ -1,0 +1,72 @@
+{
+  "improvement_ppm": {
+    "changed": {
+      "reads": 664255,
+      "wall": 250384
+    },
+    "unchanged": {
+      "reads": 658994,
+      "wall": 260575
+    }
+  },
+  "totals": {
+    "changed": {
+      "atomic": {
+        "authorized": 432,
+        "cases": 72,
+        "gain": 143,
+        "loss": 6,
+        "timely": 375
+      },
+      "serial": {
+        "authorized": 432,
+        "cases": 72,
+        "gain": 0,
+        "loss": 0,
+        "timely": 238
+      }
+    },
+    "stress": {
+      "atomic": {
+        "authorized": 64,
+        "cases": 32,
+        "gain": 7,
+        "loss": 0,
+        "timely": 64
+      },
+      "serial": {
+        "authorized": 64,
+        "cases": 32,
+        "gain": 0,
+        "loss": 0,
+        "timely": 57
+      }
+    },
+    "unchanged": {
+      "atomic": {
+        "authorized": 144,
+        "cases": 24,
+        "gain": 10,
+        "loss": 6,
+        "timely": 132
+      },
+      "serial": {
+        "authorized": 144,
+        "cases": 24,
+        "gain": 0,
+        "loss": 0,
+        "timely": 128
+      }
+    }
+  },
+  "variation_ppm": {
+    "changed": {
+      "atomic": 133472,
+      "serial": 175466
+    },
+    "unchanged": {
+      "atomic": 445687,
+      "serial": 426256
+    }
+  }
+}

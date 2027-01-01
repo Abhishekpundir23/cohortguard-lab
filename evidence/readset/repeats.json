@@ -1,0 +1,998 @@
+{
+  "identities": [
+    {
+      "atomic": "011111",
+      "changes": [],
+      "customer": "A",
+      "index": 0,
+      "serial": "001111"
+    },
+    {
+      "atomic": "011111",
+      "changes": [],
+      "customer": "B",
+      "index": 0,
+      "serial": "011111"
+    },
+    {
+      "atomic": "011111",
+      "changes": [],
+      "customer": "C",
+      "index": 0,
+      "serial": "001111"
+    },
+    {
+      "atomic": "011111",
+      "changes": [],
+      "customer": "D",
+      "index": 0,
+      "serial": "011111"
+    },
+    {
+      "atomic": "011111",
+      "changes": [],
+      "customer": "E",
+      "index": 0,
+      "serial": "001111"
+    },
+    {
+      "atomic": "011111",
+      "changes": [],
+      "customer": "F",
+      "index": 0,
+      "serial": "001111"
+    },
+    {
+      "atomic": "101111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "A",
+      "index": 0,
+      "serial": "101011"
+    },
+    {
+      "atomic": "101111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "B",
+      "index": 0,
+      "serial": "101011"
+    },
+    {
+      "atomic": "101111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "C",
+      "index": 0,
+      "serial": "000000"
+    },
+    {
+      "atomic": "101111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "D",
+      "index": 0,
+      "serial": "000000"
+    },
+    {
+      "atomic": "101111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "E",
+      "index": 0,
+      "serial": "101011"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "F",
+      "index": 0,
+      "serial": "101011"
+    },
+    {
+      "atomic": "101111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "A",
+      "index": 0,
+      "serial": "000000"
+    },
+    {
+      "atomic": "001111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "B",
+      "index": 0,
+      "serial": "000000"
+    },
+    {
+      "atomic": "001111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "C",
+      "index": 0,
+      "serial": "000000"
+    },
+    {
+      "atomic": "000000",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "D",
+      "index": 0,
+      "serial": "000000"
+    },
+    {
+      "atomic": "001111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "E",
+      "index": 0,
+      "serial": "000000"
+    },
+    {
+      "atomic": "101111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "F",
+      "index": 0,
+      "serial": "001111"
+    },
+    {
+      "atomic": "101111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "A",
+      "index": 0,
+      "serial": "100110"
+    },
+    {
+      "atomic": "101111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "B",
+      "index": 0,
+      "serial": "100000"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "C",
+      "index": 0,
+      "serial": "100110"
+    },
+    {
+      "atomic": "101111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "D",
+      "index": 0,
+      "serial": "000000"
+    },
+    {
+      "atomic": "101111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "E",
+      "index": 0,
+      "serial": "100010"
+    },
+    {
+      "atomic": "101111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "F",
+      "index": 0,
+      "serial": "100110"
+    },
+    {
+      "atomic": "111011",
+      "changes": [],
+      "customer": "A",
+      "index": 2,
+      "serial": "011111"
+    },
+    {
+      "atomic": "111011",
+      "changes": [],
+      "customer": "B",
+      "index": 2,
+      "serial": "011111"
+    },
+    {
+      "atomic": "111011",
+      "changes": [],
+      "customer": "C",
+      "index": 2,
+      "serial": "011111"
+    },
+    {
+      "atomic": "111011",
+      "changes": [],
+      "customer": "D",
+      "index": 2,
+      "serial": "011111"
+    },
+    {
+      "atomic": "111011",
+      "changes": [],
+      "customer": "E",
+      "index": 2,
+      "serial": "011111"
+    },
+    {
+      "atomic": "111011",
+      "changes": [],
+      "customer": "F",
+      "index": 2,
+      "serial": "011111"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "A",
+      "index": 2,
+      "serial": "111111"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "B",
+      "index": 2,
+      "serial": "111111"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "C",
+      "index": 2,
+      "serial": "111111"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "D",
+      "index": 2,
+      "serial": "111111"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "E",
+      "index": 2,
+      "serial": "111111"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "F",
+      "index": 2,
+      "serial": "111111"
+    },
+    {
+      "atomic": "011011",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "A",
+      "index": 2,
+      "serial": "000000"
+    },
+    {
+      "atomic": "000000",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "B",
+      "index": 2,
+      "serial": "000000"
+    },
+    {
+      "atomic": "000000",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "C",
+      "index": 2,
+      "serial": "000000"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "D",
+      "index": 2,
+      "serial": "000000"
+    },
+    {
+      "atomic": "011011",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "E",
+      "index": 2,
+      "serial": "000000"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "F",
+      "index": 2,
+      "serial": "011110"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "A",
+      "index": 2,
+      "serial": "001110"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "B",
+      "index": 2,
+      "serial": "000010"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "C",
+      "index": 2,
+      "serial": "000000"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "D",
+      "index": 2,
+      "serial": "001110"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "E",
+      "index": 2,
+      "serial": "000000"
+    },
+    {
+      "atomic": "011111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "F",
+      "index": 2,
+      "serial": "001110"
+    },
+    {
+      "atomic": "111111",
+      "changes": [],
+      "customer": "A",
+      "index": 55,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [],
+      "customer": "B",
+      "index": 55,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [],
+      "customer": "C",
+      "index": 55,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [],
+      "customer": "D",
+      "index": 55,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [],
+      "customer": "E",
+      "index": 55,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [],
+      "customer": "F",
+      "index": 55,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "A",
+      "index": 55,
+      "serial": "111011"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "B",
+      "index": 55,
+      "serial": "111011"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "C",
+      "index": 55,
+      "serial": "111011"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "D",
+      "index": 55,
+      "serial": "111011"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "E",
+      "index": 55,
+      "serial": "111011"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "F",
+      "index": 55,
+      "serial": "111011"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "A",
+      "index": 55,
+      "serial": "000000"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "B",
+      "index": 55,
+      "serial": "000000"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "C",
+      "index": 55,
+      "serial": "000000"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "D",
+      "index": 55,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "E",
+      "index": 55,
+      "serial": "000000"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "F",
+      "index": 55,
+      "serial": "001111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "A",
+      "index": 55,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "B",
+      "index": 55,
+      "serial": "011110"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "C",
+      "index": 55,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "D",
+      "index": 55,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "E",
+      "index": 55,
+      "serial": "000000"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "F",
+      "index": 55,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [],
+      "customer": "A",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [],
+      "customer": "B",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [],
+      "customer": "C",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [],
+      "customer": "D",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [],
+      "customer": "E",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [],
+      "customer": "F",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "A",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "B",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "C",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "D",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "E",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX"
+      ],
+      "customer": "F",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "A",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "B",
+      "index": 61,
+      "serial": "000000"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "C",
+      "index": 61,
+      "serial": "010111"
+    },
+    {
+      "atomic": "010101",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "D",
+      "index": 61,
+      "serial": "000000"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "E",
+      "index": 61,
+      "serial": "000000"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VX",
+        "VY"
+      ],
+      "customer": "F",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "A",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "B",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "C",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "D",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "E",
+      "index": 61,
+      "serial": "111111"
+    },
+    {
+      "atomic": "111111",
+      "changes": [
+        "VY"
+      ],
+      "customer": "F",
+      "index": 61,
+      "serial": "111111"
+    }
+  ],
+  "selected_pairs": [
+    {
+      "atomic": {
+        "case": "case-001",
+        "commit_ns": 1563950206,
+        "cpu_ns": 15914680,
+        "longest_commit_ns": 358112584,
+        "wall_ns": 1596409751
+      },
+      "changes": [],
+      "index": 0,
+      "lost": [],
+      "repeat": 0,
+      "serial": {
+        "case": "case-000",
+        "commit_ns": 16186959553,
+        "cpu_ns": 29952617,
+        "longest_commit_ns": 537528500,
+        "wall_ns": 16325819841
+      }
+    },
+    {
+      "atomic": {
+        "case": "case-065",
+        "commit_ns": 17326755303,
+        "cpu_ns": 61549570,
+        "longest_commit_ns": 451339584,
+        "wall_ns": 17497792841
+      },
+      "changes": [
+        "VX"
+      ],
+      "index": 2,
+      "lost": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "repeat": 0,
+      "serial": {
+        "case": "case-064",
+        "commit_ns": 259412044,
+        "cpu_ns": 59054494,
+        "longest_commit_ns": 6800041,
+        "wall_ns": 353764250
+      }
+    },
+    {
+      "atomic": {
+        "case": "case-066",
+        "commit_ns": 4548749880,
+        "cpu_ns": 67577843,
+        "longest_commit_ns": 361614084,
+        "wall_ns": 4730449752
+      },
+      "changes": [
+        "VY"
+      ],
+      "index": 2,
+      "lost": [],
+      "repeat": 0,
+      "serial": {
+        "case": "case-067",
+        "commit_ns": 463818285,
+        "cpu_ns": 73692702,
+        "longest_commit_ns": 15190000,
+        "wall_ns": 596303792
+      }
+    },
+    {
+      "atomic": {
+        "case": "case-089",
+        "commit_ns": 7080556333,
+        "cpu_ns": 22752482,
+        "longest_commit_ns": 361829375,
+        "wall_ns": 7210590087
+      },
+      "changes": [],
+      "index": 2,
+      "lost": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "repeat": 3,
+      "serial": {
+        "case": "case-088",
+        "commit_ns": 176877497,
+        "cpu_ns": 19689964,
+        "longest_commit_ns": 5282417,
+        "wall_ns": 216913125
+      }
+    }
+  ],
+  "totals": {
+    "VX": {
+      "always_gain": 0,
+      "always_loss": 0,
+      "atomic_varies": 11,
+      "gains": 21,
+      "identities": 24,
+      "losses": 6,
+      "mixed": 0,
+      "only_gains": 12,
+      "only_losses": 6,
+      "serial_varies": 10,
+      "unchanged": 6
+    },
+    "VX+VY": {
+      "always_gain": 6,
+      "always_loss": 0,
+      "atomic_varies": 10,
+      "gains": 75,
+      "identities": 24,
+      "losses": 0,
+      "mixed": 0,
+      "only_gains": 18,
+      "only_losses": 0,
+      "serial_varies": 4,
+      "unchanged": 6
+    },
+    "VY": {
+      "always_gain": 1,
+      "always_loss": 0,
+      "atomic_varies": 11,
+      "gains": 47,
+      "identities": 24,
+      "losses": 0,
+      "mixed": 0,
+      "only_gains": 14,
+      "only_losses": 0,
+      "serial_varies": 10,
+      "unchanged": 10
+    },
+    "unchanged": {
+      "always_gain": 0,
+      "always_loss": 0,
+      "atomic_varies": 12,
+      "gains": 10,
+      "identities": 24,
+      "losses": 6,
+      "mixed": 6,
+      "only_gains": 4,
+      "only_losses": 0,
+      "serial_varies": 12,
+      "unchanged": 14
+    }
+  }
+}

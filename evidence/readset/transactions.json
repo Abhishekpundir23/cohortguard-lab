@@ -1,0 +1,148 @@
+{
+  "by_group": {
+    "changed-atomic": {
+      "committed": 9
+    },
+    "changed-serial": {
+      "committed": 11,
+      "executed": 3
+    },
+    "unchanged-atomic": {
+      "committed": 5,
+      "executed": 4
+    },
+    "unchanged-serial": {
+      "committed": 3,
+      "executed": 2
+    }
+  },
+  "by_stage": {
+    "attempt": {
+      "committed": 1,
+      "executed": 4
+    },
+    "capture": {
+      "committed": 15,
+      "executed": 1
+    },
+    "reads": {
+      "committed": 11,
+      "executed": 4
+    },
+    "start": {
+      "committed": 1
+    }
+  },
+  "largest_cases": [
+    {
+      "case": "case-065",
+      "component": "committed",
+      "reference": [
+        "case-090",
+        "case-085"
+      ],
+      "stage": "capture",
+      "twice_component_delta_ns": 14764254465,
+      "twice_wall_delta_ns": 34476236015
+    },
+    {
+      "case": "case-000",
+      "component": "committed",
+      "reference": [
+        "case-047",
+        "case-020"
+      ],
+      "stage": "reads",
+      "twice_component_delta_ns": 13671010052,
+      "twice_wall_delta_ns": 32187763390
+    },
+    {
+      "case": "case-089",
+      "component": "committed",
+      "reference": [
+        "case-082",
+        "case-102"
+      ],
+      "stage": "capture",
+      "twice_component_delta_ns": 6368109796,
+      "twice_wall_delta_ns": 14062168882
+    },
+    {
+      "case": "case-066",
+      "component": "committed",
+      "reference": [
+        "case-086",
+        "case-105"
+      ],
+      "stage": "capture",
+      "twice_component_delta_ns": 3999992045,
+      "twice_wall_delta_ns": 8910048754
+    },
+    {
+      "case": "case-001",
+      "component": "committed",
+      "reference": [
+        "case-021",
+        "case-046"
+      ],
+      "stage": "capture",
+      "twice_component_delta_ns": 1146711962,
+      "twice_wall_delta_ns": 2858413753
+    },
+    {
+      "case": "case-068",
+      "component": "committed",
+      "reference": [
+        "case-095",
+        "case-080"
+      ],
+      "stage": "reads",
+      "twice_component_delta_ns": 289991878,
+      "twice_wall_delta_ns": 621319000
+    },
+    {
+      "case": "case-007",
+      "component": "committed",
+      "reference": [
+        "case-044",
+        "case-039"
+      ],
+      "stage": "reads",
+      "twice_component_delta_ns": 285979172,
+      "twice_wall_delta_ns": 620790001
+    },
+    {
+      "case": "case-012",
+      "component": "committed",
+      "reference": [
+        "case-044",
+        "case-039"
+      ],
+      "stage": "reads",
+      "twice_component_delta_ns": 239895748,
+      "twice_wall_delta_ns": 508431333
+    },
+    {
+      "case": "case-006",
+      "component": "committed",
+      "reference": [
+        "case-045",
+        "case-025"
+      ],
+      "stage": "capture",
+      "twice_component_delta_ns": 248676578,
+      "twice_wall_delta_ns": 485421917
+    },
+    {
+      "case": "case-067",
+      "component": "committed",
+      "reference": [
+        "case-092",
+        "case-104"
+      ],
+      "stage": "reads",
+      "twice_component_delta_ns": 179643790,
+      "twice_wall_delta_ns": 443991667
+    }
+  ]
+}

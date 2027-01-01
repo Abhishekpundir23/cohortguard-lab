@@ -1,0 +1,993 @@
+{
+  "costs_ns": {
+    "changed": {
+      "atomic": {
+        "attempt": 5340394045,
+        "capture": 17584018738,
+        "choose": 62959,
+        "compute": 2969276705,
+        "cpu": 4522635358,
+        "grants": 8799914506,
+        "reads": 8455219492,
+        "revoke": 875136544,
+        "schedule": 405123,
+        "start": 8449948709,
+        "validate": 248876666,
+        "wall": 43923338981
+      },
+      "serial": {
+        "attempt": 3174569064,
+        "capture": 8171061884,
+        "choose": 68209,
+        "compute": 2969917475,
+        "cpu": 5045531509,
+        "grants": 4087434962,
+        "reads": 11381798275,
+        "revoke": 443355833,
+        "schedule": 366625,
+        "start": 3714130156,
+        "validate": 246376326,
+        "wall": 30101643847
+      }
+    },
+    "stress": {
+      "atomic": {
+        "attempt": 490560837,
+        "capture": 2232945382,
+        "choose": 29542,
+        "compute": 175346080,
+        "cpu": 630793410,
+        "grants": 1711790545,
+        "reads": 1058666037,
+        "revoke": 254534753,
+        "schedule": 157873,
+        "start": 1029476043,
+        "validate": 67294250,
+        "wall": 5309010797
+      },
+      "serial": {
+        "attempt": 544043047,
+        "capture": 2259870043,
+        "choose": 29002,
+        "compute": 178842204,
+        "cpu": 832706868,
+        "grants": 1739778879,
+        "reads": 3199529789,
+        "revoke": 291466500,
+        "schedule": 172129,
+        "start": 1039298502,
+        "validate": 79227871,
+        "wall": 7592479087
+      }
+    },
+    "unchanged": {
+      "atomic": {
+        "attempt": 1028737664,
+        "capture": 5440543082,
+        "choose": 23043,
+        "compute": 1904924,
+        "cpu": 349410390,
+        "grants": 8072680839,
+        "reads": 2927753287,
+        "schedule": 172124,
+        "start": 3168152169,
+        "validate": 55681253,
+        "wall": 12622967546
+      },
+      "serial": {
+        "attempt": 3186959662,
+        "capture": 6406377003,
+        "choose": 32336,
+        "compute": 2101009,
+        "cpu": 477475688,
+        "grants": 5628133796,
+        "reads": 9062197748,
+        "schedule": 175003,
+        "start": 3060395744,
+        "validate": 51463046,
+        "wall": 21769701551
+      }
+    }
+  },
+  "counts": {
+    "atomic": {
+      "captures": 1074,
+      "committed": 640,
+      "ledger_bytes": 13729792,
+      "original": 768,
+      "read_tickets": 1074,
+      "retry": 306,
+      "source_revoked": 434,
+      "tickets": 8004,
+      "via_original": 334,
+      "via_retry": 306
+    },
+    "serial": {
+      "captures": 1074,
+      "committed": 640,
+      "ledger_bytes": 13729792,
+      "original": 768,
+      "read_tickets": 3222,
+      "retry": 306,
+      "source_revoked": 434,
+      "tickets": 10152,
+      "via_original": 334,
+      "via_retry": 306
+    }
+  },
+  "criteria": {
+    "no_losses": false,
+    "positive_gain": true,
+    "read_time": true,
+    "repeatable": false,
+    "wall_time": true
+  },
+  "improvement_ppm": {
+    "changed": {
+      "reads": 664255,
+      "wall": 250384
+    },
+    "unchanged": {
+      "reads": 658994,
+      "wall": 260575
+    }
+  },
+  "intake_ns": 810821086,
+  "largest_pool": 39845888,
+  "outliers": [
+    {
+      "case": "case-000",
+      "group": "unchanged",
+      "largest": "reads",
+      "reference": [
+        "case-047",
+        "case-020"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 4294852581,
+        "capture": 9606160794,
+        "choose": 1166,
+        "compute": 72916,
+        "reads": 13675028381,
+        "schedule": -6875,
+        "start": 4612208088,
+        "validate": -553661
+      }
+    },
+    {
+      "case": "case-015",
+      "group": "unchanged",
+      "largest": "reads",
+      "reference": [
+        "case-047",
+        "case-020"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 17563083,
+        "capture": 70389540,
+        "choose": 21250,
+        "compute": 61168,
+        "reads": 78111293,
+        "schedule": 34207,
+        "start": 31622750,
+        "validate": -73415
+      }
+    },
+    {
+      "case": "case-001",
+      "group": "unchanged",
+      "largest": "capture",
+      "reference": [
+        "case-021",
+        "case-046"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": 25782085,
+        "capture": 1148797581,
+        "choose": -500,
+        "compute": 82584,
+        "reads": 773879126,
+        "schedule": -2249,
+        "start": 910480960,
+        "validate": -605834
+      }
+    },
+    {
+      "case": "case-014",
+      "group": "unchanged",
+      "largest": "capture",
+      "reference": [
+        "case-021",
+        "case-046"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": 19472417,
+        "capture": 25377001,
+        "choose": 2668,
+        "compute": 175832,
+        "reads": 5126458,
+        "schedule": 42249,
+        "start": 13596376,
+        "validate": 7033500
+      }
+    },
+    {
+      "case": "case-008",
+      "group": "changed",
+      "largest": "reads",
+      "reference": [
+        "case-040",
+        "case-035"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 25434330,
+        "capture": 94031331,
+        "choose": -418,
+        "compute": -5600497,
+        "reads": 157703580,
+        "revoke": 7193292,
+        "schedule": -3375,
+        "start": 45728211,
+        "validate": -795454
+      }
+    },
+    {
+      "case": "case-028",
+      "group": "changed",
+      "largest": "reads",
+      "reference": [
+        "case-040",
+        "case-035"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": -590998,
+        "capture": 36666165,
+        "choose": -500,
+        "compute": -2630749,
+        "reads": 62485916,
+        "revoke": 4877208,
+        "schedule": -1125,
+        "start": 39137043,
+        "validate": 338290
+      }
+    },
+    {
+      "case": "case-009",
+      "group": "changed",
+      "largest": "capture",
+      "reference": [
+        "case-029",
+        "case-034"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": 37765080,
+        "capture": 145174872,
+        "choose": -417,
+        "compute": -1534578,
+        "reads": 69300663,
+        "revoke": 5731999,
+        "schedule": -1666,
+        "start": 57819959,
+        "validate": -1172371
+      }
+    },
+    {
+      "case": "case-004",
+      "group": "changed",
+      "largest": "capture",
+      "reference": [
+        "case-031",
+        "case-043"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": -2326793,
+        "capture": -39479877,
+        "choose": -375,
+        "compute": 1021039,
+        "reads": -12546120,
+        "revoke": -663708,
+        "schedule": -3001,
+        "start": -3246333,
+        "validate": -1144581
+      }
+    },
+    {
+      "case": "case-011",
+      "group": "changed",
+      "largest": "reads",
+      "reference": [
+        "case-031",
+        "case-043"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 26871537,
+        "capture": 71066545,
+        "choose": -875,
+        "compute": -3226795,
+        "reads": 145946876,
+        "revoke": 4052792,
+        "schedule": 2749,
+        "start": 55741165,
+        "validate": -1112327
+      }
+    },
+    {
+      "case": "case-016",
+      "group": "changed",
+      "largest": "reads",
+      "reference": [
+        "case-031",
+        "case-043"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 1213537,
+        "capture": -5049207,
+        "choose": -625,
+        "compute": 1960457,
+        "reads": 53106960,
+        "revoke": -524042,
+        "schedule": 27999,
+        "start": 40691833,
+        "validate": 1024503
+      }
+    },
+    {
+      "case": "case-010",
+      "group": "changed",
+      "largest": "capture",
+      "reference": [
+        "case-030",
+        "case-037"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": 25673126,
+        "capture": 96690584,
+        "choose": -125,
+        "compute": -575879,
+        "reads": 54110750,
+        "revoke": 7361666,
+        "schedule": 1334,
+        "start": 64147173,
+        "validate": -840128
+      }
+    },
+    {
+      "case": "case-007",
+      "group": "changed",
+      "largest": "reads",
+      "reference": [
+        "case-044",
+        "case-039"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 51619376,
+        "capture": 220081173,
+        "choose": 82,
+        "compute": -5508877,
+        "reads": 284663249,
+        "revoke": 3623751,
+        "schedule": -3125,
+        "start": 66714336,
+        "validate": -399964
+      }
+    },
+    {
+      "case": "case-012",
+      "group": "changed",
+      "largest": "reads",
+      "reference": [
+        "case-044",
+        "case-039"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 34535210,
+        "capture": 147688417,
+        "choose": -500,
+        "compute": -6379791,
+        "reads": 238473005,
+        "revoke": 9451083,
+        "schedule": 5875,
+        "start": 85553496,
+        "validate": -895462
+      }
+    },
+    {
+      "case": "case-006",
+      "group": "changed",
+      "largest": "capture",
+      "reference": [
+        "case-045",
+        "case-025"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": 162463747,
+        "capture": 250172046,
+        "choose": -666,
+        "compute": -5922378,
+        "reads": 27355708,
+        "revoke": -1567665,
+        "schedule": -3249,
+        "start": 51883499,
+        "validate": 1040875
+      }
+    },
+    {
+      "case": "case-013",
+      "group": "changed",
+      "largest": "capture",
+      "reference": [
+        "case-045",
+        "case-025"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": 34527081,
+        "capture": 210354882,
+        "choose": -248,
+        "compute": 6225286,
+        "reads": 65296458,
+        "revoke": 21298335,
+        "schedule": -3417,
+        "start": 72412583,
+        "validate": 2367041
+      }
+    },
+    {
+      "case": "case-065",
+      "group": "changed",
+      "largest": "capture",
+      "reference": [
+        "case-090",
+        "case-085"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": 4266895296,
+        "capture": 14943517837,
+        "choose": -40,
+        "compute": -17164,
+        "reads": 7194133381,
+        "revoke": 893319084,
+        "schedule": 51082,
+        "start": 7174515959,
+        "validate": 3820580
+      }
+    },
+    {
+      "case": "case-067",
+      "group": "changed",
+      "largest": "reads",
+      "reference": [
+        "case-092",
+        "case-104"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 68452372,
+        "capture": 101304207,
+        "choose": 834,
+        "compute": -3233124,
+        "reads": 185650711,
+        "revoke": 9356333,
+        "schedule": -7750,
+        "start": 81865999,
+        "validate": 602085
+      }
+    },
+    {
+      "case": "case-072",
+      "group": "changed",
+      "largest": "capture",
+      "reference": [
+        "case-092",
+        "case-104"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 25332204,
+        "capture": 30708789,
+        "choose": 250,
+        "compute": 11167294,
+        "reads": 10293877,
+        "revoke": 15324749,
+        "schedule": 334,
+        "start": 5896583,
+        "validate": -349413
+      }
+    },
+    {
+      "case": "case-099",
+      "group": "changed",
+      "largest": "reads",
+      "reference": [
+        "case-092",
+        "case-104"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": -2385376,
+        "capture": -15465539,
+        "choose": 0,
+        "compute": -4992542,
+        "reads": -21808205,
+        "revoke": -851915,
+        "schedule": -8084,
+        "start": -2554339,
+        "validate": -1450833
+      }
+    },
+    {
+      "case": "case-066",
+      "group": "changed",
+      "largest": "capture",
+      "reference": [
+        "case-086",
+        "case-105"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": 13248913,
+        "capture": 4183873459,
+        "choose": 1584,
+        "compute": 257248,
+        "reads": 2254739545,
+        "revoke": 9751833,
+        "schedule": 5043,
+        "start": 2448702501,
+        "validate": -531372
+      }
+    },
+    {
+      "case": "case-073",
+      "group": "changed",
+      "largest": "reads",
+      "reference": [
+        "case-086",
+        "case-105"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": -4977083,
+        "capture": 14803457,
+        "choose": -82,
+        "compute": 1387082,
+        "reads": 33300875,
+        "revoke": 355167,
+        "schedule": 2709,
+        "start": 13524249,
+        "validate": -334124
+      }
+    },
+    {
+      "case": "case-068",
+      "group": "changed",
+      "largest": "reads",
+      "reference": [
+        "case-095",
+        "case-080"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 31226333,
+        "capture": 189031877,
+        "choose": -292,
+        "compute": -1632960,
+        "reads": 291286584,
+        "revoke": 23495415,
+        "schedule": -707,
+        "start": 89977833,
+        "validate": -2065083
+      }
+    },
+    {
+      "case": "case-069",
+      "group": "changed",
+      "largest": "capture",
+      "reference": [
+        "case-081",
+        "case-106"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": 26159001,
+        "capture": 158291666,
+        "choose": -375,
+        "compute": -2943708,
+        "reads": 77902339,
+        "revoke": 13714415,
+        "schedule": 417,
+        "start": 85818791,
+        "validate": -966421
+      }
+    },
+    {
+      "case": "case-094",
+      "group": "changed",
+      "largest": "start",
+      "reference": [
+        "case-081",
+        "case-106"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": 19015417,
+        "capture": 19541836,
+        "choose": -377,
+        "compute": 1343710,
+        "reads": 21488163,
+        "revoke": -339333,
+        "schedule": 1167,
+        "start": 30541043,
+        "validate": 7908915
+      }
+    },
+    {
+      "case": "case-071",
+      "group": "unchanged",
+      "largest": "reads",
+      "reference": [
+        "case-083",
+        "case-108"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 33226376,
+        "capture": 92233166,
+        "choose": -708,
+        "compute": -28914,
+        "reads": 109131665,
+        "schedule": -1499,
+        "start": 46773206,
+        "validate": -511542
+      }
+    },
+    {
+      "case": "case-103",
+      "group": "unchanged",
+      "largest": "reads",
+      "reference": [
+        "case-083",
+        "case-108"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 22013040,
+        "capture": 14955664,
+        "choose": -292,
+        "compute": 347920,
+        "reads": 52672665,
+        "schedule": 4083,
+        "start": 20209876,
+        "validate": 632212
+      }
+    },
+    {
+      "case": "case-070",
+      "group": "unchanged",
+      "largest": "capture",
+      "reference": [
+        "case-082",
+        "case-102"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": 29576123,
+        "capture": 69734877,
+        "choose": -335,
+        "compute": -46337,
+        "reads": 29786418,
+        "schedule": -11042,
+        "start": 35178376,
+        "validate": -4211706
+      }
+    },
+    {
+      "case": "case-077",
+      "group": "unchanged",
+      "largest": "attempt",
+      "reference": [
+        "case-082",
+        "case-102"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": -17528711,
+        "capture": -3329125,
+        "choose": 1,
+        "compute": -42251,
+        "reads": -1189750,
+        "schedule": -9292,
+        "start": -1034958,
+        "validate": -4117206
+      }
+    },
+    {
+      "case": "case-082",
+      "group": "unchanged",
+      "largest": "attempt",
+      "reference": [
+        "case-082",
+        "case-102"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": -13440543,
+        "capture": -3759959,
+        "choose": 83,
+        "compute": -12999,
+        "reads": -226918,
+        "schedule": -8624,
+        "start": -491958,
+        "validate": -3864458
+      }
+    },
+    {
+      "case": "case-089",
+      "group": "unchanged",
+      "largest": "capture",
+      "reference": [
+        "case-082",
+        "case-102"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": -17356125,
+        "capture": 6550339463,
+        "choose": 417,
+        "compute": 158415,
+        "reads": 3570725084,
+        "schedule": -10042,
+        "start": 3961794044,
+        "validate": -3482374
+      }
+    },
+    {
+      "case": "case-102",
+      "group": "unchanged",
+      "largest": "attempt",
+      "reference": [
+        "case-082",
+        "case-102"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": 13440543,
+        "capture": 3759959,
+        "choose": -83,
+        "compute": 12999,
+        "reads": 226918,
+        "schedule": 8624,
+        "start": 491958,
+        "validate": 3864458
+      }
+    },
+    {
+      "case": "case-109",
+      "group": "unchanged",
+      "largest": "attempt",
+      "reference": [
+        "case-082",
+        "case-102"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": -15020293,
+        "capture": -2978539,
+        "choose": 417,
+        "compute": -4755,
+        "reads": -342582,
+        "schedule": -8540,
+        "start": -2042958,
+        "validate": -3930374
+      }
+    },
+    {
+      "case": "case-132",
+      "group": "unchanged",
+      "largest": "attempt",
+      "reference": [
+        "case-139",
+        "case-171"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 80984830,
+        "capture": 19324582,
+        "choose": 40,
+        "compute": 11418,
+        "reads": 9459083,
+        "schedule": -2749,
+        "start": 204041,
+        "validate": 500628
+      }
+    },
+    {
+      "case": "case-152",
+      "group": "changed",
+      "largest": "reads",
+      "reference": [
+        "case-172",
+        "case-140"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 7230127,
+        "capture": 32535335,
+        "choose": -1,
+        "compute": 371623,
+        "reads": 60816959,
+        "revoke": 4980793,
+        "schedule": 5624,
+        "start": 10520541,
+        "validate": 2161164
+      }
+    },
+    {
+      "case": "case-192",
+      "group": "changed",
+      "largest": "capture",
+      "reference": [
+        "case-219",
+        "case-207"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 9950089,
+        "capture": 23509872,
+        "choose": 124,
+        "compute": 2843458,
+        "reads": 19381879,
+        "revoke": -99374,
+        "schedule": 29542,
+        "start": 5576207,
+        "validate": 1265452
+      }
+    },
+    {
+      "case": "case-212",
+      "group": "changed",
+      "largest": "capture",
+      "reference": [
+        "case-219",
+        "case-207"
+      ],
+      "rule": "serial",
+      "twice_delta_ns": {
+        "attempt": 11908081,
+        "capture": 51416034,
+        "choose": 8624,
+        "compute": 2338632,
+        "reads": 25223793,
+        "revoke": 368210,
+        "schedule": -792,
+        "start": 6998625,
+        "validate": 5207626
+      }
+    },
+    {
+      "case": "case-221",
+      "group": "unchanged",
+      "largest": "capture",
+      "reference": [
+        "case-214",
+        "case-201"
+      ],
+      "rule": "atomic",
+      "twice_delta_ns": {
+        "attempt": -466579,
+        "capture": 82308790,
+        "choose": 251,
+        "compute": -8247,
+        "reads": 19204791,
+        "schedule": -1959,
+        "start": 17866082,
+        "validate": -102712
+      }
+    }
+  ],
+  "resources": {
+    "cpu_delta_usec": 13971710,
+    "cpu_stat_delta": {
+      "burst_usec": 0,
+      "nice_usec": 0,
+      "nr_bursts": 0,
+      "nr_periods": 1148,
+      "nr_throttled": 0,
+      "system_usec": 3659833,
+      "throttled_usec": 0,
+      "usage_usec": 13971710,
+      "user_usec": 10311877
+    },
+    "cpu_total_usec": 14114503,
+    "limits": {
+      "cpu.max": "100000 100000",
+      "memory.max": 268435456,
+      "pids.max": 64
+    },
+    "memory_events_delta": {
+      "high": 0,
+      "low": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_group_kill": 0,
+      "oom_kill": 0
+    },
+    "memory_peak_bytes": 71856128,
+    "pids_peak": 6
+  },
+  "timing_pass": false,
+  "totals": {
+    "changed": {
+      "atomic": {
+        "authorized": 432,
+        "cases": 72,
+        "gain": 143,
+        "loss": 6,
+        "timely": 375
+      },
+      "serial": {
+        "authorized": 432,
+        "cases": 72,
+        "gain": 0,
+        "loss": 0,
+        "timely": 238
+      }
+    },
+    "stress": {
+      "atomic": {
+        "authorized": 64,
+        "cases": 32,
+        "gain": 7,
+        "loss": 0,
+        "timely": 64
+      },
+      "serial": {
+        "authorized": 64,
+        "cases": 32,
+        "gain": 0,
+        "loss": 0,
+        "timely": 57
+      }
+    },
+    "unchanged": {
+      "atomic": {
+        "authorized": 144,
+        "cases": 24,
+        "gain": 10,
+        "loss": 6,
+        "timely": 132
+      },
+      "serial": {
+        "authorized": 144,
+        "cases": 24,
+        "gain": 0,
+        "loss": 0,
+        "timely": 128
+      }
+    }
+  },
+  "variation_ppm": {
+    "changed": {
+      "atomic": 133472,
+      "serial": 175466
+    },
+    "unchanged": {
+      "atomic": 445687,
+      "serial": 426256
+    }
+  }
+}
