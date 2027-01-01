@@ -1,0 +1,95 @@
+{
+  "costs_ns": {
+    "attempt": 1507363038,
+    "capture": 3899803112,
+    "choose": 54707,
+    "compute": 1346706462,
+    "cpu": 2117701427,
+    "grants": 2538591589,
+    "read": 5453025882,
+    "revoke": 242159085,
+    "schedule": 490251,
+    "start": 1812125048,
+    "validate": 101916211,
+    "wall": 14363643796
+  },
+  "counts": {
+    "committed": 192,
+    "original": 240,
+    "retry": 72,
+    "source_revoked": 120,
+    "via_original": 120,
+    "via_retry": 72
+  },
+  "intake_ns": 382806455,
+  "largest_pool": 37748736,
+  "ledger_bytes": 4276224,
+  "profiles": [
+    {
+      "D4": 37598583,
+      "D6": 39980000,
+      "D8": 44664083,
+      "V": 30312083,
+      "deny": 568834,
+      "publish": 4173333,
+      "store": 6922792
+    },
+    {
+      "D4": 38937708,
+      "D6": 47150542,
+      "D8": 46682750,
+      "V": 32134666,
+      "deny": 609125,
+      "publish": 4779041,
+      "store": 7980667
+    },
+    {
+      "D4": 44228583,
+      "D6": 51229292,
+      "D8": 55537916,
+      "V": 38970209,
+      "deny": 684291,
+      "publish": 5793541,
+      "store": 8443291
+    }
+  ],
+  "resources": {
+    "cpu_delta_usec": 2675798,
+    "cpu_stat_delta": {
+      "burst_usec": 0,
+      "nice_usec": 0,
+      "nr_bursts": 0,
+      "nr_periods": 173,
+      "nr_throttled": 0,
+      "system_usec": 581065,
+      "throttled_usec": 0,
+      "usage_usec": 2675798,
+      "user_usec": 2094732
+    },
+    "cpu_total_usec": 2832176,
+    "limits": {
+      "cpu.max": "100000 100000",
+      "memory.max": 268435456,
+      "pids.max": 64
+    },
+    "memory_events_delta": {
+      "high": 0,
+      "low": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_group_kill": 0,
+      "oom_kill": 0
+    },
+    "memory_peak_bytes": 76697600,
+    "pids_peak": 6
+  },
+  "sample_counts": {
+    "D4": 44,
+    "D6": 52,
+    "D8": 36,
+    "V": 180,
+    "deny": 120,
+    "publish": 48,
+    "store": 192
+  }
+}
