@@ -1,0 +1,124 @@
+{
+  "by_group": {
+    "single": {
+      "closed": 1,
+      "committed": 79,
+      "executed": 62,
+      "outside": 5
+    },
+    "unchanged": {
+      "committed": 17,
+      "executed": 10
+    }
+  },
+  "by_stage": {
+    "attempt": {
+      "closed": 1,
+      "committed": 12,
+      "executed": 4
+    },
+    "capture": {
+      "committed": 26,
+      "executed": 5
+    },
+    "choose": {
+      "outside": 1
+    },
+    "compute": {
+      "outside": 4
+    },
+    "read": {
+      "committed": 57,
+      "executed": 60
+    },
+    "start": {
+      "committed": 1,
+      "executed": 1
+    },
+    "validate": {
+      "executed": 2
+    }
+  },
+  "largest_cases": [
+    {
+      "case": "case-411",
+      "component": "committed",
+      "component_delta_ns": 689189040,
+      "reference": "case-437",
+      "stage": "read",
+      "wall_delta_ns": 1325316001
+    },
+    {
+      "case": "case-406",
+      "component": "committed",
+      "component_delta_ns": 573298498,
+      "reference": "case-426",
+      "stage": "read",
+      "wall_delta_ns": 1236964458
+    },
+    {
+      "case": "case-551",
+      "component": "committed",
+      "component_delta_ns": 864006918,
+      "reference": "case-525",
+      "stage": "attempt",
+      "wall_delta_ns": 822459043
+    },
+    {
+      "case": "case-405",
+      "component": "committed",
+      "component_delta_ns": 417399667,
+      "reference": "case-431",
+      "stage": "capture",
+      "wall_delta_ns": 381223166
+    },
+    {
+      "case": "case-036",
+      "component": "committed",
+      "component_delta_ns": 227965833,
+      "reference": "case-062",
+      "stage": "read",
+      "wall_delta_ns": 328067041
+    },
+    {
+      "case": "case-403",
+      "component": "committed",
+      "component_delta_ns": 126850169,
+      "reference": "case-429",
+      "stage": "capture",
+      "wall_delta_ns": 321706376
+    },
+    {
+      "case": "case-152",
+      "component": "committed",
+      "component_delta_ns": 232340625,
+      "reference": "case-209",
+      "stage": "read",
+      "wall_delta_ns": 268487834
+    },
+    {
+      "case": "case-140",
+      "component": "committed",
+      "component_delta_ns": 114303751,
+      "reference": "case-186",
+      "stage": "capture",
+      "wall_delta_ns": 258929083
+    },
+    {
+      "case": "case-432",
+      "component": "committed",
+      "component_delta_ns": 110290959,
+      "reference": "case-412",
+      "stage": "capture",
+      "wall_delta_ns": 220546833
+    },
+    {
+      "case": "case-065",
+      "component": "committed",
+      "component_delta_ns": 72082170,
+      "reference": "case-039",
+      "stage": "capture",
+      "wall_delta_ns": 210893250
+    }
+  ]
+}

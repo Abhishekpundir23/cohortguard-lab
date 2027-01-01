@@ -1,0 +1,3351 @@
+{
+  "changed_p90_ppm": 263596,
+  "costs_ns": {
+    "attempt": 27071787164,
+    "capture": 57820523401,
+    "choose": 1746658492,
+    "compute": 15103012616,
+    "cpu": 36257897015,
+    "grants": 40478901741,
+    "read": 81015483917,
+    "revoke": 3327983918,
+    "schedule": 10538505,
+    "start": 26253421789,
+    "validate": 2620434095,
+    "wall": 214969843897
+  },
+  "counts": {
+    "committed": 3120,
+    "original": 3600,
+    "retry": 757,
+    "source_revoked": 1237,
+    "via_original": 2363,
+    "via_retry": 757
+  },
+  "decisions": {
+    "count": {
+      "cases": 100,
+      "median_ns": 8117354.5,
+      "over": 0,
+      "proposed": 80,
+      "spares": 0,
+      "switched": 80
+    },
+    "fixed": {
+      "cases": 100,
+      "median_ns": 854.5,
+      "over": 0,
+      "proposed": 80,
+      "spares": 0,
+      "switched": 80
+    },
+    "guard": {
+      "cases": 100,
+      "median_ns": 215479.5,
+      "over": 32,
+      "proposed": 20,
+      "spares": 0,
+      "switched": 4
+    },
+    "preserve": {
+      "cases": 100,
+      "median_ns": 7403770.5,
+      "over": 0,
+      "proposed": 80,
+      "spares": 0,
+      "switched": 80
+    },
+    "reactive": {
+      "cases": 100,
+      "median_ns": 1084.0,
+      "over": 0,
+      "proposed": 0,
+      "spares": 0,
+      "switched": 0
+    },
+    "seven": {
+      "cases": 100,
+      "median_ns": 130854.5,
+      "over": 0,
+      "proposed": 80,
+      "spares": 0,
+      "switched": 80
+    }
+  },
+  "intake_ns": 1138862582,
+  "largest_pool": 39845888,
+  "ledger_bytes": 64016384,
+  "outliers": [
+    {
+      "case": "case-001",
+      "delta_ns": {
+        "attempt": 63521504,
+        "capture": -24509290,
+        "choose": -4310333,
+        "compute": 208,
+        "read": 14722042,
+        "schedule": 3833,
+        "start": -8490835,
+        "validate": -1691586
+      },
+      "group": "unchanged",
+      "largest": "attempt",
+      "reference": "case-078",
+      "rule": "count"
+    },
+    {
+      "case": "case-058",
+      "delta_ns": {
+        "attempt": -4434498,
+        "capture": -36451082,
+        "choose": 1371459,
+        "compute": 8250,
+        "read": -36408917,
+        "schedule": -959,
+        "start": -24135918,
+        "validate": -1035626
+      },
+      "group": "unchanged",
+      "largest": "capture",
+      "reference": "case-078",
+      "rule": "count"
+    },
+    {
+      "case": "case-003",
+      "delta_ns": {
+        "attempt": -7136039,
+        "capture": -16978792,
+        "choose": 13000,
+        "compute": -6418,
+        "read": -14470583,
+        "schedule": 251,
+        "start": -7183666,
+        "validate": -2305628
+      },
+      "group": "unchanged",
+      "largest": "capture",
+      "reference": "case-054",
+      "rule": "seven"
+    },
+    {
+      "case": "case-004",
+      "delta_ns": {
+        "attempt": -13485125,
+        "capture": -19517960,
+        "choose": -65249,
+        "compute": -26081,
+        "read": -28399044,
+        "schedule": 1042,
+        "start": -14647582,
+        "validate": -3039042
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-081",
+      "rule": "guard"
+    },
+    {
+      "case": "case-005",
+      "delta_ns": {
+        "attempt": -7079959,
+        "capture": -11580293,
+        "choose": -542,
+        "compute": -23584,
+        "read": -10751249,
+        "schedule": -1208,
+        "start": 171501,
+        "validate": -2085833
+      },
+      "group": "unchanged",
+      "largest": "capture",
+      "reference": "case-082",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-056",
+      "delta_ns": {
+        "attempt": -742916,
+        "capture": 3794958,
+        "choose": -42,
+        "compute": -7669,
+        "read": 23345750,
+        "schedule": -500,
+        "start": 9112586,
+        "validate": -884209
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-082",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-089",
+      "delta_ns": {
+        "attempt": 52472375,
+        "capture": 7403123,
+        "choose": 5529042,
+        "compute": 23031001,
+        "read": 21977500,
+        "revoke": -71291,
+        "schedule": 3334,
+        "start": 2823917,
+        "validate": 301499
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-006",
+      "rule": "count"
+    },
+    {
+      "case": "case-084",
+      "delta_ns": {
+        "attempt": 16303249,
+        "capture": 35374625,
+        "choose": 2801667,
+        "compute": 9867376,
+        "read": 17375165,
+        "revoke": 928834,
+        "schedule": 874,
+        "start": 12248917,
+        "validate": 1891376
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-033",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-085",
+      "delta_ns": {
+        "attempt": 9827252,
+        "capture": 18119378,
+        "choose": -6542,
+        "compute": 12922791,
+        "read": 17334209,
+        "revoke": 1157625,
+        "schedule": -2418,
+        "start": 4270083,
+        "validate": 1243122
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-034",
+      "rule": "seven"
+    },
+    {
+      "case": "case-009",
+      "delta_ns": {
+        "attempt": -5389583,
+        "capture": -5427583,
+        "choose": 74376,
+        "compute": -11851876,
+        "read": -10347457,
+        "revoke": -70667,
+        "schedule": -10500,
+        "start": -10141751,
+        "validate": -2378334
+      },
+      "group": "single",
+      "largest": "compute",
+      "reference": "case-086",
+      "rule": "guard"
+    },
+    {
+      "case": "case-087",
+      "delta_ns": {
+        "attempt": 7349419,
+        "capture": 28210080,
+        "choose": 167,
+        "compute": 15376252,
+        "read": 50961583,
+        "revoke": -63208,
+        "schedule": -834,
+        "start": 19950666,
+        "validate": 2020709
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-030",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-088",
+      "delta_ns": {
+        "attempt": 9867373,
+        "capture": 26481041,
+        "choose": 292,
+        "compute": 9798833,
+        "read": 41803208,
+        "revoke": 5884708,
+        "schedule": 1834,
+        "start": 7276043,
+        "validate": 4145959
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-011",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-012",
+      "delta_ns": {
+        "attempt": -6633459,
+        "capture": -19652459,
+        "choose": -1570666,
+        "compute": -12114582,
+        "read": -18129836,
+        "revoke": 24125,
+        "schedule": -4167,
+        "start": -13952249,
+        "validate": -280165
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-038",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-064",
+      "delta_ns": {
+        "attempt": 21470461,
+        "capture": 44246291,
+        "choose": -481458,
+        "compute": -8949791,
+        "read": 28782665,
+        "revoke": 1462542,
+        "schedule": 3416,
+        "start": -278666,
+        "validate": 2929249
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-038",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-065",
+      "delta_ns": {
+        "attempt": 43745585,
+        "capture": 98466499,
+        "choose": 22124,
+        "compute": 11345542,
+        "read": 42413794,
+        "revoke": 1835584,
+        "schedule": 2750,
+        "start": 10616416,
+        "validate": 2444956
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-039",
+      "rule": "seven"
+    },
+    {
+      "case": "case-014",
+      "delta_ns": {
+        "attempt": 1960416,
+        "capture": -30021292,
+        "choose": -33041,
+        "compute": -8375835,
+        "read": -10399582,
+        "revoke": -6285875,
+        "schedule": -3959,
+        "start": -7437916,
+        "validate": -2725957
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-060",
+      "rule": "guard"
+    },
+    {
+      "case": "case-061",
+      "delta_ns": {
+        "attempt": 5401164,
+        "capture": 15786164,
+        "choose": 166,
+        "compute": 8299627,
+        "read": 20267999,
+        "revoke": 2723292,
+        "schedule": -333,
+        "start": 5666253,
+        "validate": 3589334
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-041",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-016",
+      "delta_ns": {
+        "attempt": -10146375,
+        "capture": -12553748,
+        "choose": -42,
+        "compute": -9441458,
+        "read": -39698084,
+        "revoke": -1873625,
+        "schedule": 1750,
+        "start": -32450084,
+        "validate": -1163293
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-062",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-036",
+      "delta_ns": {
+        "attempt": 11374916,
+        "capture": 51414958,
+        "choose": 208,
+        "compute": 885710,
+        "read": 230741377,
+        "revoke": -291709,
+        "schedule": 5667,
+        "start": 29146497,
+        "validate": 4789417
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-062",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-017",
+      "delta_ns": {
+        "attempt": -3317043,
+        "capture": -39308748,
+        "choose": -2577541,
+        "compute": -7175085,
+        "read": -46071791,
+        "revoke": 255792,
+        "schedule": -2250,
+        "start": -29588293,
+        "validate": -2003166
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-037",
+      "rule": "count"
+    },
+    {
+      "case": "case-018",
+      "delta_ns": {
+        "attempt": -6192210,
+        "capture": -6791249,
+        "choose": -6791,
+        "compute": -16957,
+        "read": -17923918,
+        "revoke": 114041,
+        "schedule": -5083,
+        "start": -10017459,
+        "validate": -402289
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-070",
+      "rule": "seven"
+    },
+    {
+      "case": "case-044",
+      "delta_ns": {
+        "attempt": 11118083,
+        "capture": 29915166,
+        "choose": -42,
+        "compute": -6209,
+        "read": 21891209,
+        "revoke": 1640167,
+        "schedule": -2083,
+        "start": -8239833,
+        "validate": 3334792
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-070",
+      "rule": "seven"
+    },
+    {
+      "case": "case-019",
+      "delta_ns": {
+        "attempt": 4891334,
+        "capture": -1474916,
+        "choose": -1041,
+        "compute": -22541,
+        "read": -11874126,
+        "revoke": 1762958,
+        "schedule": -1291,
+        "start": -7183084,
+        "validate": -3120418
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-045",
+      "rule": "guard"
+    },
+    {
+      "case": "case-071",
+      "delta_ns": {
+        "attempt": 22176001,
+        "capture": 10631709,
+        "choose": -1125,
+        "compute": 15957,
+        "read": -8325999,
+        "revoke": 1689000,
+        "schedule": 334,
+        "start": -3511709,
+        "validate": -291543
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-045",
+      "rule": "guard"
+    },
+    {
+      "case": "case-020",
+      "delta_ns": {
+        "attempt": -19084710,
+        "capture": -14203042,
+        "choose": -458,
+        "compute": -24959,
+        "read": -14395625,
+        "revoke": -210916,
+        "schedule": -6959,
+        "start": -7335000,
+        "validate": -6048914
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-046",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-066",
+      "delta_ns": {
+        "attempt": -15029333,
+        "capture": 26684044,
+        "choose": 42,
+        "compute": 4664,
+        "read": 32684833,
+        "revoke": 250417,
+        "schedule": -501,
+        "start": -1195666,
+        "validate": -5948458
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-046",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-047",
+      "delta_ns": {
+        "attempt": 7901792,
+        "capture": 39155374,
+        "choose": 41,
+        "compute": 49542,
+        "read": 41914375,
+        "revoke": 7938043,
+        "schedule": 375,
+        "start": 3050625,
+        "validate": 313915
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-067",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-068",
+      "delta_ns": {
+        "attempt": 13041456,
+        "capture": -583791,
+        "choose": 1756249,
+        "compute": 31039,
+        "read": 8668543,
+        "revoke": 947082,
+        "schedule": 4293,
+        "start": -2698623,
+        "validate": 375252
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-022",
+      "rule": "count"
+    },
+    {
+      "case": "case-023",
+      "delta_ns": {
+        "attempt": -855207,
+        "capture": -11026417,
+        "choose": 101000,
+        "compute": -11666,
+        "read": -12510958,
+        "revoke": -53500,
+        "schedule": -1042,
+        "start": -2996626,
+        "validate": 79749
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-043",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-069",
+      "delta_ns": {
+        "attempt": 7798958,
+        "capture": 37244416,
+        "choose": 2397874,
+        "compute": 17458,
+        "read": 38381750,
+        "revoke": -31250,
+        "schedule": 3791,
+        "start": 16387877,
+        "validate": 107750
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-043",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-024",
+      "delta_ns": {
+        "attempt": -9721458,
+        "capture": -11221458,
+        "choose": -833,
+        "compute": -26753,
+        "read": -22827957,
+        "revoke": 309250,
+        "schedule": -2875,
+        "start": -3948749,
+        "validate": -1351501
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-076",
+      "rule": "guard"
+    },
+    {
+      "case": "case-050",
+      "delta_ns": {
+        "attempt": 7136458,
+        "capture": 10482081,
+        "choose": 15709,
+        "compute": -9626,
+        "read": 24208043,
+        "revoke": 4036167,
+        "schedule": 11333,
+        "start": 18423668,
+        "validate": -810917
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-076",
+      "rule": "guard"
+    },
+    {
+      "case": "case-077",
+      "delta_ns": {
+        "attempt": 5514164,
+        "capture": -1031625,
+        "choose": 542,
+        "compute": 27584,
+        "read": 27851958,
+        "revoke": 273084,
+        "schedule": 2500,
+        "start": 300458,
+        "validate": 307627
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-025",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-026",
+      "delta_ns": {
+        "attempt": 238417,
+        "capture": -17458957,
+        "choose": -499,
+        "compute": -35834,
+        "read": -8954126,
+        "revoke": -2506834,
+        "schedule": -4500,
+        "start": -12333000,
+        "validate": -423000
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-052",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-072",
+      "delta_ns": {
+        "attempt": 9583083,
+        "capture": 7120666,
+        "choose": 42,
+        "compute": -12416,
+        "read": 28609832,
+        "revoke": 3095208,
+        "schedule": 292,
+        "start": -13869999,
+        "validate": 1683792
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-052",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-027",
+      "delta_ns": {
+        "attempt": -1691540,
+        "capture": -8436126,
+        "choose": -1481208,
+        "compute": -22376,
+        "read": -2450290,
+        "revoke": 61833,
+        "schedule": -1417,
+        "start": -7817958,
+        "validate": -129751
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-073",
+      "rule": "count"
+    },
+    {
+      "case": "case-053",
+      "delta_ns": {
+        "attempt": -1920332,
+        "capture": 4478166,
+        "choose": 1814833,
+        "compute": 2542,
+        "read": 22302002,
+        "revoke": 6023792,
+        "schedule": 541,
+        "start": -1979335,
+        "validate": -163417
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-073",
+      "rule": "count"
+    },
+    {
+      "case": "case-028",
+      "delta_ns": {
+        "attempt": -10770000,
+        "capture": 15497751,
+        "choose": -1785583,
+        "compute": 2832,
+        "read": 19342709,
+        "revoke": -1464709,
+        "schedule": 5000,
+        "start": 21694542,
+        "validate": -3104875
+      },
+      "group": "single",
+      "largest": "start",
+      "reference": "case-048",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-074",
+      "delta_ns": {
+        "attempt": -8397039,
+        "capture": 2382627,
+        "choose": -1545166,
+        "compute": -28378,
+        "read": -7472999,
+        "revoke": -1486542,
+        "schedule": -208,
+        "start": -1576334,
+        "validate": -3055753
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-048",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-029",
+      "delta_ns": {
+        "attempt": -8281959,
+        "capture": -13924585,
+        "choose": 4875,
+        "compute": -7124,
+        "read": -25895168,
+        "revoke": 297625,
+        "schedule": 209,
+        "start": -8304290,
+        "validate": -1419875
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-075",
+      "rule": "seven"
+    },
+    {
+      "case": "case-049",
+      "delta_ns": {
+        "attempt": 19559584,
+        "capture": 10467876,
+        "choose": -3709,
+        "compute": -1042,
+        "read": -4335502,
+        "revoke": 4699916,
+        "schedule": 126,
+        "start": -1039081,
+        "validate": -874168
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-075",
+      "rule": "seven"
+    },
+    {
+      "case": "case-177",
+      "delta_ns": {
+        "attempt": 30170171,
+        "capture": 9229585,
+        "choose": 212626,
+        "compute": 21306499,
+        "read": 61916,
+        "revoke": 4186875,
+        "schedule": -5542,
+        "start": -1952333,
+        "validate": 228454
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-120",
+      "rule": "count"
+    },
+    {
+      "case": "case-178",
+      "delta_ns": {
+        "attempt": 680627,
+        "capture": 25790707,
+        "choose": 1187958,
+        "compute": 10579416,
+        "read": 25698959,
+        "revoke": 162084,
+        "schedule": 3416,
+        "start": -1422333,
+        "validate": -2013084
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-121",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-198",
+      "delta_ns": {
+        "attempt": 2236710,
+        "capture": -10814626,
+        "choose": -457584,
+        "compute": 11894709,
+        "read": -17833208,
+        "revoke": -6751250,
+        "schedule": -4083,
+        "start": -13412960,
+        "validate": -3120000
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-121",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-122",
+      "delta_ns": {
+        "attempt": 15377210,
+        "capture": 3451000,
+        "choose": 28708,
+        "compute": 9508711,
+        "read": 5950915,
+        "revoke": -2754625,
+        "schedule": 9458,
+        "start": 537375,
+        "validate": 23309498
+      },
+      "group": "single",
+      "largest": "validate",
+      "reference": "case-199",
+      "rule": "seven"
+    },
+    {
+      "case": "case-200",
+      "delta_ns": {
+        "attempt": 7869251,
+        "capture": 17794545,
+        "choose": -53500,
+        "compute": 8741498,
+        "read": 5519334,
+        "revoke": -3499375,
+        "schedule": 5125,
+        "start": 8884332,
+        "validate": 18157623
+      },
+      "group": "single",
+      "largest": "validate",
+      "reference": "case-123",
+      "rule": "guard"
+    },
+    {
+      "case": "case-124",
+      "delta_ns": {
+        "attempt": 25273792,
+        "capture": 51341125,
+        "choose": 1042,
+        "compute": -541171,
+        "read": 61899252,
+        "revoke": 3253791,
+        "schedule": -11374,
+        "start": 30265752,
+        "validate": -2658834
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-175",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-201",
+      "delta_ns": {
+        "attempt": 4902125,
+        "capture": -24381126,
+        "choose": 334,
+        "compute": -5409544,
+        "read": -17740707,
+        "revoke": -2316626,
+        "schedule": -15166,
+        "start": 7826669,
+        "validate": -3055875
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-175",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-125",
+      "delta_ns": {
+        "attempt": 8931084,
+        "capture": 15773875,
+        "choose": 917,
+        "compute": 408168,
+        "read": 29125001,
+        "revoke": -170959,
+        "schedule": -125,
+        "start": 3557457,
+        "validate": 1416916
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-176",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-126",
+      "delta_ns": {
+        "attempt": -21466334,
+        "capture": -26590207,
+        "choose": 1174876,
+        "compute": -10939335,
+        "read": -46290084,
+        "revoke": -1428249,
+        "schedule": -6000,
+        "start": -3696667,
+        "validate": -1371541
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-209",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-152",
+      "delta_ns": {
+        "attempt": -14928543,
+        "capture": 29162543,
+        "choose": 3163334,
+        "compute": -2362333,
+        "read": 238266790,
+        "revoke": 342375,
+        "schedule": 2833,
+        "start": 12206918,
+        "validate": 2633917
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-209",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-127",
+      "delta_ns": {
+        "attempt": -14804332,
+        "capture": 3003793,
+        "choose": -43251,
+        "compute": 42403792,
+        "read": 37918331,
+        "revoke": 1770042,
+        "schedule": -142167,
+        "start": -5037417,
+        "validate": -3568000
+      },
+      "group": "single",
+      "largest": "compute",
+      "reference": "case-153",
+      "rule": "seven"
+    },
+    {
+      "case": "case-128",
+      "delta_ns": {
+        "attempt": -79208,
+        "capture": 822166,
+        "choose": 12292,
+        "compute": 9352832,
+        "read": 35247542,
+        "revoke": 1843042,
+        "schedule": 542,
+        "start": 17815876,
+        "validate": 2221333
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-154",
+      "rule": "guard"
+    },
+    {
+      "case": "case-205",
+      "delta_ns": {
+        "attempt": -6361666,
+        "capture": -20452419,
+        "choose": -11833,
+        "compute": 1900374,
+        "read": -4420832,
+        "revoke": -1424500,
+        "schedule": 584,
+        "start": -1912208,
+        "validate": -950375
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-154",
+      "rule": "guard"
+    },
+    {
+      "case": "case-155",
+      "delta_ns": {
+        "attempt": -4241835,
+        "capture": 2569748,
+        "choose": -250,
+        "compute": 4930624,
+        "read": 20046333,
+        "revoke": 5306375,
+        "schedule": 1709,
+        "start": 14006629,
+        "validate": 1237418
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-129",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-150",
+      "delta_ns": {
+        "attempt": -36452999,
+        "capture": -9021248,
+        "choose": -42,
+        "compute": -17039501,
+        "read": -9516959,
+        "revoke": -261916,
+        "schedule": -1042,
+        "start": -7968999,
+        "validate": -6674418
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-207",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-151",
+      "delta_ns": {
+        "attempt": 8999210,
+        "capture": 8542377,
+        "choose": -1816458,
+        "compute": -4981794,
+        "read": 19258793,
+        "revoke": 658917,
+        "schedule": 1292,
+        "start": 8064957,
+        "validate": 2790956
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-131",
+      "rule": "count"
+    },
+    {
+      "case": "case-208",
+      "delta_ns": {
+        "attempt": -8138621,
+        "capture": -4679207,
+        "choose": -826209,
+        "compute": -13974584,
+        "read": -10746876,
+        "revoke": -953083,
+        "schedule": -1333,
+        "start": 2464500,
+        "validate": -3656962
+      },
+      "group": "single",
+      "largest": "compute",
+      "reference": "case-131",
+      "rule": "count"
+    },
+    {
+      "case": "case-132",
+      "delta_ns": {
+        "attempt": 17551041,
+        "capture": 40175832,
+        "choose": 29792,
+        "compute": 3240165,
+        "read": 59934002,
+        "revoke": 7464417,
+        "schedule": 6958,
+        "start": 24244667,
+        "validate": 3025876
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-158",
+      "rule": "seven"
+    },
+    {
+      "case": "case-133",
+      "delta_ns": {
+        "attempt": -17139000,
+        "capture": 14556834,
+        "choose": -72500,
+        "compute": 18248,
+        "read": 123128919,
+        "revoke": -2235792,
+        "schedule": 3541,
+        "start": 17393458,
+        "validate": -610499
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-185",
+      "rule": "guard"
+    },
+    {
+      "case": "case-180",
+      "delta_ns": {
+        "attempt": 19308917,
+        "capture": 18898837,
+        "choose": 0,
+        "compute": 17415413,
+        "read": 51567585,
+        "revoke": 476791,
+        "schedule": 3418,
+        "start": -14728293,
+        "validate": 4960874
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-160",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-161",
+      "delta_ns": {
+        "attempt": 60237877,
+        "capture": -4084124,
+        "choose": -1583,
+        "compute": 16582,
+        "read": 8014542,
+        "revoke": 3892625,
+        "schedule": 4208,
+        "start": -936749,
+        "validate": 7789831
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-135",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-181",
+      "delta_ns": {
+        "attempt": -12381332,
+        "capture": -20349668,
+        "choose": -1542,
+        "compute": -43873,
+        "read": -29989542,
+        "revoke": -2426583,
+        "schedule": 1374,
+        "start": -14769750,
+        "validate": -5104584
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-135",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-136",
+      "delta_ns": {
+        "attempt": 5054835,
+        "capture": 13419458,
+        "choose": 18523874,
+        "compute": 6161124,
+        "read": -7260583,
+        "revoke": 1657291,
+        "schedule": 2334,
+        "start": 12710585,
+        "validate": 542248
+      },
+      "group": "single",
+      "largest": "choose",
+      "reference": "case-182",
+      "rule": "count"
+    },
+    {
+      "case": "case-156",
+      "delta_ns": {
+        "attempt": -8484125,
+        "capture": -17534210,
+        "choose": -1934834,
+        "compute": 6307249,
+        "read": -29765373,
+        "revoke": 3108417,
+        "schedule": 333,
+        "start": -10597875,
+        "validate": -73000
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-182",
+      "rule": "count"
+    },
+    {
+      "case": "case-157",
+      "delta_ns": {
+        "attempt": -6394374,
+        "capture": -23590168,
+        "choose": -4338125,
+        "compute": -2676000,
+        "read": -39753247,
+        "revoke": 38250,
+        "schedule": -2542,
+        "start": -849335,
+        "validate": -203793
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-137",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-139",
+      "delta_ns": {
+        "attempt": 47058042,
+        "capture": 45481082,
+        "choose": -333,
+        "compute": -583248,
+        "read": 35372458,
+        "revoke": 6679500,
+        "schedule": 2792,
+        "start": 3863333,
+        "validate": 3768458
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-165",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-140",
+      "delta_ns": {
+        "attempt": 2826292,
+        "capture": 137349541,
+        "choose": 583,
+        "compute": 97918,
+        "read": 86811416,
+        "revoke": 9213292,
+        "schedule": 708,
+        "start": 19663374,
+        "validate": 2965959
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-186",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-141",
+      "delta_ns": {
+        "attempt": -2875919,
+        "capture": -30617751,
+        "choose": -10128667,
+        "compute": 3469292,
+        "read": -15626168,
+        "revoke": 443667,
+        "schedule": -458,
+        "start": -8229998,
+        "validate": 1477585
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-187",
+      "rule": "count"
+    },
+    {
+      "case": "case-167",
+      "delta_ns": {
+        "attempt": 8525081,
+        "capture": -9998251,
+        "choose": -8396125,
+        "compute": 4855917,
+        "read": 25911543,
+        "revoke": 365166,
+        "schedule": 875,
+        "start": 9453958,
+        "validate": 331086
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-187",
+      "rule": "count"
+    },
+    {
+      "case": "case-188",
+      "delta_ns": {
+        "attempt": -12711165,
+        "capture": 368706,
+        "choose": -5013208,
+        "compute": -5659876,
+        "read": -13293457,
+        "revoke": -22666,
+        "schedule": -2750,
+        "start": -9970415,
+        "validate": -2909794
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-162",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-163",
+      "delta_ns": {
+        "attempt": -27661541,
+        "capture": 4974709,
+        "choose": 12500,
+        "compute": 872833,
+        "read": 73025210,
+        "revoke": -2068167,
+        "schedule": -500,
+        "start": 6229083,
+        "validate": 1189790
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-143",
+      "rule": "seven"
+    },
+    {
+      "case": "case-189",
+      "delta_ns": {
+        "attempt": -24008584,
+        "capture": -11909665,
+        "choose": 3333,
+        "compute": 9790624,
+        "read": -6693290,
+        "revoke": -3782918,
+        "schedule": 2501,
+        "start": -5212958,
+        "validate": 828499
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-143",
+      "rule": "seven"
+    },
+    {
+      "case": "case-144",
+      "delta_ns": {
+        "attempt": -2898457,
+        "capture": 29963083,
+        "choose": 792,
+        "compute": 8510086,
+        "read": 61914208,
+        "schedule": 2958,
+        "start": 21245957,
+        "validate": -3033585
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-170",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-196",
+      "delta_ns": {
+        "attempt": 6629376,
+        "capture": -13788834,
+        "choose": 0,
+        "compute": -957582,
+        "read": -17409458,
+        "schedule": -2418,
+        "start": 2666500,
+        "validate": -4433834
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-170",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-197",
+      "delta_ns": {
+        "attempt": -13156834,
+        "capture": -19416166,
+        "choose": -7833,
+        "compute": -28000,
+        "read": -13916419,
+        "schedule": -23792,
+        "start": 16902168,
+        "validate": 3087876
+      },
+      "group": "unchanged",
+      "largest": "capture",
+      "reference": "case-171",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-146",
+      "delta_ns": {
+        "attempt": -2704418,
+        "capture": -20240876,
+        "choose": 1985084,
+        "compute": -4701331,
+        "read": -15654085,
+        "schedule": -1333,
+        "start": -2302875,
+        "validate": 1074876
+      },
+      "group": "unchanged",
+      "largest": "capture",
+      "reference": "case-172",
+      "rule": "count"
+    },
+    {
+      "case": "case-147",
+      "delta_ns": {
+        "attempt": 857876,
+        "capture": 26673001,
+        "choose": 140791,
+        "compute": -2668250,
+        "read": 41571791,
+        "schedule": 4709,
+        "start": 17214500,
+        "validate": 507540
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-193",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-168",
+      "delta_ns": {
+        "attempt": -9354832,
+        "capture": -15827625,
+        "choose": -12875,
+        "compute": -1084833,
+        "read": -29128334,
+        "schedule": 958,
+        "start": -6279333,
+        "validate": -831751
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-194",
+      "rule": "seven"
+    },
+    {
+      "case": "case-149",
+      "delta_ns": {
+        "attempt": 10409584,
+        "capture": 26051459,
+        "choose": 178791,
+        "compute": 45248,
+        "read": 30135126,
+        "schedule": 1375,
+        "start": 9475834,
+        "validate": -895250
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-195",
+      "rule": "guard"
+    },
+    {
+      "case": "case-323",
+      "delta_ns": {
+        "attempt": 1868959,
+        "capture": 26911961,
+        "choose": -33249,
+        "compute": 788122,
+        "read": 18897460,
+        "revoke": -331834,
+        "schedule": 3000,
+        "start": 3181832,
+        "validate": -95626
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-240",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-294",
+      "delta_ns": {
+        "attempt": -1371124,
+        "capture": 5803875,
+        "choose": 41,
+        "compute": -849666,
+        "read": 19023295,
+        "revoke": -205500,
+        "schedule": -2791,
+        "start": 7447663,
+        "validate": -440585
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-320",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-248",
+      "delta_ns": {
+        "attempt": 5349041,
+        "capture": 9354585,
+        "choose": 124,
+        "compute": 2646957,
+        "read": 9515874,
+        "revoke": 936250,
+        "schedule": 7626,
+        "start": 2559459,
+        "validate": 1215125
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-325",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-249",
+      "delta_ns": {
+        "attempt": 5257248,
+        "capture": 10051668,
+        "choose": 667,
+        "compute": 39166,
+        "read": 11309208,
+        "revoke": 385833,
+        "schedule": -7625,
+        "start": 3164916,
+        "validate": 919960
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-326",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-252",
+      "delta_ns": {
+        "attempt": 133793,
+        "capture": 527250,
+        "choose": 12000,
+        "compute": 15250,
+        "read": 12701126,
+        "revoke": 31500,
+        "schedule": 2042,
+        "start": 2727749,
+        "validate": 232498
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-278",
+      "rule": "guard"
+    },
+    {
+      "case": "case-253",
+      "delta_ns": {
+        "attempt": 34451749,
+        "capture": 6488999,
+        "choose": -125,
+        "compute": 219753,
+        "read": 13287290,
+        "revoke": 107417,
+        "schedule": 2000,
+        "start": 4046458,
+        "validate": 431043
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-279",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-281",
+      "delta_ns": {
+        "attempt": 3094002,
+        "capture": 8802873,
+        "choose": 384250,
+        "compute": 233418,
+        "read": 6987123,
+        "revoke": 255167,
+        "schedule": 2125,
+        "start": 4884544,
+        "validate": 887040
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-255",
+      "rule": "count"
+    },
+    {
+      "case": "case-285",
+      "delta_ns": {
+        "attempt": 217167,
+        "capture": 18803749,
+        "choose": 667,
+        "compute": 22917,
+        "read": 27714417,
+        "schedule": -5083,
+        "start": 7129416,
+        "validate": 443583
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-311",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-264",
+      "delta_ns": {
+        "attempt": 903293,
+        "capture": 10160959,
+        "choose": 125,
+        "compute": 277919,
+        "read": 36709788,
+        "revoke": 288583,
+        "schedule": 4542,
+        "start": 5355542,
+        "validate": 123249
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-316",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-293",
+      "delta_ns": {
+        "attempt": -8061918,
+        "capture": -16115080,
+        "choose": -12124,
+        "compute": -2706586,
+        "read": -17960042,
+        "revoke": 117000,
+        "schedule": -7917,
+        "start": -3602334,
+        "validate": -1639957
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-267",
+      "rule": "seven"
+    },
+    {
+      "case": "case-313",
+      "delta_ns": {
+        "attempt": -2453959,
+        "capture": -6287414,
+        "choose": -11458,
+        "compute": -2960251,
+        "read": 18884874,
+        "revoke": 1784917,
+        "schedule": -6584,
+        "start": 14116207,
+        "validate": -1855124
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-267",
+      "rule": "seven"
+    },
+    {
+      "case": "case-269",
+      "delta_ns": {
+        "attempt": 2500041,
+        "capture": 6199502,
+        "choose": 875,
+        "compute": 2186124,
+        "read": 15584164,
+        "revoke": 111958,
+        "schedule": 2917,
+        "start": 2279169,
+        "validate": 709874
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-315",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-360",
+      "delta_ns": {
+        "attempt": -14631209,
+        "capture": -18598711,
+        "choose": -154501,
+        "compute": -3259664,
+        "read": -27208793,
+        "revoke": -870958,
+        "schedule": -2750,
+        "start": -8562957,
+        "validate": -2308374
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-443",
+      "rule": "seven"
+    },
+    {
+      "case": "case-417",
+      "delta_ns": {
+        "attempt": 4214667,
+        "capture": 8973957,
+        "choose": -59875,
+        "compute": -271334,
+        "read": 12628210,
+        "revoke": 372792,
+        "schedule": 7166,
+        "start": 3866667,
+        "validate": 1987959
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-443",
+      "rule": "seven"
+    },
+    {
+      "case": "case-361",
+      "delta_ns": {
+        "attempt": -13472584,
+        "capture": -16295667,
+        "choose": -440417,
+        "compute": -125749,
+        "read": -26435251,
+        "revoke": -1245792,
+        "schedule": -6208,
+        "start": -8022458,
+        "validate": -2209666
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-438",
+      "rule": "guard"
+    },
+    {
+      "case": "case-362",
+      "delta_ns": {
+        "attempt": -13198665,
+        "capture": -17099375,
+        "choose": -1417,
+        "compute": -2631958,
+        "read": -25617877,
+        "revoke": -1658125,
+        "schedule": -10667,
+        "start": -6185373,
+        "validate": -3744876
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-439",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-419",
+      "delta_ns": {
+        "attempt": 4502458,
+        "capture": 8662375,
+        "choose": 541,
+        "compute": -520208,
+        "read": 10296415,
+        "revoke": 7583,
+        "schedule": 2458,
+        "start": 3512461,
+        "validate": -156124
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-439",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-363",
+      "delta_ns": {
+        "attempt": -12576752,
+        "capture": -15605583,
+        "choose": -2333,
+        "compute": -97375,
+        "read": -18922916,
+        "revoke": -995584,
+        "schedule": -6916,
+        "start": -5919918,
+        "validate": -2280249
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-414",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-440",
+      "delta_ns": {
+        "attempt": -352458,
+        "capture": 21968751,
+        "choose": 292,
+        "compute": 2126,
+        "read": 21366251,
+        "revoke": 2731249,
+        "schedule": 2084,
+        "start": 6899956,
+        "validate": 153499
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-414",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-364",
+      "delta_ns": {
+        "attempt": -12385918,
+        "capture": -17513251,
+        "choose": -6997750,
+        "compute": -3599251,
+        "read": -29882665,
+        "revoke": -900083,
+        "schedule": -12542,
+        "start": -7827666,
+        "validate": -2532790
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-441",
+      "rule": "count"
+    },
+    {
+      "case": "case-415",
+      "delta_ns": {
+        "attempt": 4711334,
+        "capture": 65834207,
+        "choose": -5864750,
+        "compute": 1237540,
+        "read": 99447921,
+        "revoke": 477791,
+        "schedule": 25375,
+        "start": 5915457,
+        "validate": 2453375
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-441",
+      "rule": "count"
+    },
+    {
+      "case": "case-365",
+      "delta_ns": {
+        "attempt": -16956750,
+        "capture": -29704458,
+        "choose": -1931918,
+        "compute": -4879708,
+        "read": -37973458,
+        "revoke": -2169542,
+        "schedule": -13416,
+        "start": -12252292,
+        "validate": -3929918
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-416",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-442",
+      "delta_ns": {
+        "attempt": -1189294,
+        "capture": 37563167,
+        "choose": 1979083,
+        "compute": 5324876,
+        "read": 22632417,
+        "revoke": -638084,
+        "schedule": 19126,
+        "start": 8459999,
+        "validate": -277749
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-416",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-366",
+      "delta_ns": {
+        "attempt": -1233666,
+        "capture": -6784625,
+        "choose": 11000,
+        "compute": -40290,
+        "read": -7364374,
+        "revoke": 354958,
+        "schedule": -2250,
+        "start": -2271460,
+        "validate": -592668
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-392",
+      "rule": "guard"
+    },
+    {
+      "case": "case-449",
+      "delta_ns": {
+        "attempt": 10818958,
+        "capture": 19023333,
+        "choose": 301208,
+        "compute": 64751,
+        "read": 26453751,
+        "revoke": 588750,
+        "schedule": 1417,
+        "start": 9204791,
+        "validate": 2506291
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-392",
+      "rule": "guard"
+    },
+    {
+      "case": "case-367",
+      "delta_ns": {
+        "attempt": 669125,
+        "capture": -5745375,
+        "choose": -709,
+        "compute": -1309501,
+        "read": -8367875,
+        "revoke": -787458,
+        "schedule": -3125,
+        "start": -2179875,
+        "validate": 34834
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-393",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-444",
+      "delta_ns": {
+        "attempt": 13181002,
+        "capture": 22209418,
+        "choose": 417,
+        "compute": 2491208,
+        "read": 32021792,
+        "revoke": 603250,
+        "schedule": 10333,
+        "start": 10009081,
+        "validate": 3125958
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-393",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-394",
+      "delta_ns": {
+        "attempt": -3695291,
+        "capture": -22396541,
+        "choose": -125,
+        "compute": -3791,
+        "read": -15889207,
+        "revoke": -1894876,
+        "schedule": -10499,
+        "start": -10564669,
+        "validate": -1159959
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-368",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-395",
+      "delta_ns": {
+        "attempt": -1240001,
+        "capture": -14115210,
+        "choose": 138709,
+        "compute": 274296,
+        "read": -16858378,
+        "revoke": -688333,
+        "schedule": -10583,
+        "start": -7899459,
+        "validate": 66834
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-369",
+      "rule": "count"
+    },
+    {
+      "case": "case-446",
+      "delta_ns": {
+        "attempt": 9975457,
+        "capture": 13560958,
+        "choose": 6062042,
+        "compute": 8896085,
+        "read": 17419792,
+        "revoke": 491417,
+        "schedule": 292,
+        "start": 4522081,
+        "validate": 2963292
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-369",
+      "rule": "count"
+    },
+    {
+      "case": "case-447",
+      "delta_ns": {
+        "attempt": 11356957,
+        "capture": 17186460,
+        "choose": 2118791,
+        "compute": 4256706,
+        "read": 29851044,
+        "revoke": 1716708,
+        "schedule": 3708,
+        "start": 12679791,
+        "validate": 2482752
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-370",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-448",
+      "delta_ns": {
+        "attempt": 9324167,
+        "capture": 21826999,
+        "choose": 21917,
+        "compute": 7085918,
+        "read": 28479832,
+        "revoke": 1201792,
+        "schedule": 15791,
+        "start": 7690875,
+        "validate": 1686334
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-391",
+      "rule": "seven"
+    },
+    {
+      "case": "case-424",
+      "delta_ns": {
+        "attempt": 13306623,
+        "capture": 18819125,
+        "choose": 583,
+        "compute": 2402665,
+        "read": 27152250,
+        "schedule": 3959,
+        "start": 9738502,
+        "validate": 2263918
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-398",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-373",
+      "delta_ns": {
+        "attempt": -10073167,
+        "capture": -11515961,
+        "choose": 208,
+        "compute": -124415,
+        "read": -32142417,
+        "schedule": -2042,
+        "start": -5095457,
+        "validate": -2740582
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-399",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-374",
+      "delta_ns": {
+        "attempt": -1637042,
+        "capture": -6971249,
+        "choose": -150042,
+        "compute": -354876,
+        "read": -8292000,
+        "schedule": -4958,
+        "start": -3271166,
+        "validate": -834292
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-400",
+      "rule": "count"
+    },
+    {
+      "case": "case-420",
+      "delta_ns": {
+        "attempt": 10711666,
+        "capture": 19925626,
+        "choose": 1737333,
+        "compute": 3312334,
+        "read": 23946292,
+        "schedule": 16917,
+        "start": 13346832,
+        "validate": 3193958
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-400",
+      "rule": "count"
+    },
+    {
+      "case": "case-421",
+      "delta_ns": {
+        "attempt": 17039373,
+        "capture": 31889209,
+        "choose": 1971875,
+        "compute": 3152916,
+        "read": 43055998,
+        "schedule": 17666,
+        "start": 13261669,
+        "validate": 4782836
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-401",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-376",
+      "delta_ns": {
+        "attempt": -1908666,
+        "capture": -4945710,
+        "choose": -4626,
+        "compute": -612290,
+        "read": -5883418,
+        "schedule": -3459,
+        "start": -2199165,
+        "validate": -816125
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-396",
+      "rule": "seven"
+    },
+    {
+      "case": "case-422",
+      "delta_ns": {
+        "attempt": 18759540,
+        "capture": 33791957,
+        "choose": 23832,
+        "compute": 5819792,
+        "read": 104451249,
+        "schedule": 13583,
+        "start": 14631169,
+        "validate": 3824503
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-396",
+      "rule": "seven"
+    },
+    {
+      "case": "case-377",
+      "delta_ns": {
+        "attempt": -1793666,
+        "capture": -4079208,
+        "choose": -27458,
+        "compute": -32667,
+        "read": -8289835,
+        "schedule": -5291,
+        "start": -2658083,
+        "validate": -406126
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-397",
+      "rule": "guard"
+    },
+    {
+      "case": "case-423",
+      "delta_ns": {
+        "attempt": 12347583,
+        "capture": 20707209,
+        "choose": 65292,
+        "compute": 105792,
+        "read": 30170332,
+        "schedule": 4084,
+        "start": 9319833,
+        "validate": 3926083
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-397",
+      "rule": "guard"
+    },
+    {
+      "case": "case-378",
+      "delta_ns": {
+        "attempt": -23150750,
+        "capture": -34539044,
+        "choose": -1333,
+        "compute": -16480750,
+        "read": -48422833,
+        "revoke": -1539750,
+        "schedule": -5208,
+        "start": -15654042,
+        "validate": -7593540
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-430",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-404",
+      "delta_ns": {
+        "attempt": -14520749,
+        "capture": 28082332,
+        "choose": -1875,
+        "compute": -15204959,
+        "read": 124517917,
+        "revoke": -2000000,
+        "schedule": -9874,
+        "start": 4077126,
+        "validate": -7108752
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-430",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-379",
+      "delta_ns": {
+        "attempt": -14378207,
+        "capture": -27973875,
+        "choose": -5350709,
+        "compute": -27625709,
+        "read": -40818041,
+        "revoke": -1221751,
+        "schedule": -12875,
+        "start": -11637123,
+        "validate": -6126877
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-431",
+      "rule": "count"
+    },
+    {
+      "case": "case-405",
+      "delta_ns": {
+        "attempt": -1481415,
+        "capture": 409304624,
+        "choose": -5303209,
+        "compute": -8179707,
+        "read": 1424707,
+        "revoke": -1434167,
+        "schedule": -14792,
+        "start": -8406374,
+        "validate": -4686501
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-431",
+      "rule": "count"
+    },
+    {
+      "case": "case-380",
+      "delta_ns": {
+        "attempt": -13663625,
+        "capture": -30437703,
+        "choose": -7530042,
+        "compute": -19302459,
+        "read": -45721627,
+        "revoke": -762709,
+        "schedule": -9125,
+        "start": -12392501,
+        "validate": -5181668
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-426",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-406",
+      "delta_ns": {
+        "attempt": 17820083,
+        "capture": 344939419,
+        "choose": -1285292,
+        "compute": 30640708,
+        "read": 622983834,
+        "revoke": 29328791,
+        "schedule": 6042,
+        "start": 191008166,
+        "validate": 1522707
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-426",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-381",
+      "delta_ns": {
+        "attempt": -15257749,
+        "capture": -29434124,
+        "choose": -131334,
+        "compute": -16983334,
+        "read": -49324585,
+        "revoke": -1786626,
+        "schedule": -13541,
+        "start": -14419123,
+        "validate": -6271709
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-427",
+      "rule": "seven"
+    },
+    {
+      "case": "case-407",
+      "delta_ns": {
+        "attempt": 3235208,
+        "capture": 8068791,
+        "choose": 20083,
+        "compute": 31966791,
+        "read": 4993585,
+        "revoke": -184959,
+        "schedule": 5334,
+        "start": 2799917,
+        "validate": -494917
+      },
+      "group": "single",
+      "largest": "compute",
+      "reference": "case-427",
+      "rule": "seven"
+    },
+    {
+      "case": "case-428",
+      "delta_ns": {
+        "attempt": 16604085,
+        "capture": 31009791,
+        "choose": 452042,
+        "compute": 14465500,
+        "read": 44306457,
+        "revoke": 1683958,
+        "schedule": 24459,
+        "start": 14113127,
+        "validate": 5524832
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-382",
+      "rule": "guard"
+    },
+    {
+      "case": "case-383",
+      "delta_ns": {
+        "attempt": -14239459,
+        "capture": -25536331,
+        "choose": -584,
+        "compute": -18722002,
+        "read": -39448166,
+        "revoke": -1275792,
+        "schedule": -15542,
+        "start": -12139999,
+        "validate": -4209875
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-429",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-403",
+      "delta_ns": {
+        "attempt": 112480084,
+        "capture": 112567420,
+        "choose": -1125,
+        "compute": -18388963,
+        "read": 103336960,
+        "revoke": -1032167,
+        "schedule": -10291,
+        "start": 15861502,
+        "validate": -3107044
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-429",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-384",
+      "delta_ns": {
+        "attempt": -7325790,
+        "capture": -14036040,
+        "choose": -5874792,
+        "compute": -4174586,
+        "read": -20169665,
+        "revoke": -1147209,
+        "schedule": -11667,
+        "start": -5638959,
+        "validate": -1950126
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-436",
+      "rule": "count"
+    },
+    {
+      "case": "case-410",
+      "delta_ns": {
+        "attempt": 20654710,
+        "capture": 17051249,
+        "choose": 1258750,
+        "compute": -1943252,
+        "read": 57898170,
+        "revoke": 1117041,
+        "schedule": -2291,
+        "start": 28962333,
+        "validate": 3154332
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-436",
+      "rule": "count"
+    },
+    {
+      "case": "case-385",
+      "delta_ns": {
+        "attempt": -11126083,
+        "capture": -19109126,
+        "choose": -2379166,
+        "compute": -20986542,
+        "read": -33101128,
+        "revoke": -1054291,
+        "schedule": -6542,
+        "start": -10825746,
+        "validate": -3105292
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-437",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-411",
+      "delta_ns": {
+        "attempt": 17552792,
+        "capture": 518966916,
+        "choose": 1399167,
+        "compute": -10245917,
+        "read": 700965832,
+        "revoke": 10063959,
+        "schedule": 13291,
+        "start": 86247920,
+        "validate": 352041
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-437",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-386",
+      "delta_ns": {
+        "attempt": -9316378,
+        "capture": -24617042,
+        "choose": -54917,
+        "compute": -18355708,
+        "read": -42369667,
+        "revoke": -1344542,
+        "schedule": -63375,
+        "start": -14275583,
+        "validate": -4277372
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-412",
+      "rule": "seven"
+    },
+    {
+      "case": "case-432",
+      "delta_ns": {
+        "attempt": 4456872,
+        "capture": 121796416,
+        "choose": -24083,
+        "compute": 3074582,
+        "read": 9012501,
+        "revoke": 1070667,
+        "schedule": -60251,
+        "start": 81732791,
+        "validate": -512662
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-412",
+      "rule": "seven"
+    },
+    {
+      "case": "case-387",
+      "delta_ns": {
+        "attempt": -16763874,
+        "capture": -36118290,
+        "choose": -32166,
+        "compute": -18183000,
+        "read": -51947833,
+        "revoke": -1778708,
+        "schedule": -20792,
+        "start": -13209587,
+        "validate": -5272959
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-413",
+      "rule": "guard"
+    },
+    {
+      "case": "case-388",
+      "delta_ns": {
+        "attempt": -17398581,
+        "capture": -41589084,
+        "choose": -1376,
+        "compute": -45337792,
+        "read": -53128915,
+        "revoke": -1688041,
+        "schedule": -19084,
+        "start": -19930960,
+        "validate": -5324375
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-408",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-389",
+      "delta_ns": {
+        "attempt": -13171126,
+        "capture": 12133542,
+        "choose": -833,
+        "compute": -11296418,
+        "read": -57405001,
+        "revoke": -1343625,
+        "schedule": -13583,
+        "start": -19083665,
+        "validate": -3856542
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-435",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-409",
+      "delta_ns": {
+        "attempt": 6744917,
+        "capture": 50096208,
+        "choose": 1208,
+        "compute": 32116750,
+        "read": 4093375,
+        "revoke": 445166,
+        "schedule": 3000,
+        "start": -1160375,
+        "validate": 1947459
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-435",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-480",
+      "delta_ns": {
+        "attempt": 43767834,
+        "capture": 461957,
+        "choose": 30375,
+        "compute": -46085,
+        "read": -20631705,
+        "revoke": 16267958,
+        "schedule": -8833,
+        "start": -864625,
+        "validate": 38877208
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-563",
+      "rule": "guard"
+    },
+    {
+      "case": "case-537",
+      "delta_ns": {
+        "attempt": -4630750,
+        "capture": -29474375,
+        "choose": 104958,
+        "compute": 5832,
+        "read": -56322082,
+        "revoke": 1649166,
+        "schedule": -9875,
+        "start": -14869166,
+        "validate": -733874
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-563",
+      "rule": "guard"
+    },
+    {
+      "case": "case-481",
+      "delta_ns": {
+        "attempt": 12656998,
+        "capture": 8901084,
+        "choose": 41,
+        "compute": 11964041,
+        "read": -895125,
+        "revoke": 983541,
+        "schedule": 3501,
+        "start": 5493668,
+        "validate": 2907334
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-538",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-482",
+      "delta_ns": {
+        "attempt": 15339249,
+        "capture": 10435999,
+        "choose": 23751,
+        "compute": -30248,
+        "read": 11766873,
+        "revoke": 251416,
+        "schedule": 583,
+        "start": 3035043,
+        "validate": 640418
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-559",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-534",
+      "delta_ns": {
+        "attempt": -5472792,
+        "capture": 43054294,
+        "choose": -2388542,
+        "compute": -6913171,
+        "read": 23339502,
+        "revoke": 656958,
+        "schedule": 8709,
+        "start": 7073001,
+        "validate": 276124
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-483",
+      "rule": "count"
+    },
+    {
+      "case": "case-560",
+      "delta_ns": {
+        "attempt": -11162749,
+        "capture": -20343874,
+        "choose": -2921584,
+        "compute": -14249085,
+        "read": -22929834,
+        "revoke": -126209,
+        "schedule": 2918,
+        "start": -8545373,
+        "validate": -828294
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-483",
+      "rule": "count"
+    },
+    {
+      "case": "case-484",
+      "delta_ns": {
+        "attempt": 1307085,
+        "capture": 10787707,
+        "choose": 840125,
+        "compute": 18729501,
+        "read": 24519835,
+        "revoke": -123417,
+        "schedule": -6958,
+        "start": 22988166,
+        "validate": 2507039
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-535",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-485",
+      "delta_ns": {
+        "attempt": 12074916,
+        "capture": 12337041,
+        "choose": 15084,
+        "compute": 1782333,
+        "read": 47421125,
+        "revoke": 1182584,
+        "schedule": 3334,
+        "start": 693958,
+        "validate": 1421542
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-536",
+      "rule": "seven"
+    },
+    {
+      "case": "case-562",
+      "delta_ns": {
+        "attempt": 517791,
+        "capture": -6068958,
+        "choose": -93792,
+        "compute": -4072500,
+        "read": -8004292,
+        "revoke": 496834,
+        "schedule": -250,
+        "start": -6033251,
+        "validate": -389208
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-536",
+      "rule": "seven"
+    },
+    {
+      "case": "case-486",
+      "delta_ns": {
+        "attempt": 4358917,
+        "capture": 16648542,
+        "choose": 1458,
+        "compute": 14105667,
+        "read": 32067457,
+        "schedule": 13541,
+        "start": 11839834,
+        "validate": 624292
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-512",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-487",
+      "delta_ns": {
+        "attempt": 2521000,
+        "capture": 10370167,
+        "choose": 208,
+        "compute": 18791,
+        "read": 12749293,
+        "schedule": -7542,
+        "start": 4373708,
+        "validate": -125709
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-513",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-490",
+      "delta_ns": {
+        "attempt": 3605874,
+        "capture": 11175375,
+        "choose": -13667,
+        "compute": 2202292,
+        "read": 7327457,
+        "schedule": -15250,
+        "start": 4214001,
+        "validate": 1051751
+      },
+      "group": "unchanged",
+      "largest": "capture",
+      "reference": "case-510",
+      "rule": "seven"
+    },
+    {
+      "case": "case-491",
+      "delta_ns": {
+        "attempt": 3219041,
+        "capture": 19281127,
+        "choose": -261624,
+        "compute": 15719541,
+        "read": 29152542,
+        "schedule": 1208,
+        "start": 4794540,
+        "validate": 1275125
+      },
+      "group": "unchanged",
+      "largest": "read",
+      "reference": "case-511",
+      "rule": "guard"
+    },
+    {
+      "case": "case-492",
+      "delta_ns": {
+        "attempt": 5626251,
+        "capture": 5522420,
+        "choose": -1708,
+        "compute": 2266791,
+        "read": 19072000,
+        "revoke": 1977166,
+        "schedule": -8666,
+        "start": 1994040,
+        "validate": 628289
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-518",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-545",
+      "delta_ns": {
+        "attempt": -6656792,
+        "capture": -17122292,
+        "choose": 2086958,
+        "compute": 2398835,
+        "read": -34993003,
+        "revoke": -353250,
+        "schedule": 50000,
+        "start": -11625207,
+        "validate": -2619208
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-493",
+      "rule": "count"
+    },
+    {
+      "case": "case-540",
+      "delta_ns": {
+        "attempt": -2197332,
+        "capture": 57358999,
+        "choose": 4084167,
+        "compute": 16010250,
+        "read": 68618666,
+        "revoke": -468750,
+        "schedule": 36000,
+        "start": 22674084,
+        "validate": 841500
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-520",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-521",
+      "delta_ns": {
+        "attempt": 1146878,
+        "capture": 38169750,
+        "choose": -144750,
+        "compute": -8866293,
+        "read": 26580667,
+        "revoke": 478667,
+        "schedule": 29667,
+        "start": 52311375,
+        "validate": 724831
+      },
+      "group": "single",
+      "largest": "start",
+      "reference": "case-541",
+      "rule": "seven"
+    },
+    {
+      "case": "case-496",
+      "delta_ns": {
+        "attempt": -2172083,
+        "capture": 32992125,
+        "choose": 238458,
+        "compute": 386832,
+        "read": 36736666,
+        "revoke": -353125,
+        "schedule": -5042,
+        "start": 742294,
+        "validate": -67584
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-542",
+      "rule": "guard"
+    },
+    {
+      "case": "case-516",
+      "delta_ns": {
+        "attempt": -6030208,
+        "capture": -7722835,
+        "choose": -14042,
+        "compute": -3092252,
+        "read": -17450248,
+        "revoke": -1016042,
+        "schedule": -8083,
+        "start": -3259916,
+        "validate": 750833
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-542",
+      "rule": "guard"
+    },
+    {
+      "case": "case-497",
+      "delta_ns": {
+        "attempt": 6801375,
+        "capture": 7466959,
+        "choose": -792,
+        "compute": -8183584,
+        "read": 13059002,
+        "revoke": 605293,
+        "schedule": -5418,
+        "start": 4352706,
+        "validate": 88083
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-517",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-524",
+      "delta_ns": {
+        "attempt": -4147461,
+        "capture": 9338458,
+        "choose": -2671208,
+        "compute": 7419667,
+        "read": 20440209,
+        "revoke": 413709,
+        "schedule": 3541,
+        "start": 2239790,
+        "validate": 2206003
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-498",
+      "rule": "count"
+    },
+    {
+      "case": "case-550",
+      "delta_ns": {
+        "attempt": -12154751,
+        "capture": -12621040,
+        "choose": -118874,
+        "compute": -7314043,
+        "read": -18603123,
+        "revoke": -485209,
+        "schedule": -8583,
+        "start": -7762669,
+        "validate": -1406624
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-498",
+      "rule": "count"
+    },
+    {
+      "case": "case-551",
+      "delta_ns": {
+        "attempt": 862918084,
+        "capture": -3901833,
+        "choose": -738666,
+        "compute": -11275917,
+        "read": -20411165,
+        "revoke": 568791,
+        "schedule": -6125,
+        "start": -3890127,
+        "validate": -803999
+      },
+      "group": "single",
+      "largest": "attempt",
+      "reference": "case-525",
+      "rule": "preserve"
+    },
+    {
+      "case": "case-500",
+      "delta_ns": {
+        "attempt": -136499,
+        "capture": 9214502,
+        "choose": 159209,
+        "compute": -14604003,
+        "read": 48822419,
+        "revoke": -237000,
+        "schedule": 5667,
+        "start": 11253540,
+        "validate": -451043
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-526",
+      "rule": "seven"
+    },
+    {
+      "case": "case-546",
+      "delta_ns": {
+        "attempt": -1650249,
+        "capture": -7793455,
+        "choose": -3541,
+        "compute": -5778211,
+        "read": -15063707,
+        "revoke": -582834,
+        "schedule": -5666,
+        "start": -4629544,
+        "validate": -638710
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-526",
+      "rule": "seven"
+    },
+    {
+      "case": "case-527",
+      "delta_ns": {
+        "attempt": 978333,
+        "capture": 10120711,
+        "choose": -446375,
+        "compute": 22530500,
+        "read": 24014544,
+        "revoke": 560666,
+        "schedule": -3875,
+        "start": 2251537,
+        "validate": 902917
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-501",
+      "rule": "guard"
+    },
+    {
+      "case": "case-522",
+      "delta_ns": {
+        "attempt": -2629460,
+        "capture": 82824210,
+        "choose": 0,
+        "compute": 2544417,
+        "read": 14619540,
+        "revoke": -36501,
+        "schedule": 7292,
+        "start": 3857793,
+        "validate": -171708
+      },
+      "group": "single",
+      "largest": "capture",
+      "reference": "case-502",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-548",
+      "delta_ns": {
+        "attempt": -1958210,
+        "capture": -12951913,
+        "choose": -791,
+        "compute": -1939876,
+        "read": -18654959,
+        "revoke": -820125,
+        "schedule": 4833,
+        "start": -6105294,
+        "validate": -896957
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-502",
+      "rule": "fixed"
+    },
+    {
+      "case": "case-505",
+      "delta_ns": {
+        "attempt": 14317333,
+        "capture": 10426747,
+        "choose": -177750,
+        "compute": 652794,
+        "read": 21561583,
+        "revoke": 1645125,
+        "schedule": -5501,
+        "start": 2102376,
+        "validate": 3035460
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-531",
+      "rule": "seven"
+    },
+    {
+      "case": "case-557",
+      "delta_ns": {
+        "attempt": 1652876,
+        "capture": -11094544,
+        "choose": -791,
+        "compute": -5089751,
+        "read": -14395790,
+        "revoke": 438417,
+        "schedule": -13584,
+        "start": -2926416,
+        "validate": -88583
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-531",
+      "rule": "seven"
+    },
+    {
+      "case": "case-528",
+      "delta_ns": {
+        "attempt": 3815917,
+        "capture": 4945415,
+        "choose": -541,
+        "compute": 34208,
+        "read": 18920126,
+        "revoke": 1091834,
+        "schedule": -5458,
+        "start": 1622958,
+        "validate": -144293
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-554",
+      "rule": "reactive"
+    },
+    {
+      "case": "case-529",
+      "delta_ns": {
+        "attempt": 4576252,
+        "capture": 7191668,
+        "choose": 12167,
+        "compute": 8241833,
+        "read": 11672832,
+        "revoke": 147041,
+        "schedule": -8458,
+        "start": 1788627,
+        "validate": 893372
+      },
+      "group": "single",
+      "largest": "read",
+      "reference": "case-555",
+      "rule": "count"
+    }
+  ],
+  "p90_ppm": 252336,
+  "repeatable": false,
+  "resources": {
+    "cpu_delta_usec": 42068327,
+    "cpu_stat_delta": {
+      "burst_usec": 0,
+      "nice_usec": 0,
+      "nr_bursts": 0,
+      "nr_periods": 2565,
+      "nr_throttled": 1,
+      "system_usec": 13157703,
+      "throttled_usec": 137,
+      "usage_usec": 42068327,
+      "user_usec": 28910624
+    },
+    "cpu_total_usec": 42200181,
+    "limits": {
+      "cpu.max": "100000 100000",
+      "memory.max": 268435456,
+      "pids.max": 64
+    },
+    "memory_events_delta": {
+      "high": 0,
+      "low": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_group_kill": 0,
+      "oom_kill": 0
+    },
+    "memory_peak_bytes": 64393216,
+    "pids_peak": 6
+  },
+  "totals": {
+    "single": {
+      "count": {
+        "authorized": 360,
+        "cases": 60,
+        "gain": 33,
+        "loss": 52,
+        "timely": 256
+      },
+      "fixed": {
+        "authorized": 360,
+        "cases": 60,
+        "gain": 34,
+        "loss": 52,
+        "timely": 257
+      },
+      "guard": {
+        "authorized": 360,
+        "cases": 60,
+        "gain": 39,
+        "loss": 31,
+        "timely": 283
+      },
+      "preserve": {
+        "authorized": 360,
+        "cases": 60,
+        "gain": 29,
+        "loss": 57,
+        "timely": 247
+      },
+      "reactive": {
+        "authorized": 360,
+        "cases": 60,
+        "gain": 0,
+        "loss": 0,
+        "timely": 275
+      },
+      "seven": {
+        "authorized": 360,
+        "cases": 60,
+        "gain": 30,
+        "loss": 50,
+        "timely": 255
+      }
+    },
+    "stress": {
+      "count": {
+        "authorized": 70,
+        "cases": 25,
+        "gain": 7,
+        "loss": 8,
+        "timely": 41
+      },
+      "fixed": {
+        "authorized": 70,
+        "cases": 25,
+        "gain": 7,
+        "loss": 10,
+        "timely": 39
+      },
+      "guard": {
+        "authorized": 70,
+        "cases": 25,
+        "gain": 7,
+        "loss": 9,
+        "timely": 40
+      },
+      "preserve": {
+        "authorized": 70,
+        "cases": 25,
+        "gain": 9,
+        "loss": 4,
+        "timely": 47
+      },
+      "reactive": {
+        "authorized": 70,
+        "cases": 25,
+        "gain": 0,
+        "loss": 0,
+        "timely": 42
+      },
+      "seven": {
+        "authorized": 70,
+        "cases": 25,
+        "gain": 10,
+        "loss": 7,
+        "timely": 45
+      }
+    },
+    "unchanged": {
+      "count": {
+        "authorized": 90,
+        "cases": 15,
+        "gain": 2,
+        "loss": 10,
+        "timely": 76
+      },
+      "fixed": {
+        "authorized": 90,
+        "cases": 15,
+        "gain": 4,
+        "loss": 10,
+        "timely": 78
+      },
+      "guard": {
+        "authorized": 90,
+        "cases": 15,
+        "gain": 4,
+        "loss": 7,
+        "timely": 81
+      },
+      "preserve": {
+        "authorized": 90,
+        "cases": 15,
+        "gain": 4,
+        "loss": 4,
+        "timely": 84
+      },
+      "reactive": {
+        "authorized": 90,
+        "cases": 15,
+        "gain": 0,
+        "loss": 0,
+        "timely": 84
+      },
+      "seven": {
+        "authorized": 90,
+        "cases": 15,
+        "gain": 0,
+        "loss": 9,
+        "timely": 75
+      }
+    }
+  }
+}

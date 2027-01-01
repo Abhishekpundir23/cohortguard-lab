@@ -1,0 +1,138 @@
+{
+  "changed_p90_ppm": 263596,
+  "p90_ppm": 252336,
+  "totals": {
+    "single": {
+      "count": {
+        "authorized": 360,
+        "cases": 60,
+        "gain": 33,
+        "loss": 52,
+        "timely": 256
+      },
+      "fixed": {
+        "authorized": 360,
+        "cases": 60,
+        "gain": 34,
+        "loss": 52,
+        "timely": 257
+      },
+      "guard": {
+        "authorized": 360,
+        "cases": 60,
+        "gain": 39,
+        "loss": 31,
+        "timely": 283
+      },
+      "preserve": {
+        "authorized": 360,
+        "cases": 60,
+        "gain": 29,
+        "loss": 57,
+        "timely": 247
+      },
+      "reactive": {
+        "authorized": 360,
+        "cases": 60,
+        "gain": 0,
+        "loss": 0,
+        "timely": 275
+      },
+      "seven": {
+        "authorized": 360,
+        "cases": 60,
+        "gain": 30,
+        "loss": 50,
+        "timely": 255
+      }
+    },
+    "stress": {
+      "count": {
+        "authorized": 70,
+        "cases": 25,
+        "gain": 7,
+        "loss": 8,
+        "timely": 41
+      },
+      "fixed": {
+        "authorized": 70,
+        "cases": 25,
+        "gain": 7,
+        "loss": 10,
+        "timely": 39
+      },
+      "guard": {
+        "authorized": 70,
+        "cases": 25,
+        "gain": 7,
+        "loss": 9,
+        "timely": 40
+      },
+      "preserve": {
+        "authorized": 70,
+        "cases": 25,
+        "gain": 9,
+        "loss": 4,
+        "timely": 47
+      },
+      "reactive": {
+        "authorized": 70,
+        "cases": 25,
+        "gain": 0,
+        "loss": 0,
+        "timely": 42
+      },
+      "seven": {
+        "authorized": 70,
+        "cases": 25,
+        "gain": 10,
+        "loss": 7,
+        "timely": 45
+      }
+    },
+    "unchanged": {
+      "count": {
+        "authorized": 90,
+        "cases": 15,
+        "gain": 2,
+        "loss": 10,
+        "timely": 76
+      },
+      "fixed": {
+        "authorized": 90,
+        "cases": 15,
+        "gain": 4,
+        "loss": 10,
+        "timely": 78
+      },
+      "guard": {
+        "authorized": 90,
+        "cases": 15,
+        "gain": 4,
+        "loss": 7,
+        "timely": 81
+      },
+      "preserve": {
+        "authorized": 90,
+        "cases": 15,
+        "gain": 4,
+        "loss": 4,
+        "timely": 84
+      },
+      "reactive": {
+        "authorized": 90,
+        "cases": 15,
+        "gain": 0,
+        "loss": 0,
+        "timely": 84
+      },
+      "seven": {
+        "authorized": 90,
+        "cases": 15,
+        "gain": 0,
+        "loss": 9,
+        "timely": 75
+      }
+    }
+  }
+}

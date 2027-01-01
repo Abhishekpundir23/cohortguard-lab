@@ -1,0 +1,40 @@
+{
+  "date_utc": "2027-01-01",
+  "base_commit": "a95b9c612365b2543b10b0804c75739a68e75b07",
+  "plan_commit": "b952efdc8e86c0b88fe9c1f5b5d3a8968d8bb0f4",
+  "implementation": "0fb408cc255138b15789849fb3161239f81e46df",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "host": "darwin arm64",
+  "docker_server": "29.6.1",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_source": "Same pinned local Linux arm64 image as evidence/routes/environment.json",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "registry": "python3 -B -m scripts.priced_inputs > FRESH_OUTPUT/cases.jsonl",
+    "pilot_registry": "python3 -B -m scripts.priced_inputs --pilot > FRESH_OUTPUT/pilot.jsonl",
+    "lint": "ruff check --no-cache scripts/priced*.py tests/test_priced*.py evidence/priced/*.py",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "fixture_in_container": "sh -c 'python -B -m scripts.priced_fixture /out/run-001 --prices /out/prices.json > /out/fixture.log 2>&1'",
+    "pilot_in_container": "sh -c 'python -B -m scripts.priced_fixture /out/run-001 --pilot > /out/fixture.log 2>&1'",
+    "probe_in_container": "python -B -m scripts.priced_fixture /out/probes.json --probe /out/calibration.json",
+    "calibration": "python3 -B -m scripts.priced_replay PILOT/run-001 > PILOT/calibration.json",
+    "freeze": "python3 -B -m scripts.priced_replay PILOT/run-001 --probes PILOT/probes.json > evidence/priced/prices.json",
+    "screen": "python3 -B -m scripts.priced_screen evidence/priced/prices.json --rows FRESH_OUTPUT/screen.jsonl > FRESH_OUTPUT/screen.json",
+    "replay": "python3 -B -m scripts.priced_replay EXTRACTED/run-001 --prices evidence/priced/prices.json --rows FRESH_OUTPUT/rows.jsonl > FRESH_OUTPUT/replay.json",
+    "recount": "python3 -B evidence/priced/check.py",
+    "diagnostic": "python3 -B evidence/priced/diagnose.py",
+    "compare": "python3 -B - <<'PY'\nimport json\nfrom pathlib import Path\nbase=Path(\"evidence/priced\")\nfull=json.loads((base/\"replay.json\").read_text())\nother=json.loads((base/\"recount.json\").read_text())\nif other!={k:full[k] for k in (\"totals\",\"p90_ppm\",\"changed_p90_ppm\")}:\n    raise ValueError(\"recount mismatch\")\nprint(\"Independent recount matched\")\nPY",
+    "raw_archive": "python3 -B - <<'PY'\nfrom pathlib import Path\nfrom zipfile import ZipFile, ZIP_DEFLATED\nfor phase,cases,filename in ((\"pilot\",40,\"pilot.zip\"),(\"linux\",600,\"raw.zip\")):\n route=Path(\"FRESH_OUTPUT\")/phase\n names=[\"fixture.log\",\"run-001/before.json\",\"run-001/after.json\",\"run-001/ingestion.json\",\"run-001/prices.json\"]+[f\"run-001/case-{n:03}/{entry}\" for n in range(cases) for entry in (\"ledger.sqlite\",\"trace.json\")]\n assert {p.relative_to(route).as_posix() for p in (route/\"run-001\").rglob(\"*\") if p.is_file()}==set(names[1:])\n archive=Path(\"evidence/priced\")/filename\n with ZipFile(archive,\"x\",compression=ZIP_DEFLATED) as z:\n  for name in names:\n   z.write(route/name,name)\n with ZipFile(archive) as z:\n  assert z.testzip() is None and z.namelist()==names\n  print(filename,len(z.namelist()),sum(i.file_size for i in z.infolist()))\nPY",
+    "transaction_breakdown": "python3 -B evidence/priced/transactions.py"
+  },
+  "notes": [
+    "Run from the repository root. Substitute REPO with its absolute path and FRESH_OUTPUT with a new absolute working directory. Create pilot, linux and suite subdirectories. For each in_container command append it to container_template, setting the bind source to the matching subdirectory instead of the parent.",
+    "Use FRESH_OUTPUT/pilot for both pilot and probe containers and as PILOT for calibration. Run pilot, calibration, probe and freeze in order, using a separate destination for fresh prices. Copy the new prices.json into FRESH_OUTPUT/linux before fixture_in_container. Use that same prices file for replay of new observations. Use linux as EXTRACTED, or the folder containing run-001 after extracting raw.zip.",
+    "One measurement per predeclared row. The broker is a synchronous trusted caller using immutable synthetic data, a fresh SQLite ledger per case and monotonic_ns clocks. process_time_ns counts request CPU. No coordinated system changes, held-out data or Groundhog measurements.",
+    "Pilot inputs and executable files were checked unchanged before and after calibration and comparison. Calibration data and implementation were committed together before comparison. The screen, regression tests and diagnostic script are added in the results commit. Reproducing measured times exactly is not expected."
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "effects": {
+    "DATA": {
+      "original": 180,
+      "source_revoked": 180,
+      "terminal": 180
+    },
+    "DX": {
+      "committed": 540,
+      "original": 540,
+      "retry": 27,
+      "source_revoked": 27,
+      "terminal": 0,
+      "via_original": 513,
+      "via_retry": 27
+    },
+    "DY": {
+      "committed": 540,
+      "original": 540,
+      "retry": 36,
+      "source_revoked": 36,
+      "terminal": 0,
+      "via_original": 504,
+      "via_retry": 36
+    },
+    "VX": {
+      "committed": 540,
+      "original": 540,
+      "retry": 243,
+      "source_revoked": 243,
+      "terminal": 0,
+      "via_original": 297,
+      "via_retry": 243
+    },
+    "VX+A": {
+      "committed": 150,
+      "original": 180,
+      "retry": 58,
+      "source_revoked": 88,
+      "terminal": 30,
+      "via_original": 92,
+      "via_retry": 58
+    },
+    "VX+DATA": {
+      "original": 180,
+      "source_revoked": 180,
+      "terminal": 180
+    },
+    "VX+DX": {
+      "committed": 90,
+      "original": 180,
+      "source_revoked": 90,
+      "terminal": 90,
+      "via_original": 90
+    },
+    "VX+VY": {
+      "committed": 180,
+      "original": 180,
+      "retry": 159,
+      "source_revoked": 159,
+      "terminal": 0,
+      "via_original": 21,
+      "via_retry": 159
+    },
+    "VY": {
+      "committed": 540,
+      "original": 540,
+      "retry": 234,
+      "source_revoked": 234,
+      "terminal": 0,
+      "via_original": 306,
+      "via_retry": 234
+    },
+    "unchanged": {
+      "committed": 540,
+      "original": 540,
+      "terminal": 0,
+      "via_original": 540
+    }
+  },
+  "largest_absolute_stage_shift": {
+    "single": {
+      "attempt": 16,
+      "capture": 25,
+      "choose": 1,
+      "compute": 4,
+      "read": 97,
+      "start": 2,
+      "validate": 2
+    },
+    "unchanged": {
+      "attempt": 1,
+      "capture": 6,
+      "read": 20
+    }
+  },
+  "live_plans": {
+    "0": {
+      "count VVVVVV -1": 20,
+      "fixed VVVVVV -1": 20,
+      "guard VVVVVV -1": 20,
+      "preserve VVVVVV -1": 20,
+      "reactive VVVVVV -1": 20,
+      "seven VVVVVV -1": 20
+    },
+    "2": {
+      "count VVVVDV -1": 20,
+      "fixed DVVVVV -1": 20,
+      "guard VVVVVV -1": 20,
+      "preserve VVVVDV -1": 20,
+      "reactive VVVVVV -1": 20,
+      "seven VVVVDV -1": 20
+    },
+    "55": {
+      "count VVDVVV -1": 20,
+      "fixed VDVDVV -1": 20,
+      "guard VVVVVV -1": 20,
+      "preserve VVDVVV -1": 20,
+      "reactive VVVVVV -1": 20,
+      "seven VVDVVV -1": 20
+    },
+    "57": {
+      "count VDVVVV -1": 20,
+      "fixed VDVVVV -1": 20,
+      "guard VVVVVV -1": 20,
+      "preserve VDVVVV -1": 20,
+      "reactive VVVVVV -1": 20,
+      "seven VDVVVV -1": 20
+    },
+    "61": {
+      "count VVDDVV -1": 20,
+      "fixed DVDDVV -1": 20,
+      "guard VVDVVV -1": 4,
+      "guard VVVVVV -1": 16,
+      "preserve VVDDVV -1": 20,
+      "reactive VVVVVV -1": 20,
+      "seven VVDVVV -1": 20
+    }
+  },
+  "prices": {
+    "D4": {
+      "above_quartile": 240,
+      "below_quartile": 183,
+      "maximum_ns": 159683834,
+      "median_ns": 44109437.5,
+      "minimum_ns": 34187125,
+      "n": 482
+    },
+    "D6": {
+      "above_quartile": 188,
+      "below_quartile": 68,
+      "maximum_ns": 218813709,
+      "median_ns": 51601125.0,
+      "minimum_ns": 36938833,
+      "n": 368
+    },
+    "D8": {
+      "above_quartile": 178,
+      "below_quartile": 30,
+      "maximum_ns": 450179750,
+      "median_ns": 58854229.5,
+      "minimum_ns": 42529500,
+      "n": 268
+    },
+    "V": {
+      "above_quartile": 1029,
+      "below_quartile": 1034,
+      "maximum_ns": 864578000,
+      "median_ns": 35149125,
+      "minimum_ns": 26823375,
+      "n": 3239
+    },
+    "deny": {
+      "above_quartile": 890,
+      "below_quartile": 106,
+      "maximum_ns": 7226125,
+      "median_ns": 949916,
+      "minimum_ns": 472167,
+      "n": 1237
+    },
+    "publish": {
+      "above_quartile": 129,
+      "below_quartile": 255,
+      "maximum_ns": 52239208,
+      "median_ns": 4562791.5,
+      "minimum_ns": 3643625,
+      "n": 630
+    },
+    "store": {
+      "above_quartile": 1437,
+      "below_quartile": 944,
+      "maximum_ns": 872983250,
+      "median_ns": 8029208.5,
+      "minimum_ns": 6111459,
+      "n": 3120
+    }
+  },
+  "vs_reactive": {
+    "primary count same": {
+      "cases": 15,
+      "gain": 7,
+      "loss": 11,
+      "order_changed": 6,
+      "timely": 66
+    },
+    "primary count switch": {
+      "cases": 60,
+      "gain": 28,
+      "loss": 51,
+      "order_changed": 24,
+      "timely": 266
+    },
+    "primary fixed same": {
+      "cases": 15,
+      "gain": 12,
+      "loss": 5,
+      "order_changed": 6,
+      "timely": 77
+    },
+    "primary fixed switch": {
+      "cases": 60,
+      "gain": 26,
+      "loss": 57,
+      "order_changed": 36,
+      "timely": 258
+    },
+    "primary guard same": {
+      "cases": 72,
+      "gain": 43,
+      "loss": 36,
+      "order_changed": 26,
+      "timely": 350
+    },
+    "primary guard switch": {
+      "cases": 3,
+      "gain": 0,
+      "loss": 2,
+      "order_changed": 0,
+      "timely": 14
+    },
+    "primary preserve same": {
+      "cases": 15,
+      "gain": 10,
+      "loss": 9,
+      "order_changed": 7,
+      "timely": 71
+    },
+    "primary preserve switch": {
+      "cases": 60,
+      "gain": 23,
+      "loss": 52,
+      "order_changed": 25,
+      "timely": 260
+    },
+    "primary reactive same": {
+      "cases": 75,
+      "gain": 0,
+      "loss": 0,
+      "order_changed": 0,
+      "timely": 359
+    },
+    "primary seven same": {
+      "cases": 15,
+      "gain": 9,
+      "loss": 2,
+      "order_changed": 5,
+      "timely": 77
+    },
+    "primary seven switch": {
+      "cases": 60,
+      "gain": 21,
+      "loss": 57,
+      "order_changed": 27,
+      "timely": 253
+    },
+    "stress count same": {
+      "cases": 5,
+      "gain": 2,
+      "loss": 4,
+      "order_changed": 2,
+      "timely": 6
+    },
+    "stress count switch": {
+      "cases": 20,
+      "gain": 5,
+      "loss": 4,
+      "order_changed": 5,
+      "timely": 35
+    },
+    "stress fixed same": {
+      "cases": 5,
+      "gain": 0,
+      "loss": 3,
+      "order_changed": 2,
+      "timely": 5
+    },
+    "stress fixed switch": {
+      "cases": 20,
+      "gain": 7,
+      "loss": 7,
+      "order_changed": 6,
+      "timely": 34
+    },
+    "stress guard same": {
+      "cases": 24,
+      "gain": 7,
+      "loss": 9,
+      "order_changed": 6,
+      "timely": 40
+    },
+    "stress guard switch": {
+      "cases": 1,
+      "gain": 0,
+      "loss": 0,
+      "order_changed": 0,
+      "timely": 0
+    },
+    "stress preserve same": {
+      "cases": 5,
+      "gain": 1,
+      "loss": 1,
+      "order_changed": 1,
+      "timely": 8
+    },
+    "stress preserve switch": {
+      "cases": 20,
+      "gain": 8,
+      "loss": 3,
+      "order_changed": 6,
+      "timely": 39
+    },
+    "stress reactive same": {
+      "cases": 25,
+      "gain": 0,
+      "loss": 0,
+      "order_changed": 0,
+      "timely": 42
+    },
+    "stress seven same": {
+      "cases": 5,
+      "gain": 2,
+      "loss": 3,
+      "order_changed": 3,
+      "timely": 7
+    },
+    "stress seven switch": {
+      "cases": 20,
+      "gain": 8,
+      "loss": 4,
+      "order_changed": 5,
+      "timely": 38
+    }
+  }
+}
