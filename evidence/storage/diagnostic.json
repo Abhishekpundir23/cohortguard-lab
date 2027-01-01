@@ -1,0 +1,113 @@
+{
+  "bind": {
+    "clear": {
+      "median_slack_ns": 196836958.5,
+      "notice_p90_ns": null,
+      "outside": [
+        "case-000"
+      ],
+      "p90_absolute_ns": 3656375.0,
+      "routes": {
+        "V": 144
+      },
+      "tightest": {
+        "case": "case-000",
+        "customer": "D",
+        "deadline_ns": 340000000,
+        "elapsed_ns": 176276292,
+        "epoch": 1,
+        "slack_ns": 163723708
+      }
+    },
+    "shared": {
+      "median_slack_ns": null,
+      "notice_p90_ns": 9490375,
+      "outside": [
+        "case-004"
+      ],
+      "p90_absolute_ns": 2447958.5,
+      "routes": {},
+      "tightest": null
+    },
+    "writing": {
+      "median_slack_ns": 146393021.0,
+      "notice_p90_ns": 9004875,
+      "outside": [
+        "case-003",
+        "case-137"
+      ],
+      "p90_absolute_ns": 7184583.5,
+      "routes": {
+        "D": 72,
+        "V": 72
+      },
+      "tightest": {
+        "case": "case-137",
+        "customer": "D",
+        "deadline_ns": 340000000,
+        "elapsed_ns": 276166042,
+        "epoch": 2,
+        "slack_ns": 63833958
+      }
+    }
+  },
+  "volume": {
+    "clear": {
+      "median_slack_ns": 266523916.5,
+      "notice_p90_ns": null,
+      "outside": [
+        "case-006",
+        "case-036",
+        "case-051",
+        "case-078",
+        "case-131"
+      ],
+      "p90_absolute_ns": 1911686.5,
+      "routes": {
+        "V": 144
+      },
+      "tightest": {
+        "case": "case-078",
+        "customer": "F",
+        "deadline_ns": 252000000,
+        "elapsed_ns": 17198500,
+        "epoch": 1,
+        "slack_ns": 234801500
+      }
+    },
+    "shared": {
+      "median_slack_ns": null,
+      "notice_p90_ns": 1770166,
+      "outside": [
+        "case-005",
+        "case-009",
+        "case-017",
+        "case-025",
+        "case-077"
+      ],
+      "p90_absolute_ns": 1035333.0,
+      "routes": {},
+      "tightest": null
+    },
+    "writing": {
+      "median_slack_ns": 251726395.5,
+      "notice_p90_ns": 1634833,
+      "outside": [
+        "case-002"
+      ],
+      "p90_absolute_ns": 1868021.0,
+      "routes": {
+        "D": 72,
+        "V": 72
+      },
+      "tightest": {
+        "case": "case-090",
+        "customer": "F",
+        "deadline_ns": 252000000,
+        "elapsed_ns": 18713041,
+        "epoch": 1,
+        "slack_ns": 233286959
+      }
+    }
+  }
+}

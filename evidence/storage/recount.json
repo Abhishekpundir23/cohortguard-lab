@@ -1,0 +1,38 @@
+{
+  "totals": {
+    "bind": {
+      "authorized": 288,
+      "cases": 72,
+      "commit_ns": 8656356413,
+      "execute_ns": 1301162168,
+      "gain": 0,
+      "loss": 0,
+      "timely": 288,
+      "wall_ns": 11172501380
+    },
+    "volume": {
+      "authorized": 288,
+      "cases": 72,
+      "commit_ns": 1232092439,
+      "execute_ns": 216331596,
+      "gain": 0,
+      "loss": 0,
+      "timely": 288,
+      "wall_ns": 2296158915
+    }
+  },
+  "variation_ppm": {
+    "clear": {
+      "bind": 22595,
+      "volume": 82564
+    },
+    "shared": {
+      "bind": 36114,
+      "volume": 98950
+    },
+    "writing": {
+      "bind": 30980,
+      "volume": 30909
+    }
+  }
+}

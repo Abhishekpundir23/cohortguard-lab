@@ -1,0 +1,359 @@
+{
+  "bind_minus_volume": {
+    "clear": {
+      "all": {
+        "median_ns": {
+          "commit_ns": 116356293.0,
+          "execute_ns": 16912895.5,
+          "other_ns": 5095564.0,
+          "wall_ns": 138451562.5
+        },
+        "pairs": 24,
+        "volume_shorter": 24
+      },
+      "bind_first": {
+        "median_ns": {
+          "commit_ns": 116787773.5,
+          "execute_ns": 16783395.0,
+          "other_ns": 4953436.5,
+          "wall_ns": 138631396.5
+        },
+        "pairs": 12,
+        "volume_shorter": 12
+      },
+      "volume_first": {
+        "median_ns": {
+          "commit_ns": 115797623.0,
+          "execute_ns": 17106521.5,
+          "other_ns": 5170497.5,
+          "wall_ns": 137666542.0
+        },
+        "pairs": 12,
+        "volume_shorter": 12
+      }
+    },
+    "shared": {
+      "all": {
+        "median_ns": {
+          "commit_ns": 48231851.0,
+          "execute_ns": 6167541.5,
+          "other_ns": 2718543.5,
+          "wall_ns": 57444437.5
+        },
+        "pairs": 24,
+        "volume_shorter": 24
+      },
+      "bind_first": {
+        "median_ns": {
+          "commit_ns": 47927896.5,
+          "execute_ns": 6036020.5,
+          "other_ns": 2696377.0,
+          "wall_ns": 56726896.5
+        },
+        "pairs": 12,
+        "volume_shorter": 12
+      },
+      "volume_first": {
+        "median_ns": {
+          "commit_ns": 48551395.5,
+          "execute_ns": 6441206.5,
+          "other_ns": 2773752.0,
+          "wall_ns": 57798833.0
+        },
+        "pairs": 12,
+        "volume_shorter": 12
+      }
+    },
+    "writing": {
+      "all": {
+        "median_ns": {
+          "commit_ns": 143646063.0,
+          "execute_ns": 20749376.0,
+          "other_ns": 7142916.0,
+          "wall_ns": 171880938.0
+        },
+        "pairs": 24,
+        "volume_shorter": 24
+      },
+      "bind_first": {
+        "median_ns": {
+          "commit_ns": 143646063.0,
+          "execute_ns": 20749376.0,
+          "other_ns": 7248848.5,
+          "wall_ns": 171963603.5
+        },
+        "pairs": 12,
+        "volume_shorter": 12
+      },
+      "volume_first": {
+        "median_ns": {
+          "commit_ns": 143700210.0,
+          "execute_ns": 20751934.0,
+          "other_ns": 7124310.0,
+          "wall_ns": 171801104.5
+        },
+        "pairs": 12,
+        "volume_shorter": 12
+      }
+    }
+  },
+  "config": {
+    "foreign_keys": 1,
+    "journal_mode": "delete",
+    "page_size": 4096,
+    "synchronous": 2
+  },
+  "detail_bytes": 37748736,
+  "environment": {
+    "arch": "aarch64",
+    "mounts": {
+      "bind": {
+        "device": 45,
+        "filesystem": "fakeowner"
+      },
+      "volume": {
+        "device": 65025,
+        "filesystem": "ext4"
+      }
+    },
+    "python": "3.12.15",
+    "sqlite": "3.46.1"
+  },
+  "export_ns": 238524125,
+  "intake_ns": 205064001,
+  "probes": 6768,
+  "repeatable": {
+    "bind": true,
+    "volume": false
+  },
+  "scenarios": {
+    "clear": {
+      "bind": {
+        "authorized": 144,
+        "first": "case-000",
+        "first_ns": 176277959,
+        "max_ns": 176277959,
+        "median_ns": {
+          "commit_ns": 134677018.5,
+          "execute_ns": 20363814.0,
+          "other_ns": 6644459.5,
+          "wall_ns": 161822417.0
+        },
+        "p90_ns": 165478792,
+        "timely": 144,
+        "totals": {
+          "commit_ns": 3239793257,
+          "cpu_ns": 283857014,
+          "disk": 2555904,
+          "execute_ns": 494387327,
+          "observations": 144,
+          "other_ns": 160147380,
+          "probe_ns": 66377575,
+          "setup_ns": 1293061374,
+          "tickets": 1128,
+          "wall_ns": 3894327964
+        }
+      },
+      "volume": {
+        "authorized": 144,
+        "first": "case-001",
+        "first_ns": 21834250,
+        "max_ns": 45787708,
+        "median_ns": {
+          "commit_ns": 18435085.0,
+          "execute_ns": 3289896.5,
+          "other_ns": 1480874.0,
+          "wall_ns": 23154103.5
+        },
+        "p90_ns": 23741250,
+        "timely": 144,
+        "totals": {
+          "commit_ns": 458305160,
+          "cpu_ns": 154147950,
+          "disk": 2555904,
+          "execute_ns": 81465616,
+          "observations": 144,
+          "other_ns": 37830684,
+          "probe_ns": 34245458,
+          "setup_ns": 266522082,
+          "tickets": 1128,
+          "wall_ns": 577601460
+        }
+      }
+    },
+    "shared": {
+      "bind": {
+        "authorized": 0,
+        "first": "case-004",
+        "first_ns": 77310833,
+        "max_ns": 77310833,
+        "median_ns": {
+          "commit_ns": 56563727.5,
+          "execute_ns": 7627166.5,
+          "other_ns": 3525105.5,
+          "wall_ns": 67784666.5
+        },
+        "p90_ns": 70232625,
+        "timely": 0,
+        "totals": {
+          "commit_ns": 1358533957,
+          "cpu_ns": 129271385,
+          "disk": 2359296,
+          "execute_ns": 190678457,
+          "observations": 24,
+          "other_ns": 88798585,
+          "probe_ns": 38202696,
+          "setup_ns": 1273346833,
+          "tickets": 768,
+          "wall_ns": 1638010999
+        }
+      },
+      "volume": {
+        "authorized": 0,
+        "first": "case-005",
+        "first_ns": 15535791,
+        "max_ns": 21354000,
+        "median_ns": {
+          "commit_ns": 8223667.0,
+          "execute_ns": 1444563.0,
+          "other_ns": 822104.5,
+          "wall_ns": 10463250.0
+        },
+        "p90_ns": 11059208,
+        "timely": 0,
+        "totals": {
+          "commit_ns": 207894917,
+          "cpu_ns": 73445385,
+          "disk": 2359296,
+          "execute_ns": 36120217,
+          "observations": 24,
+          "other_ns": 20733780,
+          "probe_ns": 19955082,
+          "setup_ns": 238436127,
+          "tickets": 768,
+          "wall_ns": 264748914
+        }
+      }
+    },
+    "writing": {
+      "bind": {
+        "authorized": 144,
+        "first": "case-003",
+        "first_ns": 262347625,
+        "max_ns": 276167458,
+        "median_ns": {
+          "commit_ns": 167070460.5,
+          "execute_ns": 24890414.0,
+          "other_ns": 39892458.0,
+          "wall_ns": 231917791.5
+        },
+        "p90_ns": 239102375,
+        "timely": 144,
+        "totals": {
+          "commit_ns": 4058029199,
+          "cpu_ns": 1107523096,
+          "disk": 2555904,
+          "execute_ns": 616096384,
+          "observations": 168,
+          "other_ns": 966036834,
+          "probe_ns": 89625786,
+          "setup_ns": 1268040960,
+          "tickets": 1416,
+          "wall_ns": 5640162417
+        }
+      },
+      "volume": {
+        "authorized": 144,
+        "first": "case-002",
+        "first_ns": 70355417,
+        "max_ns": 70355417,
+        "median_ns": {
+          "commit_ns": 23581769.5,
+          "execute_ns": 4075852.5,
+          "other_ns": 32765729.0,
+          "wall_ns": 60437979.0
+        },
+        "p90_ns": 61509458,
+        "timely": 144,
+        "totals": {
+          "commit_ns": 565892362,
+          "cpu_ns": 931202664,
+          "disk": 2555904,
+          "execute_ns": 98745763,
+          "observations": 168,
+          "other_ns": 789170416,
+          "probe_ns": 44370950,
+          "setup_ns": 243916085,
+          "tickets": 1416,
+          "wall_ns": 1453808541
+        }
+      }
+    }
+  },
+  "totals": {
+    "bind": {
+      "authorized": 288,
+      "cases": 72,
+      "commit_ns": 8656356413,
+      "execute_ns": 1301162168,
+      "gain": 0,
+      "loss": 0,
+      "timely": 288,
+      "wall_ns": 11172501380
+    },
+    "volume": {
+      "authorized": 288,
+      "cases": 72,
+      "commit_ns": 1232092439,
+      "execute_ns": 216331596,
+      "gain": 0,
+      "loss": 0,
+      "timely": 288,
+      "wall_ns": 2296158915
+    }
+  },
+  "usage": {
+    "cpu_delta_usec": 3422257,
+    "cpu_stat_delta": {
+      "burst_usec": 0,
+      "nice_usec": 0,
+      "nr_bursts": 0,
+      "nr_periods": 184,
+      "nr_throttled": 0,
+      "system_usec": 781458,
+      "throttled_usec": 0,
+      "usage_usec": 3422257,
+      "user_usec": 2640798
+    },
+    "cpu_total_usec": 3595090,
+    "limits": {
+      "cpu.max": "100000 100000",
+      "memory.max": 268435456,
+      "pids.max": 64
+    },
+    "memory_events_delta": {
+      "high": 0,
+      "low": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_group_kill": 0,
+      "oom_kill": 0
+    },
+    "memory_peak_bytes": 86695936,
+    "pids_peak": 6
+  },
+  "variation_ppm": {
+    "clear": {
+      "bind": 22595,
+      "volume": 82564
+    },
+    "shared": {
+      "bind": 36114,
+      "volume": 98950
+    },
+    "writing": {
+      "bind": 30980,
+      "volume": 30909
+    }
+  }
+}
