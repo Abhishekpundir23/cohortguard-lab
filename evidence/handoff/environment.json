@@ -1,0 +1,33 @@
+{
+  "date_utc": "2027-01-01",
+  "base_commit": "262390799fd1bdb796a4de37a8d3b2cc33b7c69f",
+  "plan_commit": "9cff162e047dbb65385bd384e48ec0f66b8a3cec",
+  "implementation": "e14cee83c6aea95c8b8075a785ce11610be479a8",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "host": "darwin arm64",
+  "docker_server": "29.6.1",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_source": "Same pinned local Linux arm64 image as evidence/routes/environment.json",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "container_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "registry": "python3 -B -m scripts.handoff_inputs > FRESH_OUTPUT/cases.jsonl",
+    "lint": "ruff check --no-cache cohortguard/handoff.py scripts/handoff*.py tests/test_handoff*.py evidence/handoff/*.py",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "fixture_in_container": "sh -c 'python -B -m scripts.handoff_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "replay": "python3 -B -m scripts.handoff_replay EXTRACTED/run-001 --rows FRESH_OUTPUT/rows.jsonl > FRESH_OUTPUT/replay.json",
+    "recount": "python3 -B evidence/handoff/check.py",
+    "compare": "python3 -B - <<'PY'\nimport json\nfrom pathlib import Path\nbase=Path(\"evidence/handoff\")\nfull=json.loads((base/\"replay.json\").read_text())\nother=json.loads((base/\"recount.json\").read_text())\nif other!={k:full[k] for k in (\"totals\",\"variation_ppm\")}:\n    raise ValueError(\"recount mismatch\")\nprint(\"Independent recount matched\")\nPY",
+    "raw_archive": "python3 -B - <<'PY'\nfrom pathlib import Path\nfrom zipfile import ZipFile, ZIP_DEFLATED\nfrom scripts.handoff_inputs import registry\nroot=Path(\"FRESH_OUTPUT\")/\"linux\"\nnames=[\"fixture.log\",\"run-001/before.json\",\"run-001/after.json\",\"run-001/ingestion.json\"]\nnames.extend(f\"run-001/{s['case']}/{entry}\" for s in registry() for entry in (\"ledger.sqlite\",\"trace.json\"))\nassert {p.relative_to(root).as_posix() for p in root.rglob(\"*\") if p.is_file()} == set(names)\narchive=Path(\"evidence/handoff/raw.zip\")\nwith ZipFile(archive,\"x\",compression=ZIP_DEFLATED) as z:\n    for name in names:\n        data=(root/name).read_bytes()\n        assert all(key not in data for key in [b\"/Users/\",b\"/Volumes/\",b\"ghp_\",b\"github_pat_\",b\"PRIVATE KEY\",b\"sk-proj-\",b\"Bearer \"])\n        z.write(root/name,name)\nwith ZipFile(archive) as z:\n    assert z.testzip() is None and z.namelist()==names\n    print(archive,len(z.namelist()),sum(i.file_size for i in z.infolist()))\nPY",
+    "diagnostic": "python3 -B evidence/handoff/diagnose.py"
+  },
+  "notes": [
+    "Run from the repository root. Substitute the absolute repository path for REPO. Use a fresh absolute FRESH_OUTPUT with empty linux and suite subfolders. Append each in_container command to container_template with the mount source FRESH_OUTPUT/linux for the fixture and FRESH_OUTPUT/suite for the test suite.",
+    "Run registry and compare to cases.jsonl. Use the pinned local image, one Linux fixture invocation and no replacements. A fresh ledger on the output bind mount per request uses the standard SQLite connection defaults, foreign keys on and BEGIN IMMEDIATE. The fixture records monotonic_ns for both threads and process_time_ns for request CPU. Host and Linux suites were run separately from the timed batch.",
+    "For new results set EXTRACTED to FRESH_OUTPUT/linux. Run raw_archive from a separate checkout with no existing evidence/handoff/raw.zip. Save the output from replay and rows.jsonl in that checkout under evidence/handoff, then run recount there saving recount.json and run compare. The exploratory diagnostic requires these new rows and the matching archive. See HANDOFF_RESULTS.md for reproducing the published analysis from raw observations.",
+    "Only the handoff decisions for the simple waiting control are modeled. It has no separately measured costs. The three live rules share the events and instrumented authority. Deterministic barriers limit causal claims. No held-out queue, Groundhog rerun, paid compute or host configuration change. The descriptive diagnostic script is added in the results commit."
+  ]
+}

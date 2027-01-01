@@ -1,0 +1,545 @@
+{
+  "costs": {
+    "cancel": {
+      "cancel": 42,
+      "captures": 378,
+      "cpu_ns": 2637260664,
+      "discarded_epoch_ns": 2454392209,
+      "disk": 7618560,
+      "job_revoked": 12,
+      "observations": 432,
+      "refused": 6,
+      "released_bytes": 27282,
+      "retries": 132,
+      "sent": 378,
+      "setup_ns": 11355319963,
+      "tickets": 3738,
+      "wait_match": 30,
+      "wall_ns": 38322111309
+    },
+    "park": {
+      "captures": 378,
+      "cpu_ns": 2650669457,
+      "discarded_epoch_ns": 2513033959,
+      "disk": 7618560,
+      "job_revoked": 48,
+      "observations": 426,
+      "park": 42,
+      "refused": 6,
+      "released_bytes": 27282,
+      "retries": 126,
+      "sent": 378,
+      "setup_ns": 12739704217,
+      "tickets": 3756,
+      "wait_match": 72,
+      "wall_ns": 37906124146
+    },
+    "recheck": {
+      "captures": 414,
+      "cpu_ns": 2738542600,
+      "discarded_epoch_ns": 240964878,
+      "disk": 7618560,
+      "job_revoked": 12,
+      "observations": 426,
+      "refused": 42,
+      "released_bytes": 27282,
+      "retries": 126,
+      "sent": 414,
+      "setup_ns": 11094369921,
+      "tickets": 3786,
+      "wait_match": 30,
+      "wall_ns": 37918155479
+    }
+  },
+  "criteria": {
+    "no_loss": false,
+    "positive_gain": false,
+    "repeatable": false
+  },
+  "detail_bytes": 37748736,
+  "intake_ns": 250788084,
+  "notice_to_commit": {
+    "cancel": {
+      "max_ns": 243243583,
+      "median_ns": 4294541.5,
+      "n": 60,
+      "p90_ns": 9143709
+    },
+    "park": {
+      "max_ns": 243940959,
+      "median_ns": 4369937.5,
+      "n": 60,
+      "p90_ns": 9474750
+    },
+    "recheck": {
+      "max_ns": 246299334,
+      "median_ns": 4463042.0,
+      "n": 60,
+      "p90_ns": 9003750
+    }
+  },
+  "park_vs": {
+    "cancel": {
+      "gain": 1,
+      "loss": 6
+    },
+    "recheck": {
+      "gain": 1,
+      "loss": 6
+    }
+  },
+  "scenarios": {
+    "aborted": {
+      "cancel": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      },
+      "park": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      },
+      "recheck": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      }
+    },
+    "between": {
+      "cancel": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      },
+      "park": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      },
+      "recheck": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 438,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 42
+      }
+    },
+    "clear": {
+      "cancel": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      },
+      "park": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      },
+      "recheck": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      }
+    },
+    "committed": {
+      "cancel": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 35,
+        "transfers": 36
+      },
+      "park": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 35,
+        "transfers": 36
+      },
+      "recheck": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 35,
+        "transfers": 36
+      }
+    },
+    "customer": {
+      "cancel": {
+        "authorized": 30,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 30
+      },
+      "park": {
+        "authorized": 30,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 5,
+        "timely": 25,
+        "transfers": 30
+      },
+      "recheck": {
+        "authorized": 30,
+        "cases": 6,
+        "denied_bytes": 438,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      }
+    },
+    "delayed": {
+      "cancel": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 2,
+        "timely": 34,
+        "transfers": 36
+      },
+      "park": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 1,
+        "timely": 35,
+        "transfers": 36
+      },
+      "recheck": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 36,
+        "transfers": 36
+      }
+    },
+    "duplicate": {
+      "cancel": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 1,
+        "loss": 0,
+        "timely": 36,
+        "transfers": 36
+      },
+      "park": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 35,
+        "transfers": 36
+      },
+      "recheck": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 438,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 35,
+        "transfers": 42
+      }
+    },
+    "neither": {
+      "cancel": {
+        "authorized": 18,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 18,
+        "transfers": 18
+      },
+      "park": {
+        "authorized": 18,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 18,
+        "transfers": 18
+      },
+      "recheck": {
+        "authorized": 18,
+        "cases": 6,
+        "denied_bytes": 438,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 18,
+        "transfers": 24
+      }
+    },
+    "shared": {
+      "cancel": {
+        "authorized": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 0,
+        "transfers": 0
+      },
+      "park": {
+        "authorized": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 0,
+        "transfers": 0
+      },
+      "recheck": {
+        "authorized": 0,
+        "cases": 6,
+        "denied_bytes": 438,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 0,
+        "transfers": 6
+      }
+    },
+    "started": {
+      "cancel": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 438,
+        "first_sent": 6,
+        "gain": 1,
+        "loss": 0,
+        "timely": 36,
+        "transfers": 42
+      },
+      "park": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 438,
+        "first_sent": 6,
+        "gain": 1,
+        "loss": 0,
+        "timely": 36,
+        "transfers": 42
+      },
+      "recheck": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 438,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 35,
+        "transfers": 42
+      }
+    },
+    "unrelated": {
+      "cancel": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      },
+      "park": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      },
+      "recheck": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      }
+    },
+    "writing": {
+      "cancel": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      },
+      "park": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 0,
+        "first_sent": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 36
+      },
+      "recheck": {
+        "authorized": 36,
+        "cases": 6,
+        "denied_bytes": 438,
+        "first_sent": 6,
+        "gain": 0,
+        "loss": 0,
+        "timely": 30,
+        "transfers": 42
+      }
+    }
+  },
+  "timing_pass": false,
+  "totals": {
+    "cancel": {
+      "authorized": 372,
+      "cases": 72,
+      "denied_bytes": 438,
+      "first_sent": 18,
+      "gain": 2,
+      "loss": 2,
+      "timely": 339,
+      "transfers": 378
+    },
+    "park": {
+      "authorized": 372,
+      "cases": 72,
+      "denied_bytes": 438,
+      "first_sent": 24,
+      "gain": 1,
+      "loss": 6,
+      "timely": 334,
+      "transfers": 378
+    },
+    "recheck": {
+      "authorized": 372,
+      "cases": 72,
+      "denied_bytes": 3066,
+      "first_sent": 60,
+      "gain": 0,
+      "loss": 0,
+      "timely": 339,
+      "transfers": 414
+    }
+  },
+  "usage": {
+    "cpu_delta_usec": 9518597,
+    "cpu_stat_delta": {
+      "burst_usec": 0,
+      "nice_usec": 0,
+      "nr_bursts": 0,
+      "nr_periods": 1302,
+      "nr_throttled": 0,
+      "system_usec": 2520480,
+      "throttled_usec": 0,
+      "usage_usec": 9518597,
+      "user_usec": 6998118
+    },
+    "cpu_total_usec": 9684643,
+    "limits": {
+      "cpu.max": "100000 100000",
+      "memory.max": 268435456,
+      "pids.max": 64
+    },
+    "memory_events_delta": {
+      "high": 0,
+      "low": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_group_kill": 0,
+      "oom_kill": 0
+    },
+    "memory_peak_bytes": 80060416,
+    "pids_peak": 5
+  },
+  "variation_ppm": {
+    "cancel": 585081,
+    "park": 541421,
+    "recheck": 435761
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "totals": {
+    "cancel": {
+      "authorized": 372,
+      "cases": 72,
+      "denied_bytes": 438,
+      "first_sent": 18,
+      "gain": 2,
+      "loss": 2,
+      "timely": 339,
+      "transfers": 378
+    },
+    "park": {
+      "authorized": 372,
+      "cases": 72,
+      "denied_bytes": 438,
+      "first_sent": 24,
+      "gain": 1,
+      "loss": 6,
+      "timely": 334,
+      "transfers": 378
+    },
+    "recheck": {
+      "authorized": 372,
+      "cases": 72,
+      "denied_bytes": 3066,
+      "first_sent": 60,
+      "gain": 0,
+      "loss": 0,
+      "timely": 339,
+      "transfers": 414
+    }
+  },
+  "variation_ppm": {
+    "cancel": 585081,
+    "park": 541421,
+    "recheck": 435761
+  }
+}

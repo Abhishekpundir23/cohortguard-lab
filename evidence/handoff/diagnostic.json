@@ -1,0 +1,568 @@
+{
+  "arms": {
+    "cancel": {
+      "before_first": 12,
+      "commit_ns": 34123330852,
+      "commit_share_ppm": 890435,
+      "discarded_epochs": 54,
+      "execute_ns": 2048300600,
+      "late_notices": 6,
+      "max_wall_ns": 5220539586,
+      "median_late_ns": 496250.0,
+      "median_wall_ns": 234889729.5,
+      "min_wall_ns": 68486500,
+      "none_timely_with_effects": 5,
+      "other_ns": 2150479857,
+      "requested": 42,
+      "restarted": 42,
+      "transfer_pending": 0,
+      "withheld": 42
+    },
+    "park": {
+      "before_first": 12,
+      "commit_ns": 33724314696,
+      "commit_share_ppm": 889680,
+      "discarded_epochs": 48,
+      "execute_ns": 2013658696,
+      "late_notices": 6,
+      "max_wall_ns": 5144728502,
+      "median_late_ns": 446562.5,
+      "median_wall_ns": 238737542.0,
+      "min_wall_ns": 67882625,
+      "none_timely_with_effects": 6,
+      "other_ns": 2168150754,
+      "requested": 42,
+      "restarted": 36,
+      "transfer_pending": 0,
+      "withheld": 42
+    },
+    "recheck": {
+      "before_first": 12,
+      "commit_ns": 33573607205,
+      "commit_share_ppm": 885423,
+      "discarded_epochs": 12,
+      "execute_ns": 2099193971,
+      "late_notices": 6,
+      "max_wall_ns": 5413147960,
+      "median_late_ns": 470708.5,
+      "median_wall_ns": 239818458.5,
+      "min_wall_ns": 72030958,
+      "none_timely_with_effects": 5,
+      "other_ns": 2245354303,
+      "requested": 42,
+      "restarted": 36,
+      "transfer_pending": 42,
+      "withheld": 0
+    }
+  },
+  "differing_deadlines": [
+    {
+      "cancel": {
+        "case": "case-016",
+        "commit_ns": 128290957,
+        "cpu_ns": 21717633,
+        "repeat": 0,
+        "scenario": "customer",
+        "timely": 62,
+        "wall_ns": 169609292
+      },
+      "park": {
+        "case": "case-015",
+        "commit_ns": 1115220541,
+        "cpu_ns": 16247690,
+        "repeat": 0,
+        "scenario": "customer",
+        "timely": 0,
+        "wall_ns": 1149326459
+      },
+      "recheck": {
+        "case": "case-017",
+        "commit_ns": 128970250,
+        "cpu_ns": 14257259,
+        "repeat": 0,
+        "scenario": "customer",
+        "timely": 62,
+        "wall_ns": 158613000
+      }
+    },
+    {
+      "cancel": {
+        "case": "case-045",
+        "commit_ns": 265053124,
+        "cpu_ns": 48118161,
+        "repeat": 1,
+        "scenario": "duplicate",
+        "timely": 63,
+        "wall_ns": 332093041
+      },
+      "park": {
+        "case": "case-046",
+        "commit_ns": 278443079,
+        "cpu_ns": 47995826,
+        "repeat": 1,
+        "scenario": "duplicate",
+        "timely": 55,
+        "wall_ns": 345503959
+      },
+      "recheck": {
+        "case": "case-047",
+        "commit_ns": 311989958,
+        "cpu_ns": 49123567,
+        "repeat": 1,
+        "scenario": "duplicate",
+        "timely": 55,
+        "wall_ns": 380774209
+      }
+    },
+    {
+      "cancel": {
+        "case": "case-052",
+        "commit_ns": 365599335,
+        "cpu_ns": 51562811,
+        "repeat": 1,
+        "scenario": "delayed",
+        "timely": 53,
+        "wall_ns": 438438542
+      },
+      "park": {
+        "case": "case-051",
+        "commit_ns": 313988959,
+        "cpu_ns": 52084077,
+        "repeat": 1,
+        "scenario": "delayed",
+        "timely": 55,
+        "wall_ns": 388843959
+      },
+      "recheck": {
+        "case": "case-053",
+        "commit_ns": 178462339,
+        "cpu_ns": 88984319,
+        "repeat": 1,
+        "scenario": "delayed",
+        "timely": 63,
+        "wall_ns": 307501917
+      }
+    },
+    {
+      "cancel": {
+        "case": "case-055",
+        "commit_ns": 179965752,
+        "cpu_ns": 57652707,
+        "repeat": 1,
+        "scenario": "started",
+        "timely": 63,
+        "wall_ns": 264454875
+      },
+      "park": {
+        "case": "case-056",
+        "commit_ns": 172441622,
+        "cpu_ns": 55243904,
+        "repeat": 1,
+        "scenario": "started",
+        "timely": 63,
+        "wall_ns": 251940750
+      },
+      "recheck": {
+        "case": "case-054",
+        "commit_ns": 242332168,
+        "cpu_ns": 64630131,
+        "repeat": 1,
+        "scenario": "started",
+        "timely": 55,
+        "wall_ns": 353652500
+      }
+    }
+  ],
+  "park_vs_cancel": {
+    "blocks": 72,
+    "fewer_observations": 6,
+    "fewer_sent": 0,
+    "same_released_epochs": 66
+  },
+  "scenarios": {
+    "aborted": {
+      "cancel": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 444208167,
+        "extra_observation": 6,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 6
+      },
+      "park": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 6,
+        "suppressed": 6
+      },
+      "recheck": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 0
+      }
+    },
+    "between": {
+      "cancel": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 588417959,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 6
+      },
+      "park": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 596565417,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 6
+      },
+      "recheck": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 438,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 6,
+        "resumed": 0,
+        "suppressed": 0
+      }
+    },
+    "clear": {
+      "cancel": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 0
+      },
+      "park": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 0
+      },
+      "recheck": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 0
+      }
+    },
+    "committed": {
+      "cancel": {
+        "blocked_by_grants": 6,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 120848375,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 0
+      },
+      "park": {
+        "blocked_by_grants": 6,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 127392251,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 0
+      },
+      "recheck": {
+        "blocked_by_grants": 6,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 123343168,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 0
+      }
+    },
+    "customer": {
+      "cancel": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 116426833,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 6
+      },
+      "park": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 585739458,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 6
+      },
+      "recheck": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 438,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 6,
+        "resumed": 0,
+        "suppressed": 0
+      }
+    },
+    "delayed": {
+      "cancel": {
+        "blocked_by_grants": 6,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 121086751,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 0
+      },
+      "park": {
+        "blocked_by_grants": 6,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 126493041,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 0
+      },
+      "recheck": {
+        "blocked_by_grants": 6,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 117621710,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 0
+      }
+    },
+    "duplicate": {
+      "cancel": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 126775583,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 6
+      },
+      "park": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 140673291,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 6
+      },
+      "recheck": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 438,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 6,
+        "resumed": 0,
+        "suppressed": 0
+      }
+    },
+    "neither": {
+      "cancel": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 155987290,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 6
+      },
+      "park": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 169630916,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 6
+      },
+      "recheck": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 438,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 6,
+        "resumed": 0,
+        "suppressed": 0
+      }
+    },
+    "shared": {
+      "cancel": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 197453334,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 6
+      },
+      "park": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 117152417,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 6
+      },
+      "recheck": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 438,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 6,
+        "resumed": 0,
+        "suppressed": 0
+      }
+    },
+    "started": {
+      "cancel": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 438,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 6,
+        "resumed": 0,
+        "suppressed": 0
+      },
+      "park": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 438,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 6,
+        "resumed": 0,
+        "suppressed": 0
+      },
+      "recheck": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 438,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 6,
+        "resumed": 0,
+        "suppressed": 0
+      }
+    },
+    "unrelated": {
+      "cancel": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 0
+      },
+      "park": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 0
+      },
+      "recheck": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 0
+      }
+    },
+    "writing": {
+      "cancel": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 583187917,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 6
+      },
+      "park": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 0,
+        "discarded_epoch_ns": 649387168,
+        "extra_observation": 0,
+        "refused": 0,
+        "resumed": 0,
+        "suppressed": 6
+      },
+      "recheck": {
+        "blocked_by_grants": 0,
+        "cases": 6,
+        "denied_bytes": 438,
+        "discarded_epoch_ns": 0,
+        "extra_observation": 0,
+        "refused": 6,
+        "resumed": 0,
+        "suppressed": 0
+      }
+    }
+  }
+}
