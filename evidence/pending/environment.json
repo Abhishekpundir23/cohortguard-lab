@@ -1,0 +1,41 @@
+{
+  "date_utc": "2027-01-02",
+  "base_commit": "ac15567fcc48a35b0e00f7014e031ca3a47ea9d7",
+  "plan_commit": "4ba968d8b31f7b154f334693a8ecf6113ac2c6b9",
+  "implementation": "25daf0c8d801ead6a95f24ff2a52fd1db10463c1",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "host": "darwin arm64 macOS 27.2.1",
+  "docker_server": "29.6.1",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_source": "Local python@sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704 (Linux arm64, kernel 6.12.76-linuxkit)",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "suite_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "commands": {
+    "registry": "python3 -B -m scripts.pending_inputs > FRESH_OUTPUT/cases.jsonl",
+    "lint": "ruff check --no-cache scripts/pending*.py tests/test_pending*.py evidence/pending/*.py",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "replay": "python3 -B -m scripts.pending_replay EXTRACTED/run-001 --rows FRESH_OUTPUT/rows.jsonl > FRESH_OUTPUT/replay.json",
+    "recount": "python3 -B evidence/pending/check.py",
+    "compare": "python3 -B - <<'PY'\nimport json\nfrom pathlib import Path\nbase=Path(\"evidence/pending\")\nfull=json.loads((base/\"replay.json\").read_text())\nother=json.loads((base/\"recount.json\").read_text())\nif other!={k:full[k] for k in (\"totals\",\"variation_ppm\")}:\n    raise ValueError(\"recount mismatch\")\nprint(\"Independent recount matched\")\nPY",
+    "raw_archive": "python3 -B - <<'PY'\nfrom pathlib import Path\nfrom zipfile import ZipFile, ZIP_DEFLATED\nfrom scripts.pending_inputs import registry\nimport json\nroot=Path(\"FRESH_OUTPUT\")/\"linux\"\nnames=[\"fixture.log\"]+[\"run-001/\"+n+\".json\" for n in [\"before\",\"after\",\"ingestion\"]]\nnames.extend(f\"run-001/{s['case']}/{entry}\" for s in registry() for entry in (\"ledger.sqlite\",\"trace.json\"))\nassert {p.relative_to(root).as_posix() for p in (root/\"run-001\").rglob(\"*\") if p.is_file()} == set(names[1:])\nlog=(root/\"fixture.log\").read_text().splitlines()\nassert log[:-1]==[s[\"case\"] for s in registry()] and json.loads(log[-1])[\"cpu_delta_usec\"]>0\narchive=Path(\"evidence/pending/raw.zip\")\nwith ZipFile(archive,\"x\",compression=ZIP_DEFLATED) as z:\n    for name in names:\n        data=(root/name).read_bytes()\n        assert all(key not in data for key in [b\"/Users/\",b\"/Volumes/\",b\"ghp_\",b\"github_pat_\",b\"PRIVATE KEY\",b\"sk-proj-\",b\"Bearer \"])\n        z.write(root/name,name)\nwith ZipFile(archive) as z:\n    assert z.testzip() is None and z.namelist()==names\n    print(archive,len(z.namelist()),sum(i.file_size for i in z.infolist()))\nPY",
+    "fixture_in_container": "sh -c 'python -B -m scripts.pending_fixture /out/run-001 > /out/fixture.log 2>&1'",
+    "screen": "python3 -B -m scripts.pending_screen --rows FRESH_OUTPUT/model.jsonl > FRESH_OUTPUT/screen.json",
+    "diagnostic": "python3 -B evidence/pending/diagnose.py",
+    "greedy": "python3 -B -m evidence.pending.greedy",
+    "lock": "shasum -a 256 cohortguard/*.py scripts/*.py tests/*.py research/pending-plan.md evidence/pending/{cases.jsonl,check.py} > FRESH_OUTPUT/locked.sha",
+    "check_lock": "shasum -a 256 -c FRESH_OUTPUT/locked.sha"
+  },
+  "notes": [
+    "Run at repository root using the implementation revision and the pinned local image for measurements. Use the results revision for the exploratory scripts. Create a fresh absolute FRESH_OUTPUT with empty linux and suite subdirectories. REPO is the absolute path of the repository. EXTRACTED is the destination of extracting raw.zip or FRESH_OUTPUT/linux on a new run.",
+    "Generate the registry and compare to evidence/pending/cases.jsonl. Run screen for deterministic model outputs. Append fixture_in_container to suite_template, substituting FRESH_OUTPUT/linux for its output source. The main trial ran once. Separately append tests_in_container with FRESH_OUTPUT/suite as output source. Save host_tests combined output as host-tests.log. Both full suites ran after the measurement.",
+    "To reproduce the published evidence use the commands in PENDING_RESULTS.md. For a new run create a separate disposable checkout without raw.zip. Run raw_archive with FRESH_OUTPUT as the parent of linux. Run replay, save rows.jsonl, replay.json and model.jsonl in that checkout under evidence/pending, save recount output there as recount.json, then run compare, diagnostic and greedy.",
+    "Both queues remain resident. Price assumptions are used by the scheduling rule and model only. All elapsed times are monotonic_ns and the process clock is process_time_ns. No live customer data, held-out queues, host security changes, discarded episodes or repeated Groundhog diagnostics. Modeled counts repeat the same queues over a grid. Additional timing decomposition and greedy comparison are exploratory."
+  ],
+  "ruff": "0.14.5",
+  "start_check_utc": "2027-01-02T06:28:08Z",
+  "end_check_utc": "2027-01-02T06:30:11Z",
+  "locked_sha256": "0fdde3dc58a4dfc0535cb3dd5d4769e400ad6cd093258fa49e5daf70b79d96c8"
+}

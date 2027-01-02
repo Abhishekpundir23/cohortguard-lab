@@ -1,0 +1,662 @@
+{
+  "detail_bytes": 77594624,
+  "intake_ns": 514721876,
+  "losses": [
+    {
+      "case": "case-006",
+      "lost": 32,
+      "rule": "eager",
+      "scenario": "short",
+      "wait": "case-009"
+    },
+    {
+      "case": "case-008",
+      "lost": 36,
+      "rule": "guard",
+      "scenario": "short",
+      "wait": "case-009"
+    },
+    {
+      "case": "case-016",
+      "lost": 53,
+      "rule": "guard",
+      "scenario": "middle",
+      "wait": "case-017"
+    },
+    {
+      "case": "case-019",
+      "lost": 32,
+      "rule": "eager",
+      "scenario": "middle",
+      "wait": "case-017"
+    },
+    {
+      "case": "case-022",
+      "lost": 1,
+      "rule": "cancel",
+      "scenario": "long",
+      "wait": "case-021"
+    },
+    {
+      "case": "case-115",
+      "lost": 8,
+      "rule": "slack",
+      "scenario": "delayed",
+      "wait": "case-117"
+    },
+    {
+      "case": "case-238",
+      "lost": 8,
+      "rule": "cancel",
+      "scenario": "short",
+      "wait": "case-237"
+    },
+    {
+      "case": "case-261",
+      "lost": 1,
+      "rule": "guard",
+      "scenario": "long",
+      "wait": "case-262"
+    },
+    {
+      "case": "case-283",
+      "lost": 8,
+      "rule": "guard",
+      "scenario": "delayed",
+      "wait": "case-284"
+    },
+    {
+      "case": "case-305",
+      "lost": 32,
+      "rule": "eager",
+      "scenario": "middle",
+      "wait": "case-308"
+    },
+    {
+      "case": "case-307",
+      "lost": 36,
+      "rule": "guard",
+      "scenario": "middle",
+      "wait": "case-308"
+    },
+    {
+      "case": "case-309",
+      "lost": 32,
+      "rule": "cancel",
+      "scenario": "middle",
+      "wait": "case-308"
+    },
+    {
+      "case": "case-342",
+      "lost": 26,
+      "rule": "cancel",
+      "scenario": "unrelated",
+      "wait": "case-341"
+    }
+  ],
+  "pairwise": {
+    "cancel": {
+      "eager": {
+        "gain": 3,
+        "loss": 7
+      },
+      "guard": {
+        "gain": 18,
+        "loss": 8
+      },
+      "slack": {
+        "gain": 2,
+        "loss": 9
+      },
+      "wait": {
+        "gain": 78,
+        "loss": 6
+      }
+    },
+    "eager": {
+      "cancel": {
+        "gain": 7,
+        "loss": 3
+      },
+      "guard": {
+        "gain": 15,
+        "loss": 1
+      },
+      "slack": {
+        "gain": 1,
+        "loss": 4
+      },
+      "wait": {
+        "gain": 79,
+        "loss": 3
+      }
+    },
+    "guard": {
+      "cancel": {
+        "gain": 8,
+        "loss": 18
+      },
+      "eager": {
+        "gain": 1,
+        "loss": 15
+      },
+      "slack": {
+        "gain": 2,
+        "loss": 19
+      },
+      "wait": {
+        "gain": 72,
+        "loss": 10
+      }
+    },
+    "slack": {
+      "cancel": {
+        "gain": 9,
+        "loss": 2
+      },
+      "eager": {
+        "gain": 4,
+        "loss": 1
+      },
+      "guard": {
+        "gain": 19,
+        "loss": 2
+      },
+      "wait": {
+        "gain": 80,
+        "loss": 1
+      }
+    },
+    "wait": {
+      "cancel": {
+        "gain": 6,
+        "loss": 78
+      },
+      "eager": {
+        "gain": 3,
+        "loss": 79
+      },
+      "guard": {
+        "gain": 10,
+        "loss": 72
+      },
+      "slack": {
+        "gain": 1,
+        "loss": 80
+      }
+    }
+  },
+  "repeatable": false,
+  "scenarios": {
+    "abort": {
+      "cancel": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 28,
+        "gain": 9,
+        "loss": 0,
+        "timely": 60
+      },
+      "eager": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 27,
+        "gain": 9,
+        "loss": 0,
+        "timely": 60
+      },
+      "guard": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 24,
+        "gain": 9,
+        "loss": 0,
+        "timely": 60
+      },
+      "slack": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 28,
+        "gain": 9,
+        "loss": 0,
+        "timely": 60
+      },
+      "wait": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 51
+      }
+    },
+    "customer": {
+      "cancel": {
+        "authorized": 50,
+        "cases": 10,
+        "early": 41,
+        "gain": 18,
+        "loss": 0,
+        "timely": 50
+      },
+      "eager": {
+        "authorized": 50,
+        "cases": 10,
+        "early": 42,
+        "gain": 18,
+        "loss": 0,
+        "timely": 50
+      },
+      "guard": {
+        "authorized": 50,
+        "cases": 10,
+        "early": 41,
+        "gain": 17,
+        "loss": 0,
+        "timely": 49
+      },
+      "slack": {
+        "authorized": 50,
+        "cases": 10,
+        "early": 42,
+        "gain": 18,
+        "loss": 0,
+        "timely": 50
+      },
+      "wait": {
+        "authorized": 50,
+        "cases": 10,
+        "early": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 32
+      }
+    },
+    "delayed": {
+      "cancel": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 60
+      },
+      "eager": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 60
+      },
+      "guard": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 0,
+        "gain": 0,
+        "loss": 1,
+        "timely": 59
+      },
+      "slack": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 0,
+        "gain": 0,
+        "loss": 1,
+        "timely": 59
+      },
+      "wait": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 60
+      }
+    },
+    "long": {
+      "cancel": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 29,
+        "gain": 36,
+        "loss": 1,
+        "timely": 46
+      },
+      "eager": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 30,
+        "gain": 37,
+        "loss": 0,
+        "timely": 48
+      },
+      "guard": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 25,
+        "gain": 31,
+        "loss": 1,
+        "timely": 41
+      },
+      "slack": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 30,
+        "gain": 37,
+        "loss": 0,
+        "timely": 48
+      },
+      "wait": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 11
+      }
+    },
+    "middle": {
+      "cancel": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 10,
+        "gain": 15,
+        "loss": 1,
+        "timely": 58
+      },
+      "eager": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 13,
+        "gain": 15,
+        "loss": 2,
+        "timely": 57
+      },
+      "guard": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 10,
+        "gain": 14,
+        "loss": 6,
+        "timely": 52
+      },
+      "slack": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 11,
+        "gain": 15,
+        "loss": 0,
+        "timely": 59
+      },
+      "wait": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 44
+      }
+    },
+    "short": {
+      "cancel": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 0,
+        "gain": 0,
+        "loss": 1,
+        "timely": 56
+      },
+      "eager": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 0,
+        "gain": 0,
+        "loss": 1,
+        "timely": 56
+      },
+      "guard": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 0,
+        "gain": 1,
+        "loss": 2,
+        "timely": 56
+      },
+      "slack": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 0,
+        "gain": 1,
+        "loss": 0,
+        "timely": 58
+      },
+      "wait": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 0,
+        "gain": 0,
+        "loss": 0,
+        "timely": 57
+      }
+    },
+    "unrelated": {
+      "cancel": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 9,
+        "gain": 0,
+        "loss": 3,
+        "timely": 57
+      },
+      "eager": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 10,
+        "gain": 0,
+        "loss": 0,
+        "timely": 60
+      },
+      "guard": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 10,
+        "gain": 0,
+        "loss": 0,
+        "timely": 60
+      },
+      "slack": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 10,
+        "gain": 0,
+        "loss": 0,
+        "timely": 60
+      },
+      "wait": {
+        "authorized": 60,
+        "cases": 10,
+        "early": 9,
+        "gain": 0,
+        "loss": 0,
+        "timely": 60
+      }
+    }
+  },
+  "stats": {
+    "cancel": {
+      "before_withdrawal": 89,
+      "captures": 410,
+      "cpu_ns": 5380582465,
+      "denied_bytes": 0,
+      "launched": 140,
+      "observations": 470,
+      "p90_overshoot_ns": 15495000,
+      "p90_plan_ns": 6834,
+      "p90_publication_wait_ns": 4528625,
+      "p90_wall_ns": 324231376,
+      "plan_ns": 313251,
+      "publication_wait_ns": 99786042,
+      "released_bytes": 30070,
+      "setup_ns": 3788755338,
+      "tickets": 3000,
+      "wall_ns": 18693395469,
+      "writer_ns": 13776056008
+    },
+    "eager": {
+      "before_withdrawal": 95,
+      "captures": 410,
+      "cpu_ns": 5313239254,
+      "denied_bytes": 0,
+      "launched": 143,
+      "observations": 460,
+      "p90_overshoot_ns": 13105833,
+      "p90_plan_ns": 6583,
+      "p90_publication_wait_ns": 3827333,
+      "p90_wall_ns": 322525125,
+      "plan_ns": 308411,
+      "publication_wait_ns": 85280124,
+      "released_bytes": 30070,
+      "setup_ns": 3819710915,
+      "tickets": 3010,
+      "wall_ns": 18285153471,
+      "writer_ns": 13380828884
+    },
+    "guard": {
+      "before_withdrawal": 86,
+      "captures": 410,
+      "cpu_ns": 5392607371,
+      "denied_bytes": 0,
+      "launched": 130,
+      "observations": 460,
+      "p90_overshoot_ns": 17528042,
+      "p90_plan_ns": 60750,
+      "p90_publication_wait_ns": 4288500,
+      "p90_wall_ns": 357822417,
+      "plan_ns": 1826004,
+      "publication_wait_ns": 97292168,
+      "released_bytes": 30070,
+      "setup_ns": 4023431164,
+      "tickets": 3010,
+      "wall_ns": 23147479760,
+      "writer_ns": 17747825696
+    },
+    "slack": {
+      "before_withdrawal": 93,
+      "captures": 410,
+      "cpu_ns": 5302940329,
+      "denied_bytes": 0,
+      "launched": 140,
+      "observations": 460,
+      "p90_overshoot_ns": 13720750,
+      "p90_plan_ns": 16250,
+      "p90_publication_wait_ns": 3010208,
+      "p90_wall_ns": 327624292,
+      "plan_ns": 729755,
+      "publication_wait_ns": 64763793,
+      "released_bytes": 30070,
+      "setup_ns": 3872712872,
+      "tickets": 3010,
+      "wall_ns": 18330095886,
+      "writer_ns": 13366315617
+    },
+    "wait": {
+      "before_withdrawal": 9,
+      "captures": 410,
+      "cpu_ns": 5411338740,
+      "denied_bytes": 0,
+      "launched": 0,
+      "observations": 460,
+      "p90_overshoot_ns": 9349416,
+      "p90_plan_ns": 1459,
+      "p90_publication_wait_ns": 1094792,
+      "p90_wall_ns": 426737500,
+      "plan_ns": 71042,
+      "publication_wait_ns": 15152253,
+      "released_bytes": 30070,
+      "setup_ns": 3817267170,
+      "tickets": 3010,
+      "wall_ns": 23384828049,
+      "writer_ns": 13438175677
+    }
+  },
+  "totals": {
+    "cancel": {
+      "authorized": 410,
+      "cases": 70,
+      "early": 117,
+      "gain": 78,
+      "loss": 6,
+      "timely": 387
+    },
+    "eager": {
+      "authorized": 410,
+      "cases": 70,
+      "early": 122,
+      "gain": 79,
+      "loss": 3,
+      "timely": 391
+    },
+    "guard": {
+      "authorized": 410,
+      "cases": 70,
+      "early": 110,
+      "gain": 72,
+      "loss": 10,
+      "timely": 377
+    },
+    "slack": {
+      "authorized": 410,
+      "cases": 70,
+      "early": 121,
+      "gain": 80,
+      "loss": 1,
+      "timely": 394
+    },
+    "wait": {
+      "authorized": 410,
+      "cases": 70,
+      "early": 9,
+      "gain": 0,
+      "loss": 0,
+      "timely": 315
+    }
+  },
+  "usage": {
+    "cpu_delta_usec": 29151637,
+    "cpu_stat_delta": {
+      "burst_usec": 0,
+      "nice_usec": 0,
+      "nr_bursts": 0,
+      "nr_periods": 1205,
+      "nr_throttled": 0,
+      "system_usec": 4400458,
+      "throttled_usec": 0,
+      "usage_usec": 29151637,
+      "user_usec": 24751178
+    },
+    "cpu_total_usec": 29368885,
+    "limits": {
+      "cpu.max": "100000 100000",
+      "memory.max": 268435456,
+      "pids.max": 64
+    },
+    "memory_events_delta": {
+      "high": 0,
+      "low": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_group_kill": 0,
+      "oom_kill": 0
+    },
+    "memory_peak_bytes": 99717120,
+    "pids_peak": 6
+  },
+  "variation_ppm": {
+    "cancel": 163845,
+    "eager": 117306,
+    "guard": 179393,
+    "slack": 135590,
+    "wait": 105335
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "different": [
+    {
+      "greedy": [
+        5,
+        1
+      ],
+      "guard": [
+        1,
+        4
+      ],
+      "index": 3,
+      "notice": "VX"
+    },
+    {
+      "greedy": [
+        2,
+        3
+      ],
+      "guard": [
+        3,
+        1
+      ],
+      "index": 6,
+      "notice": "VY"
+    },
+    {
+      "greedy": [
+        3,
+        4
+      ],
+      "guard": [
+        3,
+        5
+      ],
+      "index": 37,
+      "notice": "VX"
+    },
+    {
+      "greedy": [
+        2,
+        4
+      ],
+      "guard": [
+        2,
+        5
+      ],
+      "index": 43,
+      "notice": "VX"
+    },
+    {
+      "greedy": [
+        3,
+        1
+      ],
+      "guard": [
+        3,
+        4
+      ],
+      "index": 67,
+      "notice": "VX"
+    },
+    {
+      "greedy": [
+        3,
+        1
+      ],
+      "guard": [
+        3,
+        2
+      ],
+      "index": 76,
+      "notice": "VY"
+    },
+    {
+      "greedy": [
+        2,
+        1
+      ],
+      "guard": [
+        1,
+        5
+      ],
+      "index": 78,
+      "notice": "VY"
+    },
+    {
+      "greedy": [
+        2,
+        1
+      ],
+      "guard": [
+        2,
+        4
+      ],
+      "index": 86,
+      "notice": "VX"
+    },
+    {
+      "greedy": [
+        4,
+        5
+      ],
+      "guard": [
+        4,
+        1
+      ],
+      "index": 92,
+      "notice": "VX"
+    },
+    {
+      "greedy": [
+        5,
+        2
+      ],
+      "guard": [
+        5,
+        4
+      ],
+      "index": 93,
+      "notice": "VX"
+    },
+    {
+      "greedy": [
+        2,
+        4
+      ],
+      "guard": [
+        2,
+        3
+      ],
+      "index": 97,
+      "notice": "VX"
+    },
+    {
+      "greedy": [
+        2,
+        3
+      ],
+      "guard": [
+        2,
+        4
+      ],
+      "index": 119,
+      "notice": "VX"
+    },
+    {
+      "greedy": [
+        3,
+        2
+      ],
+      "guard": [
+        2,
+        1
+      ],
+      "index": 121,
+      "notice": "VY"
+    }
+  ],
+  "stats": {
+    "cases": 56832,
+    "distinct": 13,
+    "gain_vs_guard": 1134,
+    "gain_vs_wait": 76754,
+    "loss_vs_guard": 637,
+    "loss_vs_wait": 0,
+    "plans": 256,
+    "timely": 314494
+  }
+}

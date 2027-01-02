@@ -1,0 +1,51 @@
+{
+  "totals": {
+    "cancel": {
+      "authorized": 410,
+      "cases": 70,
+      "early": 117,
+      "gain": 78,
+      "loss": 6,
+      "timely": 387
+    },
+    "eager": {
+      "authorized": 410,
+      "cases": 70,
+      "early": 122,
+      "gain": 79,
+      "loss": 3,
+      "timely": 391
+    },
+    "guard": {
+      "authorized": 410,
+      "cases": 70,
+      "early": 110,
+      "gain": 72,
+      "loss": 10,
+      "timely": 377
+    },
+    "slack": {
+      "authorized": 410,
+      "cases": 70,
+      "early": 121,
+      "gain": 80,
+      "loss": 1,
+      "timely": 394
+    },
+    "wait": {
+      "authorized": 410,
+      "cases": 70,
+      "early": 9,
+      "gain": 0,
+      "loss": 0,
+      "timely": 315
+    }
+  },
+  "variation_ppm": {
+    "cancel": 163845,
+    "eager": 117306,
+    "guard": 179393,
+    "slack": 135590,
+    "wait": 105335
+  }
+}

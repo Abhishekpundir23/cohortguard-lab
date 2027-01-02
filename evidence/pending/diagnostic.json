@@ -1,0 +1,914 @@
+{
+  "guard_losses": [
+    {
+      "customer": "C",
+      "delta_ns": 83840541,
+      "due_ns": 316000000,
+      "guard": "case-008",
+      "guard_late_ns": 39281542,
+      "guard_minus_wait_ns": {
+        "blocked": 51910042,
+        "opening": 7950500,
+        "remainder": 16730582,
+        "resolution": 7249417
+      },
+      "scenario": "short",
+      "wait": "case-009",
+      "wait_margin_ns": 44558999
+    },
+    {
+      "customer": "F",
+      "delta_ns": 71331834,
+      "due_ns": 268000000,
+      "guard": "case-008",
+      "guard_late_ns": 27335001,
+      "guard_minus_wait_ns": {
+        "blocked": 51910042,
+        "opening": 7950500,
+        "remainder": 4221875,
+        "resolution": 7249417
+      },
+      "scenario": "short",
+      "wait": "case-009",
+      "wait_margin_ns": 43996833
+    },
+    {
+      "customer": "A",
+      "delta_ns": 1521116917,
+      "due_ns": 212000000,
+      "guard": "case-016",
+      "guard_late_ns": 1447474292,
+      "guard_minus_wait_ns": {
+        "blocked": 35950458,
+        "opening": 62936500,
+        "remainder": 1413070751,
+        "resolution": 9159208
+      },
+      "scenario": "middle",
+      "wait": "case-017",
+      "wait_margin_ns": 73642625
+    },
+    {
+      "customer": "C",
+      "delta_ns": 3862097502,
+      "due_ns": 316000000,
+      "guard": "case-016",
+      "guard_late_ns": 3833440377,
+      "guard_minus_wait_ns": {
+        "blocked": 35950458,
+        "opening": 62936500,
+        "remainder": 3754051336,
+        "resolution": 9159208
+      },
+      "scenario": "middle",
+      "wait": "case-017",
+      "wait_margin_ns": 28657125
+    },
+    {
+      "customer": "E",
+      "delta_ns": 3860153126,
+      "due_ns": 244000000,
+      "guard": "case-016",
+      "guard_late_ns": 3803060418,
+      "guard_minus_wait_ns": {
+        "blocked": 35950458,
+        "opening": 62936500,
+        "remainder": 3752106960,
+        "resolution": 9159208
+      },
+      "scenario": "middle",
+      "wait": "case-017",
+      "wait_margin_ns": 57092708
+    },
+    {
+      "customer": "F",
+      "delta_ns": 3862986626,
+      "due_ns": 268000000,
+      "guard": "case-016",
+      "guard_late_ns": 3837378043,
+      "guard_minus_wait_ns": {
+        "blocked": 35950458,
+        "opening": 62936500,
+        "remainder": 3754940460,
+        "resolution": 9159208
+      },
+      "scenario": "middle",
+      "wait": "case-017",
+      "wait_margin_ns": 25608583
+    },
+    {
+      "customer": "A",
+      "delta_ns": 6017541,
+      "due_ns": 212000000,
+      "guard": "case-261",
+      "guard_late_ns": 2083083,
+      "guard_minus_wait_ns": {
+        "blocked": 0,
+        "opening": 302583,
+        "remainder": 6523208,
+        "resolution": -808250
+      },
+      "scenario": "long",
+      "wait": "case-262",
+      "wait_margin_ns": 3934458
+    },
+    {
+      "customer": "D",
+      "delta_ns": 74204500,
+      "due_ns": 340000000,
+      "guard": "case-283",
+      "guard_late_ns": 17817917,
+      "guard_minus_wait_ns": {
+        "blocked": 0,
+        "opening": -1918876,
+        "remainder": 76193917,
+        "resolution": -70541
+      },
+      "scenario": "delayed",
+      "wait": "case-284",
+      "wait_margin_ns": 56386583
+    },
+    {
+      "customer": "C",
+      "delta_ns": 25638417,
+      "due_ns": 316000000,
+      "guard": "case-307",
+      "guard_late_ns": 934292,
+      "guard_minus_wait_ns": {
+        "blocked": 14374583,
+        "opening": 1343417,
+        "remainder": 778166,
+        "resolution": 9142251
+      },
+      "scenario": "middle",
+      "wait": "case-308",
+      "wait_margin_ns": 24704125
+    },
+    {
+      "customer": "F",
+      "delta_ns": 27977792,
+      "due_ns": 268000000,
+      "guard": "case-307",
+      "guard_late_ns": 5221667,
+      "guard_minus_wait_ns": {
+        "blocked": 14374583,
+        "opening": 1343417,
+        "remainder": 3117541,
+        "resolution": 9142251
+      },
+      "scenario": "middle",
+      "wait": "case-308",
+      "wait_margin_ns": 22756125
+    }
+  ],
+  "guard_service": {
+    "D4": {
+      "max_ns": 45877500,
+      "median_ns": 35188187.5,
+      "n": 16,
+      "p90_ns": 43569166
+    },
+    "D6": {
+      "max_ns": 56034583,
+      "median_ns": 41364896.0,
+      "n": 30,
+      "p90_ns": 47860584
+    },
+    "D8": {
+      "max_ns": 241582708,
+      "median_ns": 45562437.5,
+      "n": 64,
+      "p90_ns": 61536958
+    },
+    "V": {
+      "max_ns": 51379750,
+      "median_ns": 28928355.0,
+      "n": 20,
+      "p90_ns": 34181042
+    },
+    "opening": {
+      "max_ns": 74503250,
+      "median_ns": 9920374.5,
+      "n": 50,
+      "p90_ns": 13206875
+    },
+    "plan": {
+      "max_ns": 75750,
+      "median_ns": 28479.0,
+      "n": 50,
+      "p90_ns": 61208
+    },
+    "remaining_at_visibility": {
+      "max_ns": 126681375,
+      "median_ns": 0.0,
+      "n": 130,
+      "p90_ns": 18120250
+    }
+  },
+  "guard_vs_eager": {
+    "control": {
+      "cases": 20,
+      "gain": 0,
+      "loss": 1,
+      "same_launches": 20
+    },
+    "different": {
+      "cases": 20,
+      "gain": 1,
+      "loss": 13,
+      "same_launches": 0
+    },
+    "equal": {
+      "cases": 30,
+      "gain": 0,
+      "loss": 1,
+      "same_launches": 28
+    }
+  },
+  "loss_pairs": {
+    "case-008": {
+      "commit_ns": 203877458,
+      "cpu_ns": 122406564,
+      "index": 6,
+      "launched": [
+        3
+      ],
+      "max_commit_ns": 11637375,
+      "wall_ns": 440477667
+    },
+    "case-009": {
+      "commit_ns": 184700790,
+      "cpu_ns": 108107357,
+      "index": 6,
+      "launched": [],
+      "max_commit_ns": 7616833,
+      "wall_ns": 394697417
+    },
+    "case-016": {
+      "commit_ns": 3921533914,
+      "cpu_ns": 132582442,
+      "index": 6,
+      "launched": [
+        3
+      ],
+      "max_commit_ns": 356272750,
+      "wall_ns": 4197376043
+    },
+    "case-017": {
+      "commit_ns": 165891669,
+      "cpu_ns": 110274556,
+      "index": 6,
+      "launched": [],
+      "max_commit_ns": 5733292,
+      "wall_ns": 383171750
+    },
+    "case-261": {
+      "commit_ns": 158411915,
+      "cpu_ns": 93036482,
+      "index": 6,
+      "launched": [
+        3,
+        1
+      ],
+      "max_commit_ns": 5544209,
+      "wall_ns": 339877875
+    },
+    "case-262": {
+      "commit_ns": 159359876,
+      "cpu_ns": 114276147,
+      "index": 6,
+      "launched": [],
+      "max_commit_ns": 5449041,
+      "wall_ns": 446304542
+    },
+    "case-283": {
+      "commit_ns": 168621791,
+      "cpu_ns": 113544335,
+      "index": 0,
+      "launched": [],
+      "max_commit_ns": 6740084,
+      "wall_ns": 357822417
+    },
+    "case-284": {
+      "commit_ns": 163037872,
+      "cpu_ns": 89950618,
+      "index": 0,
+      "launched": [],
+      "max_commit_ns": 9290541,
+      "wall_ns": 283624459
+    },
+    "case-307": {
+      "commit_ns": 184689247,
+      "cpu_ns": 99439444,
+      "index": 6,
+      "launched": [
+        3,
+        1
+      ],
+      "max_commit_ns": 6372416,
+      "wall_ns": 316944917
+    },
+    "case-308": {
+      "commit_ns": 180605668,
+      "cpu_ns": 97662993,
+      "index": 6,
+      "launched": [],
+      "max_commit_ns": 6990958,
+      "wall_ns": 381513833
+    }
+  },
+  "matched": [
+    {
+      "eager": "case-002",
+      "guard": "case-004",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-000"
+    },
+    {
+      "eager": "case-006",
+      "guard": "case-008",
+      "guard_gain": 8,
+      "guard_loss": 36,
+      "plan": "different",
+      "wait": "case-009"
+    },
+    {
+      "eager": "case-010",
+      "guard": "case-012",
+      "guard_gain": 22,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-013"
+    },
+    {
+      "eager": "case-019",
+      "guard": "case-016",
+      "guard_gain": 8,
+      "guard_loss": 53,
+      "plan": "different",
+      "wait": "case-017"
+    },
+    {
+      "eager": "case-023",
+      "guard": "case-020",
+      "guard_gain": 62,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-021"
+    },
+    {
+      "eager": "case-027",
+      "guard": "case-029",
+      "guard_gain": 10,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-025"
+    },
+    {
+      "eager": "case-031",
+      "guard": "case-033",
+      "guard_gain": 10,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-034"
+    },
+    {
+      "eager": "case-035",
+      "guard": "case-037",
+      "guard_gain": 10,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-038"
+    },
+    {
+      "eager": "case-044",
+      "guard": "case-041",
+      "guard_gain": 8,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-042"
+    },
+    {
+      "eager": "case-048",
+      "guard": "case-045",
+      "guard_gain": 44,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-046"
+    },
+    {
+      "eager": "case-052",
+      "guard": "case-054",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-050"
+    },
+    {
+      "eager": "case-056",
+      "guard": "case-058",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-059"
+    },
+    {
+      "eager": "case-060",
+      "guard": "case-062",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-063"
+    },
+    {
+      "eager": "case-069",
+      "guard": "case-066",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-067"
+    },
+    {
+      "eager": "case-073",
+      "guard": "case-070",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-071"
+    },
+    {
+      "eager": "case-077",
+      "guard": "case-079",
+      "guard_gain": 30,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-075"
+    },
+    {
+      "eager": "case-081",
+      "guard": "case-083",
+      "guard_gain": 10,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-084"
+    },
+    {
+      "eager": "case-085",
+      "guard": "case-087",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-088"
+    },
+    {
+      "eager": "case-094",
+      "guard": "case-091",
+      "guard_gain": 2,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-092"
+    },
+    {
+      "eager": "case-098",
+      "guard": "case-095",
+      "guard_gain": 8,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-096"
+    },
+    {
+      "eager": "case-102",
+      "guard": "case-104",
+      "guard_gain": 10,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-100"
+    },
+    {
+      "eager": "case-106",
+      "guard": "case-108",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-109"
+    },
+    {
+      "eager": "case-110",
+      "guard": "case-112",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-113"
+    },
+    {
+      "eager": "case-119",
+      "guard": "case-116",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-117"
+    },
+    {
+      "eager": "case-123",
+      "guard": "case-120",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-121"
+    },
+    {
+      "eager": "case-126",
+      "guard": "case-128",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-129"
+    },
+    {
+      "eager": "case-130",
+      "guard": "case-132",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-133"
+    },
+    {
+      "eager": "case-139",
+      "guard": "case-136",
+      "guard_gain": 8,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-137"
+    },
+    {
+      "eager": "case-144",
+      "guard": "case-141",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-142"
+    },
+    {
+      "eager": "case-148",
+      "guard": "case-145",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-146"
+    },
+    {
+      "eager": "case-152",
+      "guard": "case-154",
+      "guard_gain": 8,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-150"
+    },
+    {
+      "eager": "case-156",
+      "guard": "case-158",
+      "guard_gain": 10,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-159"
+    },
+    {
+      "eager": "case-160",
+      "guard": "case-162",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-163"
+    },
+    {
+      "eager": "case-169",
+      "guard": "case-166",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-167"
+    },
+    {
+      "eager": "case-173",
+      "guard": "case-170",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-171"
+    },
+    {
+      "eager": "case-177",
+      "guard": "case-179",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-175"
+    },
+    {
+      "eager": "case-180",
+      "guard": "case-182",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-183"
+    },
+    {
+      "eager": "case-189",
+      "guard": "case-186",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-187"
+    },
+    {
+      "eager": "case-193",
+      "guard": "case-190",
+      "guard_gain": 8,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-191"
+    },
+    {
+      "eager": "case-197",
+      "guard": "case-199",
+      "guard_gain": 10,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-195"
+    },
+    {
+      "eager": "case-201",
+      "guard": "case-203",
+      "guard_gain": 30,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-204"
+    },
+    {
+      "eager": "case-205",
+      "guard": "case-207",
+      "guard_gain": 10,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-208"
+    },
+    {
+      "eager": "case-210",
+      "guard": "case-212",
+      "guard_gain": 10,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-213"
+    },
+    {
+      "eager": "case-219",
+      "guard": "case-216",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-217"
+    },
+    {
+      "eager": "case-223",
+      "guard": "case-220",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-221"
+    },
+    {
+      "eager": "case-227",
+      "guard": "case-229",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-225"
+    },
+    {
+      "eager": "case-231",
+      "guard": "case-233",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-234"
+    },
+    {
+      "eager": "case-239",
+      "guard": "case-236",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-237"
+    },
+    {
+      "eager": "case-243",
+      "guard": "case-240",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-241"
+    },
+    {
+      "eager": "case-247",
+      "guard": "case-249",
+      "guard_gain": 8,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-245"
+    },
+    {
+      "eager": "case-251",
+      "guard": "case-253",
+      "guard_gain": 10,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-254"
+    },
+    {
+      "eager": "case-255",
+      "guard": "case-257",
+      "guard_gain": 30,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-258"
+    },
+    {
+      "eager": "case-264",
+      "guard": "case-261",
+      "guard_gain": 10,
+      "guard_loss": 1,
+      "plan": "different",
+      "wait": "case-262"
+    },
+    {
+      "eager": "case-268",
+      "guard": "case-265",
+      "guard_gain": 26,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-266"
+    },
+    {
+      "eager": "case-272",
+      "guard": "case-274",
+      "guard_gain": 2,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-270"
+    },
+    {
+      "eager": "case-276",
+      "guard": "case-278",
+      "guard_gain": 26,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-279"
+    },
+    {
+      "eager": "case-281",
+      "guard": "case-283",
+      "guard_gain": 0,
+      "guard_loss": 8,
+      "plan": "control",
+      "wait": "case-284"
+    },
+    {
+      "eager": "case-285",
+      "guard": "case-287",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-288"
+    },
+    {
+      "eager": "case-293",
+      "guard": "case-290",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-291"
+    },
+    {
+      "eager": "case-297",
+      "guard": "case-299",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-295"
+    },
+    {
+      "eager": "case-301",
+      "guard": "case-303",
+      "guard_gain": 8,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-304"
+    },
+    {
+      "eager": "case-305",
+      "guard": "case-307",
+      "guard_gain": 10,
+      "guard_loss": 36,
+      "plan": "different",
+      "wait": "case-308"
+    },
+    {
+      "eager": "case-314",
+      "guard": "case-311",
+      "guard_gain": 30,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-312"
+    },
+    {
+      "eager": "case-318",
+      "guard": "case-315",
+      "guard_gain": 10,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-316"
+    },
+    {
+      "eager": "case-322",
+      "guard": "case-324",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-320"
+    },
+    {
+      "eager": "case-326",
+      "guard": "case-328",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "different",
+      "wait": "case-329"
+    },
+    {
+      "eager": "case-330",
+      "guard": "case-332",
+      "guard_gain": 8,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-333"
+    },
+    {
+      "eager": "case-339",
+      "guard": "case-336",
+      "guard_gain": 2,
+      "guard_loss": 0,
+      "plan": "equal",
+      "wait": "case-337"
+    },
+    {
+      "eager": "case-343",
+      "guard": "case-340",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-341"
+    },
+    {
+      "eager": "case-347",
+      "guard": "case-349",
+      "guard_gain": 0,
+      "guard_loss": 0,
+      "plan": "control",
+      "wait": "case-345"
+    }
+  ],
+  "overshoot": {
+    "cancel": {
+      "max_ns": 26054625,
+      "median_ns": 6473479.0,
+      "n": 50,
+      "p90_ns": 17521458
+    },
+    "eager": {
+      "max_ns": 21651459,
+      "median_ns": 7691333.5,
+      "n": 50,
+      "p90_ns": 14034042
+    },
+    "guard": {
+      "max_ns": 102570625,
+      "median_ns": 8578479.0,
+      "n": 50,
+      "p90_ns": 19698375
+    },
+    "slack": {
+      "max_ns": 21598458,
+      "median_ns": 6454208.5,
+      "n": 50,
+      "p90_ns": 14733041
+    },
+    "wait": {
+      "max_ns": 11681666,
+      "median_ns": 5322375.0,
+      "n": 50,
+      "p90_ns": 9367959
+    }
+  }
+}
