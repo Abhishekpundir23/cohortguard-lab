@@ -1,0 +1,1350 @@
+{
+  "details": {
+    "cancel": {
+      "alternatives": {
+        "before_capture": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_commit": {
+          "deletion": 2,
+          "savings": {
+            "0": {
+              "first_restored": 1,
+              "restored": 2
+            },
+            "100000": {
+              "first_restored": 1,
+              "restored": 2
+            },
+            "1000000": {
+              "first_restored": 1,
+              "restored": 2
+            },
+            "5000000": {
+              "first_restored": 1,
+              "restored": 1
+            }
+          }
+        },
+        "before_compute": {
+          "deletion": 1,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_observe": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_retire": {
+          "deletion": 1,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 1
+            }
+          }
+        },
+        "before_start": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_transfer": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "boundary": {
+          "deletion": 3,
+          "savings": {
+            "0": {
+              "first_restored": 1,
+              "restored": 2
+            },
+            "100000": {
+              "first_restored": 1,
+              "restored": 2
+            },
+            "1000000": {
+              "first_restored": 1,
+              "restored": 2
+            },
+            "5000000": {
+              "first_restored": 1,
+              "restored": 2
+            }
+          }
+        },
+        "compute": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "immediate": {
+          "deletion": 3,
+          "savings": {
+            "0": {
+              "first_restored": 1,
+              "restored": 2
+            },
+            "100000": {
+              "first_restored": 1,
+              "restored": 2
+            },
+            "1000000": {
+              "first_restored": 1,
+              "restored": 2
+            },
+            "5000000": {
+              "first_restored": 1,
+              "restored": 2
+            }
+          }
+        },
+        "writer": {
+          "deletion": 2,
+          "savings": {
+            "0": {
+              "first_restored": 1,
+              "restored": 2
+            },
+            "100000": {
+              "first_restored": 1,
+              "restored": 2
+            },
+            "1000000": {
+              "first_restored": 1,
+              "restored": 2
+            },
+            "5000000": {
+              "first_restored": 1,
+              "restored": 2
+            }
+          }
+        }
+      },
+      "flags": {
+        "future_writer": 30,
+        "in_compute": 0,
+        "in_ticket": 32,
+        "in_transaction": 2
+      },
+      "location": {
+        "commit": 2,
+        "open": 30
+      }
+    },
+    "eager": {
+      "alternatives": {
+        "before_capture": {
+          "deletion": 2,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 2
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 2
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 2
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 2
+            }
+          }
+        },
+        "before_commit": {
+          "deletion": 1,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_compute": {
+          "deletion": 2,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 2
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 2
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 2
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 2
+            }
+          }
+        },
+        "before_observe": {
+          "deletion": 1,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 1
+            }
+          }
+        },
+        "before_retire": {
+          "deletion": 2,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 2
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 2
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 2
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 1
+            }
+          }
+        },
+        "before_start": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_transfer": {
+          "deletion": 1,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 1
+            }
+          }
+        },
+        "boundary": {
+          "deletion": 3,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 2
+            }
+          }
+        },
+        "compute": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "immediate": {
+          "deletion": 3,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 3
+            }
+          }
+        },
+        "writer": {
+          "deletion": 3,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 2
+            }
+          }
+        }
+      },
+      "flags": {
+        "future_writer": 23,
+        "in_compute": 0,
+        "in_ticket": 31,
+        "in_transaction": 3
+      },
+      "location": {
+        "commit": 3,
+        "open": 28
+      }
+    },
+    "guard": {
+      "alternatives": {
+        "before_capture": {
+          "deletion": 1,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_commit": {
+          "deletion": 2,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 2
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 2
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 2
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 1
+            }
+          }
+        },
+        "before_compute": {
+          "deletion": 2,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 1
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 1
+            }
+          }
+        },
+        "before_observe": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_retire": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_start": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_transfer": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "boundary": {
+          "deletion": 4,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 2
+            }
+          }
+        },
+        "compute": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "immediate": {
+          "deletion": 4,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 3
+            }
+          }
+        },
+        "writer": {
+          "deletion": 3,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 3
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 2
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 1
+            }
+          }
+        }
+      },
+      "flags": {
+        "future_writer": 25,
+        "in_compute": 0,
+        "in_ticket": 30,
+        "in_transaction": 1
+      },
+      "location": {
+        "commit": 1,
+        "open": 29
+      }
+    },
+    "slack": {
+      "alternatives": {
+        "before_capture": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_commit": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_compute": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_observe": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_retire": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_start": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_transfer": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "boundary": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "compute": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "immediate": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "writer": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        }
+      },
+      "flags": {
+        "future_writer": 20,
+        "in_compute": 0,
+        "in_ticket": 29,
+        "in_transaction": 1
+      },
+      "location": {
+        "commit": 1,
+        "open": 28
+      }
+    },
+    "wait": {
+      "alternatives": {
+        "before_capture": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_commit": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_compute": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_observe": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_retire": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_start": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "before_transfer": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "boundary": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "compute": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "immediate": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        },
+        "writer": {
+          "deletion": 0,
+          "savings": {
+            "0": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "100000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "1000000": {
+              "first_restored": 0,
+              "restored": 0
+            },
+            "5000000": {
+              "first_restored": 0,
+              "restored": 0
+            }
+          }
+        }
+      },
+      "flags": {},
+      "location": {}
+    }
+  },
+  "fees_ns": [
+    0,
+    100000,
+    1000000,
+    5000000
+  ],
+  "losses": [
+    "case-006",
+    "case-008",
+    "case-016",
+    "case-019",
+    "case-022",
+    "case-115",
+    "case-238",
+    "case-261",
+    "case-283",
+    "case-305",
+    "case-307",
+    "case-309",
+    "case-342"
+  ],
+  "oracle_checks": 5368,
+  "recount": {
+    "cancel": {
+      "blocked": 32,
+      "boundary": 3,
+      "cases": 70,
+      "compute": 0,
+      "duration_ns": 668183001,
+      "immediate": 3,
+      "losses": 6,
+      "matching": 50,
+      "stages_ns": {
+        "admission": 0,
+        "begin": 5739001,
+        "close": 7024875,
+        "commit": 387631504,
+        "compute": 140232043,
+        "execute": 113236412,
+        "open": 13169540,
+        "other": 948503,
+        "release": 201123
+      }
+    },
+    "eager": {
+      "blocked": 31,
+      "boundary": 3,
+      "cases": 70,
+      "compute": 0,
+      "duration_ns": 649859212,
+      "immediate": 3,
+      "losses": 3,
+      "matching": 50,
+      "stages_ns": {
+        "admission": 0,
+        "begin": 4954824,
+        "close": 12182836,
+        "commit": 424822127,
+        "compute": 105723834,
+        "execute": 89423209,
+        "open": 11672425,
+        "other": 897338,
+        "release": 182619
+      }
+    },
+    "guard": {
+      "blocked": 30,
+      "boundary": 4,
+      "cases": 70,
+      "compute": 0,
+      "duration_ns": 719385041,
+      "immediate": 4,
+      "losses": 10,
+      "matching": 50,
+      "stages_ns": {
+        "admission": 0,
+        "begin": 5393377,
+        "close": 9582593,
+        "commit": 471852950,
+        "compute": 108654251,
+        "execute": 109799582,
+        "open": 12849332,
+        "other": 1017039,
+        "release": 235917
+      }
+    },
+    "slack": {
+      "blocked": 29,
+      "boundary": 0,
+      "cases": 70,
+      "compute": 0,
+      "duration_ns": 459484124,
+      "immediate": 0,
+      "losses": 1,
+      "matching": 50,
+      "stages_ns": {
+        "admission": 0,
+        "begin": 5120917,
+        "close": 6320755,
+        "commit": 322791332,
+        "compute": 44855293,
+        "execute": 68348708,
+        "open": 11220625,
+        "other": 695871,
+        "release": 130623
+      }
+    },
+    "wait": {
+      "blocked": 0,
+      "boundary": 0,
+      "cases": 70,
+      "compute": 0,
+      "duration_ns": 0,
+      "immediate": 0,
+      "losses": 0,
+      "matching": 50,
+      "stages_ns": {
+        "admission": 0,
+        "begin": 0,
+        "close": 0,
+        "commit": 0,
+        "compute": 0,
+        "execute": 0,
+        "open": 0,
+        "other": 0,
+        "release": 0
+      }
+    }
+  }
+}

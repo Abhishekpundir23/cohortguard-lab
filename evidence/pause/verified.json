@@ -1,0 +1,51 @@
+{
+  "cases": [
+    "case-006",
+    "case-008",
+    "case-019",
+    "case-022",
+    "case-305",
+    "case-307",
+    "case-309"
+  ],
+  "effects": {
+    "original": 42,
+    "pause": 42,
+    "withdraw": 35
+  },
+  "refusals": {
+    "commit": 4,
+    "observe": 1,
+    "revalidate": 2
+  },
+  "usage": {
+    "cpu_delta_usec": 5931083,
+    "cpu_stat_delta": {
+      "burst_usec": 0,
+      "nice_usec": 0,
+      "nr_bursts": 0,
+      "nr_periods": 133,
+      "nr_throttled": 0,
+      "system_usec": 663189,
+      "throttled_usec": 0,
+      "usage_usec": 5931083,
+      "user_usec": 5267895
+    },
+    "cpu_total_usec": 6326346,
+    "limits": {
+      "cpu.max": "100000 100000",
+      "memory.max": 268435456,
+      "pids.max": 64
+    },
+    "memory_events_delta": {
+      "high": 0,
+      "low": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_group_kill": 0,
+      "oom_kill": 0
+    },
+    "memory_peak_bytes": 150732800,
+    "pids_peak": 6
+  }
+}

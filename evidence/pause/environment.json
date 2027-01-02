@@ -1,0 +1,40 @@
+{
+  "date_utc": "2027-01-02",
+  "base_commit": "193ee991f61e107f0ed477193c5747b1e4a8be5f",
+  "plan_commit": "4724b984135f307b6265e317d9dd4f4033b3bcde",
+  "implementation": "d5bd34d2a40913a6f5a71df924ac4399acf527f9",
+  "host": "darwin arm64 macOS 27.2.1",
+  "host_python": "3.12.13",
+  "host_sqlite": "3.53.4",
+  "ruff": "0.14.5",
+  "docker_server": "29.6.1",
+  "image_id": "sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "image_source": "Local python@sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704 (Linux arm64, kernel 6.12.76-linuxkit)",
+  "image_python": "3.12.15",
+  "image_sqlite": "3.46.1",
+  "started_check_utc": "2027-01-02T06:43:22Z",
+  "ended_check_utc": "2027-01-02T06:43:37Z",
+  "source_list_sha256": "76a650663a933715d00ce07c556e47f8019a1d86c0183a9597af77a7bc1a7f60",
+  "commands": {
+    "lint": "ruff check --no-cache scripts/pause*.py evidence/pause/*.py tests/test_pause.py",
+    "recount": "python3 -B evidence/pause/check.py > FRESH_OUTPUT/recount.json",
+    "replay": "python3 -B -m scripts.pause_replay --recount FRESH_OUTPUT/recount.json --rows FRESH_OUTPUT/rows.jsonl > FRESH_OUTPUT/replay.json",
+    "conformance": "sh -c 'python -B -m scripts.pause_conformance /out/checks > /out/functional.log 2>&1'",
+    "verify": "python3 -B -m scripts.pause_verify EXTRACTED/checks > FRESH_OUTPUT/verified.json",
+    "tests_in_container": "sh -c 'python -B -m unittest discover -s tests -v > /out/linux-tests.log 2>&1'",
+    "host_tests": "python3 -B -m unittest discover -s tests -v",
+    "small": "python3 -B - <<'PY'\nfrom scripts.pause_conformance import inputs, analyze, execute, MODES, intake, schedule\nfrom pathlib import Path\nfrom tempfile import TemporaryDirectory\npools={}\nwith TemporaryDirectory() as tmp:\n for spec,row,ref,t in inputs():\n  r=analyze(spec,row,ref,t)\n  if r[\"results\"].get(\"boundary\",{}).get(\"moves\",{}).get(\"0\"):\n   p=schedule(t,r)\n   if spec[\"index\"] not in pools: pools[spec[\"index\"]]=intake(spec,small=True)[0]\n   print(spec[\"case\"],p['boundary'],[execute(Path(tmp)/(spec[\"case\"]+\"-\"+m+\".sqlite\"),t,p,pools[spec[\"index\"]],m,True)['refused'] for m in MODES])\nPY",
+    "archive": "python3 -B - <<'PY'\nfrom pathlib import Path\nimport json\nfrom zipfile import ZipFile, ZIP_DEFLATED\nroot=Path(\"FRESH_OUTPUT/linux\")\ninfo=json.loads((root/\"checks\"/\"observations.json\").read_text())\nlog=json.loads((root/\"functional.log\").read_text())\nassert log[\"cases\"]==[c[\"case\"] for c in info[\"checks\"]]\nnames=[\"functional.log\",\"checks/observations.json\"]\nnames.extend(f\"checks/{c['case']}/{m}.sqlite\" for c in info[\"checks\"] for m in (\"original\",\"pause\",\"withdraw\"))\nassert set(names)=={p.relative_to(root).as_posix() for p in root.rglob(\"*\") if p.is_file()}\ndest=Path(\"evidence/pause/functional.zip\")\nwith ZipFile(dest,\"x\",compression=ZIP_DEFLATED) as z:\n    for name in names:\n        data=(root/name).read_bytes()\n        assert all(p not in data for p in (b\"/Users/\",b\"/Volumes/\",b\"ghp_\",b\"github_pat_\",b\"PRIVATE KEY\",b\"sk-proj-\",b\"Bearer \"))\n        z.write(root/name,name)\nwith ZipFile(dest) as z:\n    assert z.testzip() is None and z.namelist()==names\n    print(dest,len(names),sum(i.file_size for i in z.infolist()))\nPY",
+    "lock": "shasum -a 256 cohortguard/*.py scripts/*.py tests/*.py research/pause-*.md evidence/pause/check.py evidence/pending/{cases.jsonl,raw.zip,rows.jsonl,replay.json} > FRESH_OUTPUT/source.sha",
+    "check_lock": "shasum -a 256 -c FRESH_OUTPUT/source.sha"
+  },
+  "suite_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "functional_template": "docker run --pull=never --rm --init --label cohortguard.lab=true --network none --read-only --log-driver none --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 64 --memory 256m --cpus 1 --mount type=bind,src=REPO/cohortguard,dst=/app/cohortguard,readonly --mount type=bind,src=REPO/tests,dst=/app/tests,readonly --mount type=bind,src=REPO/scripts,dst=/app/scripts,readonly --mount type=bind,src=FRESH_OUTPUT,dst=/out --mount type=bind,src=REPO/evidence/pending,dst=/app/evidence/pending,readonly --tmpfs /tmp:rw,noexec,nosuid,size=64m --workdir /app sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704",
+  "notes": [
+    "Use Python 3.12 with SQLite deserialize support. From the repository root use a new absolute FRESH_OUTPUT with empty linux and suite directories. REPO is the absolute repository root. Both new Docker runs used the previously pinned local Linux arm64 image, no network and read-only code mounts.",
+    "Run lock, recount and replay. Append conformance to functional_template with FRESH_OUTPUT/linux as output source. Run check_lock and verify with EXTRACTED set to FRESH_OUTPUT/linux. To save a new archive use archive from a separate checkout without evidence/pause/functional.zip. For saved results EXTRACTED is the directory where functional.zip was extracted. PAUSE_RESULTS.md contains replay instructions. The archived SQLite files and observations use logical ticks.",
+    "After the functional run, run tests_in_container appended to suite_template with FRESH_OUTPUT/suite as the output source. Save combined host_tests output separately. Source and evidence paths use shell brace expansion in lock. The prior Linux benchmark was not re-timed.",
+    "The stage attribution and reordering bounds use all original cases. The functional check selects all seven eligible moves after the analysis and is exploratory. The small command checks reduced fixtures only. Its first development run rejected the 1 MiB report length because it still expected the full input length. The reduced mode now compares against its own size-specific payload. The original-sized comparisons are unchanged.",
+    "The initial unit fixture placed the withdrawal immediately before the deferred observation. The crossing check correctly refused that ambiguous input. The synthetic ticket was moved before worker start, consistent with the selected observe case. Neither development error altered measured traces or the protocol. One full-size conformance batch, no discarded cases."
+  ]
+}

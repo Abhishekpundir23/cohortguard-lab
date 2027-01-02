@@ -1,0 +1,107 @@
+{
+  "cancel": {
+    "blocked": 32,
+    "boundary": 3,
+    "cases": 70,
+    "compute": 0,
+    "duration_ns": 668183001,
+    "immediate": 3,
+    "losses": 6,
+    "matching": 50,
+    "stages_ns": {
+      "admission": 0,
+      "begin": 5739001,
+      "close": 7024875,
+      "commit": 387631504,
+      "compute": 140232043,
+      "execute": 113236412,
+      "open": 13169540,
+      "other": 948503,
+      "release": 201123
+    }
+  },
+  "eager": {
+    "blocked": 31,
+    "boundary": 3,
+    "cases": 70,
+    "compute": 0,
+    "duration_ns": 649859212,
+    "immediate": 3,
+    "losses": 3,
+    "matching": 50,
+    "stages_ns": {
+      "admission": 0,
+      "begin": 4954824,
+      "close": 12182836,
+      "commit": 424822127,
+      "compute": 105723834,
+      "execute": 89423209,
+      "open": 11672425,
+      "other": 897338,
+      "release": 182619
+    }
+  },
+  "guard": {
+    "blocked": 30,
+    "boundary": 4,
+    "cases": 70,
+    "compute": 0,
+    "duration_ns": 719385041,
+    "immediate": 4,
+    "losses": 10,
+    "matching": 50,
+    "stages_ns": {
+      "admission": 0,
+      "begin": 5393377,
+      "close": 9582593,
+      "commit": 471852950,
+      "compute": 108654251,
+      "execute": 109799582,
+      "open": 12849332,
+      "other": 1017039,
+      "release": 235917
+    }
+  },
+  "slack": {
+    "blocked": 29,
+    "boundary": 0,
+    "cases": 70,
+    "compute": 0,
+    "duration_ns": 459484124,
+    "immediate": 0,
+    "losses": 1,
+    "matching": 50,
+    "stages_ns": {
+      "admission": 0,
+      "begin": 5120917,
+      "close": 6320755,
+      "commit": 322791332,
+      "compute": 44855293,
+      "execute": 68348708,
+      "open": 11220625,
+      "other": 695871,
+      "release": 130623
+    }
+  },
+  "wait": {
+    "blocked": 0,
+    "boundary": 0,
+    "cases": 70,
+    "compute": 0,
+    "duration_ns": 0,
+    "immediate": 0,
+    "losses": 0,
+    "matching": 50,
+    "stages_ns": {
+      "admission": 0,
+      "begin": 0,
+      "close": 0,
+      "commit": 0,
+      "compute": 0,
+      "execute": 0,
+      "open": 0,
+      "other": 0,
+      "release": 0
+    }
+  }
+}
